@@ -41,3 +41,7 @@
 }
 @media(max-width:520px){#peoples .peoples-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#peoples .peoples-inner{padding-inline:13px}#peoples .peoples-panel{padding-inline:12px}}
 #peoples .peoples-node--later>.peoples-card{border-style:dashed}
+@media(max-width:680px){.topbar nav:has(a[href="#peoples"]){flex-wrap:wrap;justify-content:center;row-gap:2px}}
+#peoples .peoples-art-link{display:block;color:inherit;text-decoration:none}
+#peoples .peoples-art-link:focus-visible{outline:2px solid var(--p-accent);outline-offset:-3px}
+#peoples .peoples-art-link:hover img{filter:brightness(1.035)}
