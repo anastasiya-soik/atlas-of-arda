@@ -4691,24 +4691,34 @@
   {
     "name": "Ar-Pharazôn",
     "kind": "person",
-    "description": "Last king of Númenor. Persuaded by Sauron, he led his fleet against Aman in the hope of wresting immortality from the West.",
+    "description": "Last king of Númenor, of the House of Elros. Gimilkhâd’s son, grandson of Ar-Gimilzôr and Inzilbêth, and nephew of Tar-Palantir. In S.A. 3255 he married his first cousin and lawful heir Tar-Míriel against her will, seizing the sceptre. In S.A. 3319 he sailed for Aman.",
     "aliases": [
       "Ar-Pharazôn the Golden",
       "Tar-Calion",
-      "Ар-Фаразон"
+      "Ар-Фаразон",
+      "Ar-Pharazon"
     ],
-    "source": "The Silmarillion, “Akallabêth”"
+    "source": "J. R. R. Tolkien, The Silmarillion, Akallabêth.",
+    "geneId": "ar-pharazon",
+    "families": [
+      "The Last Kings of Númenor"
+    ]
   },
   {
     "name": "Tar-Míriel",
     "kind": "person",
-    "description": "Daughter of Tar-Palantir and heir to Númenor. Ar-Pharazôn married her against her will and seized the sceptre.",
+    "description": "Daughter of Tar-Palantir, first cousin of Ar-Pharazôn and lawful heir to Númenor. Ar-Pharazôn married her against her will and seized the sceptre. Her Adûnaic name in the Akallabêth is Ar-Zimraphel.",
     "aliases": [
       "Míriel of Númenor",
       "Ar-Zimraphel",
-      "Тар-Мириэль"
+      "Тар-Мириэль",
+      "Tar-Miriel"
     ],
-    "source": "The Silmarillion, “Akallabêth”"
+    "source": "J. R. R. Tolkien, The Silmarillion, Akallabêth.",
+    "geneId": "tar-miriel",
+    "families": [
+      "The Last Kings of Númenor"
+    ]
   },
   {
     "name": "Bard the Bowman",
@@ -5382,5 +5392,59 @@
       "Глашатай Саурона"
     ],
     "source": "The Return of the King, “The Black Gate Opens”"
+  },
+  {
+    "name": "Ar-Gimilzôr",
+    "kind": "person",
+    "description": "King of Númenor. He and Inzilbêth had two sons: Inziladûn, the elder (later Tar-Palantir), and Gimilkhâd, the younger.",
+    "aliases": [
+      "Ar-Gimilzor"
+    ],
+    "geneId": "ar-gimilzor",
+    "families": [
+      "The Last Kings of Númenor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, Akallabêth."
+  },
+  {
+    "name": "Inzilbêth",
+    "kind": "person",
+    "description": "Wife of Ar-Gimilzôr and mother of Tar-Palantir and Gimilkhâd. Through her mother Lindórië she was kin to the Lords of Andúnië, and she kept faith with the Valar in secret.",
+    "aliases": [
+      "Inzilbeth"
+    ],
+    "geneId": "inzilbeth",
+    "families": [
+      "The Last Kings of Númenor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, Akallabêth."
+  },
+  {
+    "name": "Tar-Palantir",
+    "kind": "person",
+    "description": "Elder son of Ar-Gimilzôr and Inzilbêth, and Gimilkhâd’s brother. His birth name was Inziladûn. His only child Míriel was the lawful heir to the sceptre.",
+    "aliases": [
+      "Inziladûn",
+      "Inziladun",
+      "Ar-Inziladûn"
+    ],
+    "geneId": "tar-palantir",
+    "families": [
+      "The Last Kings of Númenor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, Akallabêth."
+  },
+  {
+    "name": "Gimilkhâd",
+    "kind": "person",
+    "description": "Younger son of Ar-Gimilzôr and Inzilbêth, brother of Tar-Palantir, and father of Ar-Pharazôn. He never reigned.",
+    "aliases": [
+      "Gimilkhad"
+    ],
+    "geneId": "gimilkhad",
+    "families": [
+      "The Last Kings of Númenor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, Akallabêth."
   }
 ]

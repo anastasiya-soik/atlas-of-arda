@@ -11,7 +11,9 @@
     "A": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers.",
     "B": "J. R. R. Tolkien, The Lord of the Rings, Appendix B: The Tale of Years.",
     "C": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees.",
-    "D": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+    "D": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk.",
+    "AK": "J. R. R. Tolkien, The Silmarillion, Akallabêth.",
+    "NA": "J. R. R. Tolkien, The Lord of the Rings, Appendix A I.i and Appendix B (Second Age); Unfinished Tales, The Line of Elros: Kings of Númenor, XXIII–XXV."
   },
   "families": [
     {
@@ -237,6 +239,22 @@
       ],
       "note": "Follow the line to Silmariën and the Lords of Andúnië. This is not a full list of Númenor’s monarchs; unrecorded stretches are marked.",
       "source": "UT"
+    },
+    {
+      "id": "numenor-late",
+      "name": "The Last Kings of Númenor",
+      "root": "ar-gimilzor",
+      "members": [
+        "elros",
+        "ar-gimilzor",
+        "inzilbeth",
+        "tar-palantir",
+        "gimilkhad",
+        "tar-miriel",
+        "ar-pharazon"
+      ],
+      "note": "A late branch of the House of Elros. The dashed link from Elros means distant descent, not fatherhood. Ar-Pharazôn forced Tar-Míriel into marriage and seized the sceptre rather than inheriting it lawfully.",
+      "source": "NA"
     },
     {
       "id": "isildur",
@@ -4085,6 +4103,69 @@
           "source": "C"
         }
       ]
+    },
+    "ar-gimilzor": {
+      "name": "Ar-Gimilzôr",
+      "dates": [],
+      "source": "AK",
+      "note": "King of Númenor. He and Inzilbêth had two sons: Inziladûn, the elder (later Tar-Palantir), and Gimilkhâd, the younger."
+    },
+    "inzilbeth": {
+      "name": "Inzilbêth",
+      "dates": [],
+      "source": "AK",
+      "note": "Wife of Ar-Gimilzôr and mother of Tar-Palantir and Gimilkhâd. Through her mother Lindórië she was kin to the Lords of Andúnië, and she kept faith with the Valar in secret."
+    },
+    "tar-palantir": {
+      "name": "Tar-Palantir",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 3255,
+          "source": "NA"
+        }
+      ],
+      "source": "NA",
+      "note": "Elder son of Ar-Gimilzôr and Inzilbêth, and Gimilkhâd’s brother. His birth name was Inziladûn. His only child Míriel was the lawful heir to the sceptre."
+    },
+    "gimilkhad": {
+      "name": "Gimilkhâd",
+      "dates": [],
+      "source": "AK",
+      "note": "Younger son of Ar-Gimilzôr and Inzilbêth, brother of Tar-Palantir, and father of Ar-Pharazôn. He never reigned."
+    },
+    "tar-miriel": {
+      "name": "Tar-Míriel",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 3319,
+          "source": "NA"
+        }
+      ],
+      "source": "NA",
+      "note": "Daughter of Tar-Palantir, first cousin of Ar-Pharazôn and lawful heir to Númenor. Ar-Pharazôn married her against her will and seized the sceptre. Her Adûnaic name in the Akallabêth is Ar-Zimraphel."
+    },
+    "ar-pharazon": {
+      "name": "Ar-Pharazôn",
+      "dates": [
+        {
+          "kind": "coronation",
+          "era": "second",
+          "year": 3255,
+          "source": "NA"
+        },
+        {
+          "kind": "departure",
+          "era": "second",
+          "year": 3319,
+          "source": "NA"
+        }
+      ],
+      "source": "NA",
+      "note": "Last king of Númenor, of the House of Elros. Gimilkhâd’s son, grandson of Ar-Gimilzôr and Inzilbêth, and nephew of Tar-Palantir. In S.A. 3255 he married his first cousin and lawful heir Tar-Míriel against her will, seizing the sceptre. In S.A. 3319 he sailed for Aman."
     }
   },
   "links": [
@@ -7134,6 +7215,73 @@
       "to": "marmadoc",
       "kind": "parent",
       "source": "C"
+    },
+    {
+      "from": "ar-gimilzor",
+      "to": "tar-palantir",
+      "kind": "parent",
+      "source": "AK"
+    },
+    {
+      "from": "inzilbeth",
+      "to": "tar-palantir",
+      "kind": "parent",
+      "source": "AK"
+    },
+    {
+      "from": "ar-gimilzor",
+      "to": "gimilkhad",
+      "kind": "parent",
+      "source": "AK"
+    },
+    {
+      "from": "inzilbeth",
+      "to": "gimilkhad",
+      "kind": "parent",
+      "source": "AK"
+    },
+    {
+      "from": "tar-palantir",
+      "to": "tar-miriel",
+      "kind": "parent",
+      "source": "AK"
+    },
+    {
+      "from": "gimilkhad",
+      "to": "ar-pharazon",
+      "kind": "parent",
+      "source": "AK"
+    },
+    {
+      "from": "elros",
+      "to": "ar-gimilzor",
+      "kind": "descendant",
+      "source": "NA"
+    },
+    {
+      "from": "ar-gimilzor",
+      "to": "inzilbeth",
+      "kind": "spouse",
+      "source": "AK"
+    },
+    {
+      "from": "tar-miriel",
+      "to": "ar-pharazon",
+      "kind": "spouse",
+      "source": "AK"
+    },
+    {
+      "from": "tar-palantir",
+      "to": "gimilkhad",
+      "kind": "sibling",
+      "source": "AK"
+    },
+    {
+      "from": "tar-palantir",
+      "to": "ar-pharazon",
+      "kind": "successor",
+      "source": "NA",
+      "note": "At Tar-Palantir’s death the sceptre belonged to Tar-Míriel by law. Ar-Pharazôn seized it."
     }
   ],
   "note": "Selected branches of the legendarium; not an exhaustive genealogy."
