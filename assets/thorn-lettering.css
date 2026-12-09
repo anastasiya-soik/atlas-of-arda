@@ -1,0 +1,36 @@
+@font-face {
+ font-family:"Arda Thorn";
+ src:url("fonts/Arda-Thorn.woff") format("woff");
+ font-style:normal;
+ font-weight:400;
+ font-display:swap;
+}
+.hero h1,.section-head h2,.sources h2{
+ font-family:"Arda Thorn",AtlasScribe,Georgia,serif;
+ font-weight:400;
+ text-transform:uppercase;
+ font-synthesis:none;
+}
+.hero h1{
+ width:max-content;
+ max-width:86%;
+ transform:scaleX(1.12);
+ transform-origin:left center;
+ font-size:clamp(72px,9vw,148px);
+ line-height:.83;
+ letter-spacing:-.043em;
+}
+.hero h1 em,.section-head h2 em,.sources h2 em{
+ font-style:normal;
+ font-weight:400;
+ letter-spacing:inherit;
+}
+.section-head h2,.sources h2{
+ font-size:clamp(32px,4.35vw,69px);
+ letter-spacing:-.038em;
+ line-height:1.04;
+}
+@media(max-width:680px){
+ .hero h1{font-size:clamp(53px,11.8vw,82px);letter-spacing:-.05em;line-height:.89}
+ .section-head h2,.sources h2{font-size:clamp(28px,7vw,49px)}
+}
