@@ -63,7 +63,6 @@ function render(filter=false){
 input.addEventListener('input',()=>render(true));select.addEventListener('change',()=>{current=Number(select.value);render();});
 answer.addEventListener('click',e=>{const b=e.target.closest('[data-kg-person]');if(!b)return;
  document.dispatchEvent(new CustomEvent('atlas:person',{detail:{id:b.dataset.kgPerson}}));
- const detail=document.querySelector('#geneDetail');if(detail){detail.focus({preventScroll:true});detail.scrollIntoView({block:'start',behavior:'instant'});}
 });
 const initial=new URLSearchParams(location.search).get('person'), idx=chapters.findIndex(c=>c[3].some(row=>row[0]===initial));if(idx>=0)current=idx;
 render();
