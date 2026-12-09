@@ -1,0 +1,43 @@
+/* Media editions: front-cover plate, responsive event engravings, and original-size inspection. */
+.hero .hero-art>picture{position:absolute;inset:0;display:block;width:100%;height:100%}
+.hero .hero-art>picture img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 55%;background:none}
+@media (max-width:680px){.hero .hero-art>picture img{object-position:center}}
+.atlas-timeline .timeline-grid{
+ grid-template-columns:minmax(155px,.63fr) minmax(0,2.36fr);
+ align-items:start;gap:clamp(16px,2.5vw,41px)
+}
+.atlas-timeline .event-detail{
+ display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;
+ gap:clamp(16px,2.5vw,38px);padding:clamp(8px,1.7vw,23px) 0;
+}
+.atlas-timeline .event-copy,.atlas-timeline .plate-engraving{min-width:0}
+.atlas-timeline .plate-engraving{
+ width:100%;max-width:510px;justify-self:end;margin:0;
+ padding:clamp(5px,.75vw,10px);background:var(--night-panel,#28251f);border:1px solid var(--night-rule,#8b6d50)
+}
+.atlas-timeline .plate-engraving picture,.atlas-timeline .plate-engraving .art-enlarge{
+ display:block;width:100%;margin:0;padding:0;border:0;background:none
+}
+.atlas-timeline .plate-engraving .art-enlarge:focus-visible{
+ outline:2px solid var(--night-metal,#dfb585);outline-offset:3px
+}
+.atlas-timeline .plate-engraving img{
+ display:block;width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:1;
+ filter:none!important;border:0
+}
+.atlas-timeline .plate-engraving figcaption{margin:8px 0 0;padding:7px 2px 2px;overflow-wrap:anywhere;line-height:1.35}
+#fieldNoteImage{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.art-lightbox{width:min(calc(100% - 24px),780px);max-width:calc(100vw - 24px);padding:10px clamp(8px,2vw,24px) 13px}
+.art-lightbox form{margin-bottom:8px}
+.art-lightbox figure{width:min(100%,575px);padding:0}
+.art-lightbox figure img{display:block;width:100%;height:auto;max-height:calc(91dvh - 106px);aspect-ratio:1;object-fit:contain;border:0}
+.art-lightbox figcaption{margin:5px 0 0;padding-top:7px}
+@media (max-width:1050px){
+ .atlas-timeline .event-detail{grid-template-columns:minmax(0,1fr);align-items:start}
+ .atlas-timeline .plate-engraving{justify-self:start;max-width:480px}
+}
+@media (max-width:650px){
+ .atlas-timeline .timeline-grid{grid-template-columns:minmax(0,1fr);gap:17px}
+ .atlas-timeline .event-detail{gap:15px;padding-block:2px}
+ .atlas-timeline .plate-engraving{max-width:none}
+}
