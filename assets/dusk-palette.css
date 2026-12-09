@@ -1,30 +1,30 @@
 :root {
   color-scheme: dark;
-  --night-ground:#161821;
-  --night-panel:#28313f;
-  --night-inset:#1e2430;
-  --night-rule:#5c3b3b;
-  --night-ember:#9a5b4f;
+  --night-ground:#191918;
+  --night-panel:#262623;
+  --night-inset:#20201d;
+  --night-rule:#43413a;
+  --night-ember:#5d5a50;
   --night-metal:#cfa57a;
-  --night-text:#f2e7d8;
-  --night-muted:#c6bac0;
-  --night-canvas:#1b222e;
+  --night-text:#eee7dc;
+  --night-muted:#c9c1b4;
+  --night-canvas:#1d1d1a;
   --accent:var(--night-metal);
   --ink:var(--night-text);
 }
 :root[data-atlas-palette="moss"] {
-  --night-ground:#2f3a2a;
-  --night-panel:#3d4d32;
-  --night-inset:#38452d;
-  --night-rule:#566b3a;
-  --night-ember:#9b8a55;
+  --night-ground:#292d24;
+  --night-panel:#34392b;
+  --night-inset:#2d3226;
+  --night-rule:#4a4e40;
+  --night-ember:#626551;
   --night-metal:#d2b673;
   --night-text:#f1e1ba;
   --night-muted:#ded4b3;
-  --night-canvas:#31402a;
+  --night-canvas:#2b3025;
 }
 body,.shell{background:var(--night-ground);color:var(--night-text)}
-.topbar,.topbar[data-compact="yes"]{background:var(--night-ground);border-color:var(--night-rule);color:var(--night-text);box-shadow:0 6px 24px #10101945}
+.topbar,.topbar[data-compact="yes"]{background:var(--night-ground);border-color:var(--night-rule);color:var(--night-text);box-shadow:0 6px 24px #11110e36}
 .topbar .brand,.topbar nav a,.lang-switch a{color:var(--night-text)}
 .brand-mark,.topbar nav a:hover,.topbar nav a[aria-current],.lang-switch a[aria-current]{color:var(--night-metal)}
 .topbar nav a:after,.lang-switch a[aria-current]:after{background-color:var(--night-metal)}
@@ -57,7 +57,7 @@ body,.shell{background:var(--night-ground);color:var(--night-text)}
 .gene-actions-row,.gene-map-head,.gene-map-foot,.map-bottom,footer{border-color:var(--night-rule)}
 .gene-graph,.lineage-section .gene-graph,.gene-map-viewport{background:var(--night-canvas);border-color:var(--night-rule);scrollbar-color:var(--night-metal) var(--night-panel)}
 .pedigree-board{fill:var(--night-panel)!important;stroke:var(--night-ember)}
-.board-rule,.pedigree-link,.pedigree-link.spouse,.pedigree-node-rule{stroke:var(--night-metal)}
+.board-rule,.pedigree-link,.pedigree-link.spouse,.pedigree-node-rule{stroke:var(--night-ember)}
 .pedigree-folio,.pedigree-date{fill:var(--night-muted)}
 .pedigree-name{fill:var(--night-text)}
 .pedigree-node-hit{fill:var(--night-inset)!important;stroke:var(--night-ember)}
@@ -65,11 +65,23 @@ body,.shell{background:var(--night-ground);color:var(--night-text)}
 .pedigree-node.is-selected .pedigree-node-hit{fill:var(--night-metal)!important;stroke:var(--night-metal)}
 .pedigree-node.is-selected .pedigree-name,.pedigree-node.is-selected .pedigree-date{fill:var(--night-ground)}
 .pedigree-node.is-selected .pedigree-node-rule{stroke:var(--night-ground)}
-.gene-legend .stroke,.gene-map-head h3{color:var(--night-metal)}
+.gene-legend .stroke{color:var(--night-muted)}.gene-map-head h3{color:var(--night-text)}
 .map-drawer,.art-lightbox,.gene-map-dialog,.kin-tip{background:var(--night-panel);color:var(--night-text);border-color:var(--night-ember)}
 .map-drawer h3,.map-drawer-mark,.kin-tip strong,.art-lightbox .art-caption{color:var(--night-metal)}
 .kin-tip span,.map-drawer p{color:var(--night-text)}
-.map-drawer::backdrop,.art-lightbox::backdrop,.gene-map-dialog::backdrop{background:#101017c9}
+.map-drawer::backdrop,.art-lightbox::backdrop,.gene-map-dialog::backdrop{background:#11110fc9}
 footer,.shell footer{background:var(--night-ground);color:var(--night-muted)}
 footer a{color:var(--night-metal)}
 @media(max-width:520px){.topbar .lang-switch{gap:7px}.atlas-palette-toggle{width:31px;height:31px;flex-basis:31px;font-size:17px}}
+
+/* Quiet contours, distinct from the face and its warm accent. */
+.map-wrap .map-layer:after{box-shadow:inset 0 0 0 1px #e8dfcb27}
+.map-wrap .region{stroke:#dfd7c6;stroke-opacity:.22;fill:#d7cebb}
+.map-wrap .region[aria-pressed="true"],.map-wrap .region.is-preview,.map-wrap .region:focus-visible{stroke:var(--night-metal);fill:var(--night-metal)}
+.hero .plate-caption,.hero .art-caption,.plate-engraving figcaption,.pull-spread figcaption,.art-lightbox figcaption{color:var(--night-muted)}
+.topbar .brand-mark{color:var(--night-metal)}
+.atlas-palette-toggle:not([aria-pressed="true"]){background:var(--night-inset)}
+.atlas-section .story{background:var(--night-panel);border-color:var(--night-rule)}
+.atlas-timeline .section-head > p,.library-section .section-head > p,.atlas-section .story > p{color:var(--night-muted)}
+.atlas-section .map-top span,.atlas-section .map-top #mapEra,.map-wrap .map-bottom span{color:var(--night-muted)}
+.atlas-section .story #eraTitle{color:var(--night-text)}

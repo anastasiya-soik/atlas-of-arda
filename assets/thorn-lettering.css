@@ -34,3 +34,37 @@
  .hero h1{font-size:clamp(53px,11.8vw,82px);letter-spacing:-.05em;line-height:.89}
  .section-head h2,.sources h2{font-size:clamp(28px,7vw,49px)}
 }
+
+/* Constrain large type without shrinking article text and names. */
+.hero .hero-copy{min-width:0}
+.hero h1{
+ width:fit-content;
+ max-width:100%;
+ font-size:clamp(57px,8.1vw,132px);
+ letter-spacing:-.043em;
+ line-height:.92;
+ transform:none;
+}
+.hero .hero-copy>p{font-size:clamp(17px,1.62vw,24px);line-height:1.41;max-width:39ch}
+.section-head h2,.sources h2{
+ font-size:clamp(31px,3.8vw,64px);
+ line-height:1.095;
+ max-inline-size:21ch;
+ text-wrap:balance;
+}
+.section-head>p{
+ font-size:clamp(18px,1.53vw,23px);
+ line-height:1.45;
+ max-inline-size:47ch;
+}
+.topbar nav a{font-size:clamp(12px,.95vw,15px)}
+.story p,.region-note p,.atlas-timeline .event-copy p,.library-section .entry p,.sources p{
+ font-size:clamp(17px,1.38vw,21px);line-height:1.49;
+}
+@media(max-width:680px){
+ .hero h1{font-size:clamp(45px,10.8vw,72px);line-height:.98}
+ .hero .hero-copy>p{max-width:35ch}
+ .section-head h2,.sources h2{font-size:clamp(29px,6.35vw,45px);max-inline-size:none}
+ .section-head>p{font-size:18px}
+ .topbar nav a{font-size:12px}
+}
