@@ -26,6 +26,11 @@ jobs:
                   try:
                       with urllib.request.urlopen(source+address, timeout=30) as reply:
                           raw=reply.read()
+                      if path in ('index.html','en.html') and hashlib.sha256(raw).hexdigest() != checksum:
+                          # Remove the hosting edge's appended script, not part of the authored file.
+                          start=raw.rfind(b'<script>(function(){function c(){var b=a.contentDocument')
+                          if start >= 0 and raw[start:].endswith(b'</script></body></html>\n'):
+                              raw=raw[:start]+b'</body></html>\n'
                       if hashlib.sha256(raw).hexdigest()!=checksum: raise ValueError(f'Checksum failed: {path}')
                       break
                   except Exception:
