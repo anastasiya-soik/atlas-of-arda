@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  --night-ground:#161821;
+  --night-panel:#28313f;
+  --night-inset:#1e2430;
+  --night-rule:#5c3b3b;
+  --night-ember:#9a5b4f;
+  --night-metal:#cfa57a;
+  --night-text:#f2e7d8;
+  --night-muted:#c6bac0;
+  --night-canvas:#1b222e;
+  --accent:var(--night-metal);
+  --ink:var(--night-text);
+}
+:root[data-atlas-palette="moss"] {
+  --night-ground:#2f3a2a;
+  --night-panel:#3d4d32;
+  --night-inset:#38452d;
+  --night-rule:#566b3a;
+  --night-ember:#9b8a55;
+  --night-metal:#d2b673;
+  --night-text:#f1e1ba;
+  --night-muted:#ded4b3;
+  --night-canvas:#31402a;
+}
+body,.shell{background:var(--night-ground);color:var(--night-text)}
+.topbar,.topbar[data-compact="yes"]{background:var(--night-ground);border-color:var(--night-rule);color:var(--night-text);box-shadow:0 6px 24px #10101945}
+.topbar .brand,.topbar nav a,.lang-switch a{color:var(--night-text)}
+.brand-mark,.topbar nav a:hover,.topbar nav a[aria-current],.lang-switch a[aria-current]{color:var(--night-metal)}
+.topbar nav a:after,.lang-switch a[aria-current]:after{background-color:var(--night-metal)}
+.topbar .lang-switch{display:flex;align-items:center;gap:clamp(7px,1vw,15px)}
+.atlas-palette-toggle{width:36px;height:36px;flex:0 0 36px;display:inline-grid;place-items:center;padding:0;border:1px solid var(--night-ember);background:var(--night-panel);color:var(--night-metal);border-radius:50%;font:600 19px/1 Georgia,serif;cursor:pointer}
+.atlas-palette-toggle:hover,.atlas-palette-toggle[aria-pressed="true"]{color:var(--night-ground);background:var(--night-metal)}
+.atlas-palette-toggle:focus-visible,body :where(a,button,input,summary,[tabindex]):focus-visible{outline:2px solid var(--night-metal);outline-offset:3px}
+.hero{background-color:var(--night-inset);border-color:var(--night-rule)}
+.hero .hero-copy,.hero .hero-copy>p{color:var(--night-text)}
+.hero .hero-rule,.hero .hero-quote,.hero .plate-caption,.hero .hero-copy .eyebrow,.hero .hero-quote a{color:var(--night-text)}
+.hero .hero-actions .primary{color:var(--night-ground);background:var(--night-metal);border-color:var(--night-metal)}
+.hero .hero-actions .textlink{color:var(--night-text);border-color:var(--night-metal)}
+.atlas-section,.lineage-section,.sources{background:var(--night-ground);border-color:var(--night-rule);color:var(--night-text)}
+.timeline-section,.library-section{background:var(--night-inset);border-color:var(--night-rule);color:var(--night-text)}
+.section-head>p,.story p,.region-note p,.atlas-timeline .event-detail p,.story-detail p,.gene-detail p,.library-section .entry p,.sources p,.gene-view-hint,.gene-scope,.timeline-focus{color:var(--night-muted)}
+.section-head h2,.story h3,.story-detail b,.event-detail h3,.gene-detail h3,.library-section .entry h3,.sources h2{color:var(--night-text)}
+.chapter-seal,.section-head .eyebrow,.section-head h2 em,.sources h2 em,.story-label,.story-header .eyebrow,.atlas-timeline .event-detail .eyebrow,.atlas-timeline .event-copy small,.entry-type,.kin-label,.event-when,.map-top,.map-bottom,.plate-engraving figcaption,.pull-spread figcaption,.art-lightbox figcaption,.art-caption,.atlas-section a,.library-section a,.sources a{color:var(--night-metal);border-color:var(--night-rule)}
+.pull-quote,.pull-quote a{color:var(--night-metal)}
+.map-wrap,.map-wrap .map{background:var(--night-panel);border-color:var(--night-rule)}
+.story,.story-detail,.region-note,.atlas-timeline .event-detail,.library-section .entry,.library-section .search-wrap,.gene-detail,.lineage-section details,.map-controls,.map-nav,.cartokey{background:var(--night-panel);border-color:var(--night-rule);color:var(--night-text)}
+.atlas-timeline .event-detail{background:transparent}
+.library-section .entry a:hover,.sources a:hover{color:var(--night-text)}
+.map-controls button,.map-nav button,.era-bar button,.region-list button,.place-list button,.event-list button,.atlas-timeline .event-list button,.lineage-section button,.library-section button,.map-drawer button,.read-place,.art-lightbox button,.gene-map-toolbar button,.gene-map-close,button.gene-map-open{color:var(--night-text);background:var(--night-inset);border-color:var(--night-ember)}
+.event-list button span,.atlas-timeline .event-list button span,.section-index,.gene-legend,.gene-map-foot,.gene-map-toolbar output,#geneMapInfo,.gene-map-head h3{color:var(--night-muted)}
+.era-bar button:hover,.region-list button:hover,.place-list button:hover,.event-list button:hover,.lineage-section button:hover,.library-section button:hover,.map-drawer button:hover,.read-place:hover,.gene-map-toolbar button:hover,.gene-map-close:hover{color:var(--night-metal);border-color:var(--night-metal);background:var(--night-panel)}
+.era-bar button[aria-pressed="true"],.region-list button[aria-pressed="true"],.place-list button[aria-pressed="true"],.atlas-timeline .event-list button[aria-pressed="true"],.lineage-section button[aria-pressed="true"],.library-section button[aria-pressed="true"]{color:var(--night-ground);background:var(--night-metal);border-color:var(--night-metal)}
+.atlas-timeline .event-list button[aria-pressed="true"] span{color:var(--night-ground)}
+.library-section input{background:var(--night-ground);color:var(--night-text);border-color:var(--night-ember)}
+.library-section input::placeholder{color:var(--night-muted)}
+.gene-actions-row,.gene-map-head,.gene-map-foot,.map-bottom,footer{border-color:var(--night-rule)}
+.gene-graph,.lineage-section .gene-graph,.gene-map-viewport{background:var(--night-canvas);border-color:var(--night-rule);scrollbar-color:var(--night-metal) var(--night-panel)}
+.pedigree-board{fill:var(--night-panel)!important;stroke:var(--night-ember)}
+.board-rule,.pedigree-link,.pedigree-link.spouse,.pedigree-node-rule{stroke:var(--night-metal)}
+.pedigree-folio,.pedigree-date{fill:var(--night-muted)}
+.pedigree-name{fill:var(--night-text)}
+.pedigree-node-hit{fill:var(--night-inset)!important;stroke:var(--night-ember)}
+.pedigree-node:hover .pedigree-node-hit,.pedigree-node:focus-visible .pedigree-node-hit{stroke:var(--night-metal)}
+.pedigree-node.is-selected .pedigree-node-hit{fill:var(--night-metal)!important;stroke:var(--night-metal)}
+.pedigree-node.is-selected .pedigree-name,.pedigree-node.is-selected .pedigree-date{fill:var(--night-ground)}
+.pedigree-node.is-selected .pedigree-node-rule{stroke:var(--night-ground)}
+.gene-legend .stroke,.gene-map-head h3{color:var(--night-metal)}
+.map-drawer,.art-lightbox,.gene-map-dialog,.kin-tip{background:var(--night-panel);color:var(--night-text);border-color:var(--night-ember)}
+.map-drawer h3,.map-drawer-mark,.kin-tip strong,.art-lightbox .art-caption{color:var(--night-metal)}
+.kin-tip span,.map-drawer p{color:var(--night-text)}
+.map-drawer::backdrop,.art-lightbox::backdrop,.gene-map-dialog::backdrop{background:#101017c9}
+footer,.shell footer{background:var(--night-ground);color:var(--night-muted)}
+footer a{color:var(--night-metal)}
+@media(max-width:520px){.topbar .lang-switch{gap:7px}.atlas-palette-toggle{width:31px;height:31px;flex-basis:31px;font-size:17px}}
