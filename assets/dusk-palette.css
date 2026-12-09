@@ -1,27 +1,27 @@
 :root {
   color-scheme: dark;
   --night-ground:#191918;
-  --night-panel:#262623;
-  --night-inset:#20201d;
-  --night-rule:#43413a;
-  --night-ember:#5d5a50;
-  --night-metal:#cfa57a;
-  --night-text:#eee7dc;
-  --night-muted:#c9c1b4;
-  --night-canvas:#1d1d1a;
+  --night-panel:#2d2c27;
+  --night-inset:#22221f;
+  --night-rule:#4e4b42;
+  --night-ember:#626055;
+  --night-metal:#dab78f;
+  --night-text:#f2ecdf;
+  --night-muted:#cec6b8;
+  --night-canvas:#20201c;
   --accent:var(--night-metal);
   --ink:var(--night-text);
 }
 :root[data-atlas-palette="moss"] {
-  --night-ground:#292d24;
-  --night-panel:#34392b;
-  --night-inset:#2d3226;
-  --night-rule:#4a4e40;
-  --night-ember:#626551;
-  --night-metal:#d2b673;
+  --night-ground:#24291f;
+  --night-panel:#39402f;
+  --night-inset:#2d3326;
+  --night-rule:#535945;
+  --night-ember:#6b705b;
+  --night-metal:#e0c58a;
   --night-text:#f1e1ba;
-  --night-muted:#ded4b3;
-  --night-canvas:#2b3025;
+  --night-muted:#ded4bd;
+  --night-canvas:#2c3325;
 }
 body,.shell{background:var(--night-ground);color:var(--night-text)}
 .topbar,.topbar[data-compact="yes"]{background:var(--night-ground);border-color:var(--night-rule);color:var(--night-text);box-shadow:0 6px 24px #11110e36}
@@ -85,3 +85,82 @@ footer a{color:var(--night-metal)}
 .atlas-timeline .section-head > p,.library-section .section-head > p,.atlas-section .story > p{color:var(--night-muted)}
 .atlas-section .map-top span,.atlas-section .map-top #mapEra,.map-wrap .map-bottom span{color:var(--night-muted)}
 .atlas-section .story #eraTitle{color:var(--night-text)}
+
+/* Surface and interaction roles: quiet structure, distinct controls, one warm accent. */
+:root{
+ --night-raised:#38362f;
+ --night-control:#302f29;
+ --night-control-hover:#414036;
+ --night-control-line:#868276;
+ --night-selected-ink:#211b14;
+ --night-selected-wash:#41372a;
+}
+:root[data-atlas-palette="moss"]{
+ --night-raised:#444b37;
+ --night-control:#3a422f;
+ --night-control-hover:#49543b;
+ --night-control-line:#92957d;
+ --night-selected-ink:#272015;
+ --night-selected-wash:#474735;
+}
+.atlas-section .map-wrap,.gene-map-dialog,.map-drawer,.art-lightbox,.kin-tip{
+ box-shadow:0 12px 34px #10110e42;
+}
+.gene-map-dialog,.map-drawer,.art-lightbox,.kin-tip{
+ background:var(--night-raised);border-color:var(--night-control-line);
+}
+.gene-map-head,.gene-map-foot{background:var(--night-panel)}
+.gene-map-head h3,.map-drawer h3{color:var(--night-text)}
+.gene-map-toolbar output,#geneMapInfo,.gene-map-foot>span,.kin-tip span,.art-lightbox figcaption{
+ color:var(--night-muted);
+}
+.gene-detail,.atlas-section .story,.library-section .search-wrap,.library-section .entry{
+ background:var(--night-panel);border-color:var(--night-rule);
+}
+.gene-tree-card{background:var(--night-panel)}
+.gene-tree-card:has(>[aria-pressed=true]){
+ background:var(--night-selected-wash);border-color:var(--night-ember);box-shadow:inset 3px 0 var(--night-metal);
+}
+.gene-tree-person:is(:focus-visible,[aria-pressed=true]) strong{color:var(--night-metal)}
+.gene-tree-meta .gene-tree-related,.library-section .entry a,.sources a,.gene-tree-note a{
+ color:var(--night-metal);text-decoration:underline;text-underline-offset:.2em;
+}
+.topbar .atlas-palette-toggle,.map-controls button,.map-nav button,.era-bar button,.region-list button,.place-list button,
+.atlas-timeline .event-list button,.lineage-section :is(.kin-person,#geneFamilies button,.gene-map-open),
+#catalogFilters button,#catalogLetters button,#catalogMore,.read-place,.map-drawer button,
+.art-lightbox button,.gene-map-toolbar button,.gene-map-close,.library-section input{
+ background:var(--night-control);border-color:var(--night-control-line);color:var(--night-text);
+ box-shadow:none;
+}
+.map-controls button:hover:not(:disabled),.map-nav button:hover:not(:disabled),.era-bar button:hover:not(:disabled),
+.region-list button:hover:not(:disabled),.place-list button:hover:not(:disabled),
+.atlas-timeline .event-list button:hover:not(:disabled),.lineage-section :is(.kin-person,#geneFamilies button,.gene-map-open):hover,
+#catalogFilters button:hover:not(:disabled),#catalogLetters button:hover:not(:disabled),#catalogMore:hover,
+.read-place:hover,.map-drawer button:hover,.art-lightbox button:hover,.gene-map-toolbar button:hover:not(:disabled),.gene-map-close:hover{
+ color:var(--night-text);background:var(--night-control-hover);border-color:var(--night-metal);
+}
+.topbar .atlas-palette-toggle{color:var(--night-metal)}
+.topbar .atlas-palette-toggle:hover,.topbar .atlas-palette-toggle[aria-pressed="true"],
+.era-bar button[aria-pressed="true"],.region-list button[aria-pressed="true"],.place-list button[aria-pressed="true"],
+.atlas-timeline .event-list button[aria-pressed="true"],.lineage-section :is(.kin-person,#geneFamilies button)[aria-pressed="true"],
+#catalogFilters button[aria-pressed="true"],#catalogLetters button[aria-pressed="true"]{
+ background:var(--night-metal);border-color:var(--night-metal);color:var(--night-selected-ink);
+}
+#catalogFilters button[aria-pressed="true"],#catalogLetters button[aria-pressed="true"],
+.atlas-timeline .event-list button[aria-pressed="true"],#geneFamilies button[aria-pressed="true"]{font-weight:760}
+.atlas-timeline .event-list button[aria-pressed="true"] span,
+.lineage-section .kin-person[aria-pressed="true"] :is(small,b){color:var(--night-selected-ink)}
+#geneAllMembers,#geneChronology,#geneOrder,#geneAllMembers summary,#geneChronology summary,#geneOrder summary{
+ color:var(--night-text)
+}
+#geneChronology li{border-color:var(--night-rule)}
+#geneChronology li :is(span,small),.lineage-section .kin-person small,.lineage-section .gene-detail :is(span,small),
+.library-section .entry :is(small,summary),.library-section #count,.library-section input::placeholder{
+ color:var(--night-muted)
+}
+.lineage-section .gene-detail .kin-label,.library-section .entry .entry-type{color:var(--night-metal)}
+.library-section .entry details>summary,#geneAllMembers>summary,#geneChronology>summary,#geneOrder>summary{
+ text-decoration:underline;text-underline-offset:.2em;
+}
+.kin-row+.kin-row,.kin-spouses{border-color:var(--night-rule)}
+.kin-row+.kin-row:before{border-color:var(--night-ember)}
