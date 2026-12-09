@@ -1,4 +1,4 @@
-/* A separate decorative map layer. Content, controls, and text sit above it. */
+/* A map route that crosses chapters. It lives above section backgrounds but only in the page gutters. */
 :root{
  --night-metal:#f5a66f;
  --night-selected-ink:#231810;
@@ -17,26 +17,36 @@
  --terrain-quiet:#d7834e;
  --terrain-focus:#ffca99;
 }
-:where(.atlas-section,.timeline-section,.lineage-section,.library-section,.sources).has-terrain{
- isolation:isolate;position:relative;
+.terrain-rail{
+ position:fixed;
+ z-index:12;
+ inset:0 0 0 auto;
+ width:clamp(32px,6.2vw,102px);
+ overflow:hidden;
+ pointer-events:none;
+ user-select:none;
+ opacity:var(--terrain-visibility,0);
 }
-.has-terrain>.terrain-trail{
- position:absolute;z-index:-1;inset:0 0 auto;overflow:hidden;
- width:100%;height:min(820px,95vh);height:min(820px,95svh);
- pointer-events:none;user-select:none;
- --terrain-progress:0;
+.terrain-rail.is-echo{left:0;right:auto;transform:scaleX(-1);opacity:calc(var(--terrain-visibility,0)*.62)}
+.terrain-rail svg{
+ position:absolute;top:0;left:0;display:block;width:100%;height:var(--terrain-height,1800px);
+ transform:translate3d(0,var(--terrain-shift,0px),0);
+ will-change:transform;
 }
-.terrain-trail svg{display:block;width:100%;height:100%;overflow:visible}
-.terrain-trail :is(.terrain-line,.terrain-route,.terrain-tool){fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.terrain-trail .terrain-line{stroke:var(--terrain-quiet);stroke-width:1;opacity:.14}
-.terrain-trail .terrain-route{
- stroke:var(--terrain-ember);stroke-width:1.55;opacity:.54;
- filter:drop-shadow(0 0 4px var(--terrain-ember));
- stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--terrain-progress));
+.terrain-rail :is(.terrain-line,.terrain-route,.terrain-tool){fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.terrain-rail .terrain-line{stroke:var(--terrain-quiet);stroke-width:1;opacity:.19}
+.terrain-rail .terrain-route{
+ stroke:var(--terrain-ember);stroke-width:1.75;opacity:.69;
+ filter:drop-shadow(0 0 3px var(--terrain-ember)) drop-shadow(0 0 8px #f7854966);
 }
-.terrain-trail .terrain-echo{stroke-width:.7;opacity:.28;filter:none}
-.terrain-trail .terrain-tool{stroke:var(--terrain-ember-core);stroke-width:1.15;opacity:var(--terrain-marker,0);filter:drop-shadow(0 0 4px var(--terrain-ember))}
-.terrain-trail .terrain-diamond{fill:var(--terrain-ember);stroke:var(--terrain-ember-core)}
+.terrain-rail .terrain-echo{stroke-width:.8;opacity:.38;filter:none}
+.terrain-rail .terrain-tool{stroke:var(--terrain-ember-core);stroke-width:1.15;opacity:.75;filter:drop-shadow(0 0 4px var(--terrain-ember))}
+.terrain-rail .terrain-diamond{fill:var(--terrain-ember);stroke:var(--terrain-ember-core)}
+@media(max-width:680px){
+ .terrain-rail{width:clamp(28px,8vw,42px)}
+ .terrain-rail.is-echo{opacity:calc(var(--terrain-visibility,0)*.40)}
+ .terrain-rail .terrain-route{stroke-width:1.3}
+}
 /* A dark keyline keeps a luminous boundary clear on bright and dark map terrain. */
 .map-wrap #regions .region{
  transition:stroke .19s ease,stroke-width .19s ease,stroke-opacity .19s ease,fill-opacity .19s ease,filter .19s ease;
@@ -58,14 +68,8 @@ body :where(a,button,input,summary,[tabindex]):focus-visible{outline-color:var(-
 .wood-corner{stroke:#874421}
 .wood-date{fill:#58351f}
 .wood-person[aria-pressed="true"] .wood-label{stroke:#9b4a21;stroke-width:2.6}
-@media (max-width:680px){
- .has-terrain>.terrain-trail{height:min(700px,89vh);height:min(700px,89svh)}
- .terrain-trail .terrain-line{opacity:.105}
- .terrain-trail .terrain-route{opacity:.43;stroke-width:1.3}
-}
 @media (prefers-reduced-motion:reduce){
- .terrain-trail .terrain-route{stroke-dashoffset:0}
- .terrain-trail .terrain-tool{opacity:.65}
+ .terrain-rail svg{will-change:auto}
  .map-wrap #regions .region{transition:none}
 }
 .atlas-timeline .event-persons button{

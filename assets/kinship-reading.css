@@ -1,0 +1,55 @@
+/* The family atlas uses the everyday reading face for its functional headings. */
+#lineages>.section-head{
+ align-items:end;
+ padding-bottom:clamp(12px,1.8vw,22px);
+ border-bottom:1px solid var(--night-rule);
+ margin-bottom:clamp(12px,1.9vw,24px);
+}
+#lineages>.section-head h2{
+ font:690 clamp(37px,5.25vw,74px)/1.04 var(--text);
+ letter-spacing:-.043em;
+ text-transform:none;
+ color:var(--night-text);
+ margin-bottom:3px;
+}
+#lineages>.section-head h2 em{
+ font:inherit;
+ font-style:italic;
+ color:var(--night-text)!important;
+}
+#lineages>.section-head>p{
+ color:var(--night-muted);
+ font-size:clamp(18px,1.54vw,23px);
+ line-height:1.5;
+}
+#lineages>.gene-actions{margin-top:0;margin-bottom:clamp(15px,2vw,26px)}
+#lineages #geneFamilies{
+ width:auto;
+ margin-inline:clamp(12px,4.7vw,100px);
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(min(224px,100%),1fr));
+ gap:7px;
+}
+#lineages #geneFamilies button{
+ text-align:left;padding:9px 11px;min-height:45px;
+ font:650 clamp(15px,1.19vw,17px)/1.24 var(--text);
+ white-space:normal;overflow-wrap:anywhere;
+}
+#lineages #geneFamilies button[aria-pressed="true"]{font-weight:760}
+#lineages #geneDetail h3{line-height:1.07;font-size:clamp(26px,4vw,47px);overflow-wrap:anywhere}
+#lineages #geneDetail p{font-size:clamp(18px,1.55vw,23px);line-height:1.48}
+#lineages #geneDetail .kin-label,.lineage-section .gene-legend{
+ font-family:var(--text);font-size:clamp(14px,1.3vw,16px);line-height:1.4;
+}
+#lineages .gene-legend{gap:8px 18px}
+#lineages #geneTextTree>summary,#lineages #geneChronology>summary{font-size:clamp(16px,1.4vw,19px);line-height:1.4}
+.wood-name{fill:#251811}
+.wood-date{fill:#513421;font-weight:650}
+.wood-label{fill:#fff4e1;stroke:#815638}
+.wood-person[aria-pressed=true] .wood-label{fill:#f1d0a2;stroke:#9b4a21}
+@media(max-width:670px){
+ #lineages>.section-head{display:block}
+ #lineages>.section-head>p{margin-top:8px;margin-right:0}
+ #lineages #geneFamilies{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #lineages #geneFamilies button{font-size:15px;min-height:47px}
+}

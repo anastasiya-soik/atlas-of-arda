@@ -6,7 +6,7 @@ const cap=(x,a,b)=>Math.max(a,Math.min(b,x));
 const num=n=>(Math.round(n*10)/10);
 const mean=list=>list.reduce((a,b)=>a+b,0)/Math.max(1,list.length);
 function measure(f,people,links,mode){
- const cfg=mode==='compact'?{w:375,h:63,nodeW:154,gap:11,pad:24,space:112,font:17.2}:mode==='slim'?{w:460,h:63,nodeW:132,gap:9,pad:21,space:109,font:16.5}:mode==='middle'?{w:756,h:62,nodeW:150,gap:19,pad:32,space:107,font:17.2}:{w:1120,h:59,nodeW:162,gap:21,pad:42,space:101,font:18};
+ const cfg=mode==='compact'?{w:330,h:76,nodeW:141,gap:9,pad:16,space:126,font:20,dateFont:12}:mode==='slim'?{w:427,h:78,nodeW:177,gap:12,pad:22,space:129,font:20.8,dateFont:12.5}:mode==='middle'?{w:750,h:77,nodeW:172,gap:20,pad:31,space:123,font:20.8,dateFont:12.5}:{w:1110,h:76,nodeW:180,gap:21,pad:39,space:116,font:22,dateFont:13};
  const nodes=[...new Set(f.members)].filter(key=>people[key]);
  const have=new Set(nodes),ord=new Map(nodes.map((x,i)=>[x,i])), seen=new Set(), own=[];
  for(const raw of links){
@@ -147,12 +147,13 @@ function draw(layout,people,selected,brief,namespace,locale){
   return result;
  }
  const cards=nodes.map(id=>{
-  const a=pos.get(id),who=people[id],line=lines(who.name),date=brief(id,true).replace(/Летоисчисление Шира/gu,'Л. Ш.'),active=id===selected;
+  const a=pos.get(id),who=people[id],line=lines(who.name),date=brief(id,true).replace(/Летоисчисление Шира/gu,'Л. Ш.').replace(/Shire Reckoning/gu,'S.R.'),active=id===selected;
   const showDate=Boolean(date&&line.length<=2), len=Math.max(...line.map(v=>Array.from(v).length),1);
   const nameSize=Math.min(font,(nodeW-16)/(len*.56),line.length>=3?(h-11)/(line.length+0.1):line.length===2?font*.89:font);
-  const step=nameSize*.98, spacing=(line.length-1)*step, first=-spacing/2+(showDate?-5:2)+nameSize*.18;
+  const step=nameSize*.98, spacing=(line.length-1)*step, first=-spacing/2+(showDate?-7:2)+nameSize*.18;
   const text=line.map((v,i)=>'<tspan x="0" y="'+nx(first+i*step)+'">'+esc(v)+'</tspan>').join('');
-  const d=showDate?'<text class="wood-date" x="0" y="'+nx(h/2-8)+'">'+esc(date)+'</text>':'';
+  const dateSize=Math.min(cfg.dateFont,(nodeW-16)/(Math.max(1,Array.from(date).length)*.56));
+  const d=showDate?'<text class="wood-date" style="font-size:'+nx(dateSize)+'px" x="0" y="'+nx(h/2-9)+'">'+esc(date)+'</text>':'';
   return '<g class="wood-person" transform="translate('+nx(a.x)+' '+nx(a.y)+')" tabindex="0" role="button" aria-label="'+esc(who.name)+'" aria-pressed="'+active+'" data-tree-node="'+esc(id)+'" data-person="'+esc(id)+'"><rect class="wood-label" x="'+(-nodeW/2)+'" y="'+(-h/2)+'" width="'+nodeW+'" height="'+h+'" rx="4"/><path class="wood-corner" d="M'+(-nodeW/2+8)+' '+(-h/2+6)+'h9m-9 0v7m'+(nodeW-16)+' '+(h-13)+'h-9m9 0v-7"/><text class="wood-name" style="font-size:'+nx(nameSize)+'px">'+text+'</text>'+d+'</g>';
  }).join('');
  const foot=height-14,caption=esc(en?'ROOTS · EARLIEST RECORDED KIN':'КОРНИ · СТАРШИЕ ИЗВЕСТНЫЕ РОДЫ');
