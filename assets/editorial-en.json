@@ -1,0 +1,297 @@
+{
+  "eras": [
+    {
+      "name": "Before the Sun",
+      "intro": "Before the world had shores, it could already be heard. Here begin the first quarrels over what Arda would become, and the first attempts to keep its light.",
+      "events": [
+        [
+          "The Music of the Ainur",
+          "At first there were no mountains and no seas, only a theme given by Eru and the voices of the Ainur. Melkor tried to strike out with a melody of his own, but even his discord became part of the world's design.",
+          null
+        ],
+        [
+          "The Making of Arda",
+          "Eru gave being to what the Ainur had seen in the Music, and some of them entered Arda. While they raised mountains and drew out shores, Melkor tore down their work before it could settle.",
+          null
+        ],
+        [
+          "The Lamps of the Valar",
+          "Two lamps, Illuin and Ormal, poured light over the young world. Melkor threw down their pillars, and the Valar left their first home to settle in Aman, far to the west.",
+          null
+        ],
+        [
+          "The Making of the Dwarves",
+          "Aulë so longed to see the Children of Ilúvatar that he shaped seven Dwarf-fathers himself. Eru made them their own masters, but bade them sleep until the Elves had awakened.",
+          null
+        ],
+        [
+          "The Two Trees",
+          "In Valinor, the silver of Telperion gave way in turn to the gold of Laurelin. Their light would survive the Trees themselves: Fëanor would set it within the Silmarils.",
+          null
+        ],
+        [
+          "The Awakening of the Elves",
+          "By the waters of Cuiviénen, the first Elves opened their eyes beneath the stars. Oromë found them and called them west, but not all would leave the shore where their story began.",
+          null
+        ],
+        [
+          "The Darkening of Valinor",
+          "Ungoliant drained the sap of the Trees, and Valinor lost its silver and golden hours. As the Valar struggled to save the light, Melkor killed Finwë and carried away the Silmarils.",
+          null
+        ],
+        [
+          "The Flight of the Noldor",
+          "Fëanor and his sons swore to recover the Silmarils, no matter who held them. A long road led the Noldor out of Aman; after Alqualondë, kinship itself had become another thing they had lost.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "The First Age",
+      "intro": "Beleriand still lies above the sea. In its forests and strongholds, the fate of three jewels hangs in the balance, and a handful of families change the course of an entire land.",
+      "events": [
+        [
+          "The Return of the Noldor",
+          "Fëanor's followers were the first to land in Beleriand, but Fëanor himself soon died of his wounds. Fingolfin led another host into Middle-earth on foot, over the ice of the Helcaraxë.",
+          null
+        ],
+        [
+          "The Awakening of Men",
+          "At the first rising of the Sun, Men awoke in Hildórien in the east. Years passed before any of their peoples reached Beleriand and met the Elves.",
+          null
+        ],
+        [
+          "Dagor Bragollach",
+          "Fire swept out of Angband and over the plains where the Elves once kept watch. Fingolfin rode to the gates, challenged Morgoth, and fell after wounding him.",
+          null
+        ],
+        [
+          "Nirnaeth Arnoediad",
+          "Maedhros rallied his allies for a decisive blow against Angband. The day ended in defeat and in Húrin's capture, and the annals remember it as the Battle of Unnumbered Tears.",
+          null
+        ],
+        [
+          "Beren and Lúthien",
+          "Thingol would let Beren marry Lúthien only if he brought back a jewel from Morgoth's Iron Crown. They went to Angband together: without Lúthien's song, Beren would never have reached the crown.",
+          null
+        ],
+        [
+          "The Children of Húrin",
+          "Túrin tracked down Glaurung and dealt him a mortal wound, but victory did not lift his family's curse. The truth the dying dragon revealed to Nienor was the last grief of the House of Húrin.",
+          null
+        ],
+        [
+          "The Fall of Doriath",
+          "The Silmaril was set in the Nauglamír, and the quarrel over the necklace cost Thingol his life. Later, the sons of Fëanor came for the same jewel, and Doriath did not survive the assault.",
+          null
+        ],
+        [
+          "The Fall of Gondolin",
+          "A ring of mountains hid Gondolin, and few knew its road. When the city fell, Idril led some of its people out through a secret passage; Tuor and their son Eärendil escaped with her.",
+          null
+        ],
+        [
+          "The War of Wrath",
+          "Eärendil crossed the sea to ask for aid for Elves and Men. The Host of the West defeated Morgoth, but the land itself did not escape: much of Beleriand sank beneath the sea.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "The Second Age",
+      "intro": "A seafaring kingdom rises in the west; in the east, Elven hammers ring. Roads and sea-lanes carry ties that will outlast Númenor and the people who first made them.",
+      "events": [
+        [
+          "The Founding of Númenor",
+          "Elros and Elrond were allowed to choose the people whose fate they would share. Elros chose mortality and became the first king of the island given to Men for their aid in the war against Morgoth.",
+          "Second Age 32"
+        ],
+        [
+          "The Rings of Power",
+          "A stranger called Annatar taught the smiths of Eregion the craft of rings. He was Sauron, and at Orodruin he forged a ring of his own in secret, to master those who wore the others.",
+          "c. Second Age 1500–1600"
+        ],
+        [
+          "The War of the Elves and Sauron",
+          "Once his design was laid bare, Sauron marched against Eregion. Celebrimbor was killed; Elrond withdrew with survivors and founded the refuge that would become Rivendell.",
+          "Second Age 1693–1701"
+        ],
+        [
+          "The Downfall of Númenor",
+          "Ar-Pharazôn sailed to the shores of Aman, believing immortality could be taken by force. Númenor sank, but the ships of Elendil and his sons survived and reached Middle-earth.",
+          "Second Age 3319"
+        ],
+        [
+          "Arnor and Gondor",
+          "The refugees of the drowned island built two realms at opposite ends of western Middle-earth. Elendil ruled Arnor in the north; Isildur and Anárion established Gondor in the south.",
+          "Second Age 3320"
+        ],
+        [
+          "The Last Alliance",
+          "The banners of Elendil and Gil-galad met before Mordor. They fell after bringing Sauron down, and Isildur cut the Ring from his hand and kept it.",
+          "Second Age 3430–3441"
+        ]
+      ]
+    },
+    {
+      "name": "The Third Age",
+      "intro": "From a riverbed to the fires of Orodruin, the Ring takes the long way round. The annals follow other tracks too: the halls reclaimed beneath the Lonely Mountain, the riders at Minas Tirith, and a ship waiting at the Grey Havens.",
+      "events": [
+        [
+          "The Death of Isildur",
+          "Isildur's company was ambushed at the Gladden Fields. He tried to escape by swimming, but the Ring slipped from his finger and the Anduin hid it for long ages.",
+          "Third Age 2"
+        ],
+        [
+          "The Coming of the Istari",
+          "The messengers from the West came in the likeness of old men. Gandalf, Saruman, and the other Istari were sent not to rule the peoples of Middle-earth, but to help them stand against Sauron for themselves.",
+          "c. Third Age 1000"
+        ],
+        [
+          "The Return to Erebor · 2941",
+          "Thorin's company reached the Lonely Mountain, but it was not a Dwarf who felled the dragon: Bard saw the gap in Smaug's armour and loosed his arrow. Before long, the dispute over the treasure brought the Battle of Five Armies to Erebor's gates.",
+          "Third Age 2941"
+        ],
+        [
+          "The Ring Is Found",
+          "In the dark beneath the Misty Mountains, Bilbo picked up something Gollum had lost. It helped him get out alive that day, and years later became the most dangerous thing Frodo inherited.",
+          "Third Age 2941"
+        ],
+        [
+          "The Fellowship of the Ring",
+          "At the Council of Elrond, no better way emerged than the one that looked almost impossible. Frodo volunteered to carry the Ring, and eight companions set out from Rivendell with him.",
+          "25 October–25 December, Third Age 3018"
+        ],
+        [
+          "The Fall of Isengard · 3019",
+          "Treebeard and the Ents came to Isengard and sent water through Saruman's forges. Walls and machinery gave way, but Saruman remained in the tower of Orthanc.",
+          "2–3 March, Third Age 3019"
+        ],
+        [
+          "The Pelennor Fields · 3019",
+          "The Riders of Rohan reached besieged Minas Tirith at dawn. On the Pelennor Fields, the Witch-king fell to Éowyn and Merry, neither of whom he would have thought a threat.",
+          "15 March, Third Age 3019"
+        ],
+        [
+          "The Black Gate · 3019",
+          "At the Morannon, the Host of the West challenged Sauron without hope of taking Mordor by force. While his gaze was fixed on the Black Gate, Frodo and Sam made for Mount Doom.",
+          "25 March, Third Age 3019"
+        ],
+        [
+          "The Fall of Sauron · 3019",
+          "At the fire where the Ring had been forged, Frodo could not give it up. Gollum took it and fell into the flames; Sauron's power perished with it.",
+          "25 March, Third Age 3019"
+        ]
+      ]
+    },
+    {
+      "name": "The Fourth Age",
+      "intro": "Where the war left ruins, people raise gates and plant gardens again. Those who remember the old world are leaving. Those who stay must decide how to live in what remains.",
+      "events": [
+        [
+          "On the Threshold of an Age: The Ring-bearers Depart",
+          "At the Grey Havens, the story of the last Keepers of the Rings in Middle-earth drew to a close. Elrond, Galadriel, and Gandalf sailed west with Bilbo and Frodo.",
+          "29 September, Third Age 3021"
+        ],
+        [
+          "The Reign of Elessar",
+          "Aragorn took the name Elessar and reunited the northern and southern kingdoms. After the war, his work lay in rebuilding towns and making peace where hostile borders had once stood.",
+          null
+        ],
+        [
+          "The Passing of the Elves",
+          "The Elves did not all leave in a day: ships continued to sail, and many stayed behind. But the old power of their realms faded, and the annals turned increasingly to the lives of Men.",
+          null
+        ],
+        [
+          "Sam and the Shire",
+          "At home, Sam did what victory over Sauron could never do: he planted the Shire's trees again. He raised a family, was elected mayor seven times, and in his old age, by family tradition, sailed west.",
+          null
+        ],
+        [
+          "Legolas and Gimli",
+          "After Aragorn's death, Legolas built a ship and left Middle-earth. Tradition says Gimli went with him, a rare occasion on which the road into the West opened to a Dwarf.",
+          "Fourth Age 120 (tradition concerning Gimli)"
+        ]
+      ]
+    }
+  ],
+  "places": [
+    {
+      "Аман": "Across the sea lay the land of the Valar. The Two Trees lit not the whole continent, but Valinor, beneath the western slopes of the Pelóri.",
+      "Средиземье": "Before the Sun first rose, Middle-earth lived beneath the stars. Less has come down to us about the shape of its eastern lands.",
+      "Валинор": "Here Telperion's silver light gave way to Laurelin's gold. The light that passed between them would later be held within the Silmarils.",
+      "Куивиэнен": "The first Elves opened their eyes beside these waters. By the time the later maps were drawn, the place itself could no longer be found.",
+      "Утумно": "Melkor's first stronghold lay far in the north. The Valar broke it when they resolved to protect the newly awakened Elves."
+    },
+    {
+      "Ангбанд": "The gates of Angband stood in northern Beleriand. Below the mountains Melkor held his armies, and over the fortress rose the peaks of Thangorodrim.",
+      "Дориат": "A stranger could lose the road in Thingol's woods before ever seeing a guard. Such was the Girdle of Melian; nevertheless, Beren found his way through.",
+      "Гондолин": "Turgon hid his white city within the Encircling Mountains. The secret of its road kept it safe for years; when that secret was lost, another hidden path let some of its people escape.",
+      "Гавани": "At the Mouths of Sirion the roads of refugees from ruined kingdoms came together. From these havens Eärendil put out to sea.",
+      "Западный Белерианд": "Between Sirion and the sea, the Noldor raised strongholds and gave refuge to their allies. In later atlases, many of these shores lie beneath the water."
+    },
+    {
+      "Нуменор": "An island rose in the midst of Belegaer and was given to Men. Its harbours welcomed ships from Middle-earth long before the sea closed over harbours and island alike.",
+      "Эрегион": "Mountain roads linked the workshops of Eregion to Dwarven Khazad-dûm. Here Celebrimbor and his fellow smiths built up the knowledge that brought Annatar to their door.",
+      "Линдон": "Gil-galad ruled on the coast west of the Blue Mountains, in lands that survived the ruin of Beleriand.",
+      "Мордор": "Within his mountain walls, Sauron raised Barad-dûr. Orodruin burned nearby, its fire destined to become part of the story of the One Ring."
+    },
+    {
+      "Шир": "To the great kingdoms, the Shire was a small place by the western road. To Bilbo and Frodo, it was where all roads began and where every homeward mile was counted.",
+      "Ривенделл": "Elrond's house stood in the valley of the Bruinen, a place where travellers found shelter and advice. At one of its councils, the fate of the Ring was decided.",
+      "Мория": "The stone halls of Khazad-dûm outlived their builders. The Fellowship had to find its way through the old kingdom, where their own lights were all that kept back the dark.",
+      "Лихолесье": "The road through the forest crossed Thranduil's lands, but the Elvenking did not rule the whole wood. In the south, Dol Guldur stood above the trees.",
+      "Рохан": "The pastures of the Rohirrim lie north of the White Mountains. Above Edoras stands Meduseld, the hall from which Théoden rode to war, not knowing whether he would see it again.",
+      "Гондор": "Gondor's roads carried grain, news, and reinforcements to its capital. When war came to Minas Tirith, the fate of the southern kingdom lay within its walls.",
+      "Минас-Тирит": "Seven rings of wall climb the slope of Mindolluin. Above them is the Citadel, from which the Stewards watched over the city as they waited for a king to return.",
+      "Минас Тирит": "Seven rings of wall climb the slope of Mindolluin. Above them is the Citadel, from which the Stewards watched over the city as they waited for a king to return.",
+      "Мордор": "On the map, Mordor looks like a bowl edged with mountains. To Frodo and Sam, each pass was a choice between the watch at the gates and a road with no promise of return.",
+      "Эдорас": "Meduseld, the hall of the kings of Rohan, stands high above the roofs of Edoras. Their burial mounds lie at the foot of the hill.",
+      "Андуин": "The Ring slipped from Isildur's hand into this river, and the Fellowship later came down it by boat. Each bend has its own chapter in the same story.",
+      "Ородруин": "Only in the volcano where Sauron made the Ring could it be destroyed. The journey ended not at a palace or fortress, but at a cleft in the rock, filled with fire.",
+      "Хоббитон": "Bag End lies under the Hill at Hobbiton. The road to the Lonely Mountain began at its round door.",
+      "Эребор": "After Smaug took the halls of the Lonely Mountain, its Dwarf-kings lived in exile for many years. Their people returned beneath the mountain after the dragon fell.",
+      "Изенгард": "Beneath Orthanc, Saruman built workshops and felled trees. The forest answered with the coming of the Ents.",
+      "Харад": "South of Gondor lie the wide lands which northern annals call Harad. No single people or kingdom can stand for them all."
+    },
+    {
+      "Серые Гавани": "Many Elves boarded their westbound ships here. For some, the Havens were still home; for others, they were already the last shore before the West.",
+      "Гондор": "After the War of the Ring the city walls still stood, but the borders had changed. Gondor became the southern half of Elessar's Reunited Kingdom.",
+      "Арнор": "The ruined lands of the old northern kingdom returned to the rule of Isildur's heir. The annals remember not only its kings, but the generations of Rangers who guarded its roads without a crown.",
+      "Шир": "The Shire survived the war and returned to its customs. Allegiance to Elessar's realm did not take away the Hobbits' right to govern themselves."
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Not all those who wander are lost",
+      "work": "J. R. R. Tolkien, The Fellowship of the Ring, Book I, ch. 10, ‘Strider’",
+      "url": "https://blogs.loc.gov/maps/2016/06/imaginary-maps-in-literature-and-beyond-not-all-those-who-wander-are-lost/",
+      "placement": "hero"
+    },
+    {
+      "text": "In a hole in the ground there lived…",
+      "work": "J. R. R. Tolkien, The Hobbit, ch. 1, ‘An Unexpected Party’ (opening)",
+      "url": "https://catdir.loc.gov/catdir/samples/hm051/98102207.html",
+      "placement": "shire"
+    }
+  ],
+  "pullLines": [
+    [
+      "The sea closed over Beleriand, but not over its story.",
+      "Original caption for the Beleriand plate"
+    ],
+    [
+      "One map shows the cities. Another shows the lives that bound them together.",
+      "Original caption for the kinship section"
+    ]
+  ],
+  "dateSource": "J. R. R. Tolkien, The Lord of the Rings, Appendix B, ‘The Tale of Years’.",
+  "sectionCopy": {
+    "hero": "Read the history of Middle-earth in its roads, its names, and its old maps. Start with any land: behind its outline is a story.",
+    "map": "Choose an age to see its shores. Hover to trace a land's outline, then click or tap to keep its entry beside the map.",
+    "timeline": "From Valinor's first light to the last ship at the Grey Havens. Choose an age and turn through its events.",
+    "lineage": "Follow a branch to see how one person's choice can echo across centuries. Kinship, marriage, and alliance are marked separately.",
+    "library": "Who people were, where they came from, and what mark they left on the annals. Search by name, byname, or people."
+  }
+}

@@ -1,0 +1,7140 @@
+{
+  "sources": {
+    "S1": "Дж. Р. Р. Толкин, «Сильмариллион», родословная I «Дом Финвэ»; главы 5, 6, 16, 24.",
+    "S2": "Дж. Р. Р. Толкин, «Сильмариллион», родословная II «Потомки Олвэ и Эльвэ»; главы 4, 19, 22, 24.",
+    "S3": "Дж. Р. Р. Толкин, «Сильмариллион», родословная III «Дом Беора», главы 17, 19, 21.",
+    "S4": "Дж. Р. Р. Толкин, «Сильмариллион», родословные IV–V «Дом Хадора и народ Халет»; главы 17, 18, 20, 21, 23.",
+    "UT": "Дж. Р. Р. Толкин, «Неоконченные предания», часть вторая, «Род Элроса: короли Нуменора» и «История Галадриэли и Келеборна».",
+    "PM": "Дж. Р. Р. Толкин, The Peoples of Middle-earth (HoMe XII), XI, «The Shibboleth of Fëanor» и редакторский комментарий Кристофера Толкина.",
+    "A": "Дж. Р. Р. Толкин, «Властелин колец», приложение А (I.ii–iii: «Королевства в изгнании» и «Эриадор, Арнор и наследники Исилдура»; I.v: «Повесть об Арагорне и Арвен»).",
+    "D": "Дж. Р. Р. Толкин, «Властелин колец», приложение А (III: «Народ Дурина», таблица рода гномов Эребора).",
+    "C": "Дж. Р. Р. Толкин, «Властелин колец», приложение С: родословные хоббитов.",
+    "B": "Дж. Р. Р. Толкин, «Властелин колец», приложение В: счет лет.",
+    "WJ": "Дж. Р. Р. Толкин, The War of the Jewels (HoMe XI), «The Later Quenta Silmarillion», гл. 14: родословные эдайн; «The Grey Annals» и «The Tale of Years». Годы по соответствующим авторским версиям, не единому окончательному календарю.",
+    "PE": "Дж. Р. Р. Толкин, The Peoples of Middle-earth (HoMe XII), VII «The Heirs of Elendil»; «Властелин колец», приложение А I.ii–iii."
+  },
+  "families": [
+    {
+      "id": "finwe",
+      "name": "Дом Финвэ",
+      "root": "finwe",
+      "members": [
+        "finwe",
+        "miriel",
+        "indis",
+        "feanor",
+        "nerdanel",
+        "maedhros",
+        "maglor",
+        "celegorm",
+        "caranthir",
+        "curufin",
+        "amrod",
+        "amras",
+        "celebrimbor",
+        "fingolfin",
+        "anaire",
+        "fingon",
+        "turgon",
+        "elenwe",
+        "aredhel",
+        "eol",
+        "maeglin",
+        "idril",
+        "finarfin",
+        "earwen",
+        "finrod",
+        "orodreth",
+        "angrod",
+        "aegnor",
+        "galadriel",
+        "finduilas",
+        "gil-galad",
+        "findis",
+        "irime",
+        "argon",
+        "eldalote",
+        "faniel",
+        "olwe",
+        "celeborn",
+        "celebrian",
+        "tuor",
+        "earendil",
+        "elrond",
+        "elros",
+        "elladan",
+        "elrohir",
+        "arwen"
+      ],
+      "note": "Основа — опубликованная таблица; поздние и черновые варианты показаны отдельно, не как одновременные родители.",
+      "source": "S1"
+    },
+    {
+      "id": "sindar",
+      "name": "Олвэ, Тингол и Лутиэн",
+      "root": "elwe",
+      "members": [
+        "olwe",
+        "elwe",
+        "elwe-family",
+        "galadhon",
+        "galathil",
+        "melian",
+        "luthien",
+        "dior",
+        "nimloth",
+        "elured",
+        "elurin",
+        "elwing",
+        "celeborn",
+        "celebrian",
+        "earwen",
+        "finarfin",
+        "galadriel",
+        "beren",
+        "earendil",
+        "elrond",
+        "elros",
+        "elladan",
+        "elrohir",
+        "arwen",
+        "eldarion",
+        "daughters-aragorn"
+      ],
+      "note": "Ветка братьев Олвэ и Эльвэ. Происхождение Келеборна приводится как вариант, не как единственный канон.",
+      "source": "S2"
+    },
+    {
+      "id": "beor",
+      "name": "Дом Беора",
+      "root": "beor",
+      "members": [
+        "beor",
+        "baran",
+        "belen",
+        "boron",
+        "boromir-beor",
+        "bregor",
+        "bregolas",
+        "barahir",
+        "emeldir",
+        "beren",
+        "baragund",
+        "belegund",
+        "morwen",
+        "rian",
+        "andreth",
+        "bregil",
+        "hiril",
+        "luthien",
+        "dior",
+        "elwing",
+        "hurin",
+        "huor",
+        "tuor",
+        "turin",
+        "lalaith",
+        "nienor",
+        "beril-beor",
+        "beren-beor-older",
+        "gilwen"
+      ],
+      "note": "Опорные линии: Берен; сестры двоюродного поколения Морвен и Риан и их семьи.",
+      "source": "S3"
+    },
+    {
+      "id": "hador",
+      "name": "Дом Хадора и народ Халет",
+      "root": "hador",
+      "members": [
+        "marach",
+        "malach",
+        "magor",
+        "hathol",
+        "hador",
+        "gildis",
+        "galdor",
+        "gloredhel",
+        "gundor",
+        "hareth",
+        "halmir",
+        "haldir-haleth",
+        "handir",
+        "brandir",
+        "hurin",
+        "huor",
+        "turin",
+        "lalaith",
+        "nienor",
+        "tuor",
+        "earendil",
+        "morwen",
+        "rian",
+        "idril",
+        "elwing",
+        "elrond",
+        "elros"
+      ],
+      "note": "Ветки Хурина, Хуора и семьи Хальдира. Не восстанавливает неназванные поколения.",
+      "source": "S4"
+    },
+    {
+      "id": "pereldar",
+      "name": "Эарендил, Элронд и Элрос",
+      "root": "earendil",
+      "members": [
+        "beren",
+        "luthien",
+        "dior",
+        "nimloth",
+        "elwing",
+        "tuor",
+        "idril",
+        "earendil",
+        "elrond",
+        "elros",
+        "elladan",
+        "elrohir",
+        "arwen",
+        "eldarion",
+        "daughters-aragorn",
+        "galadriel",
+        "celeborn",
+        "celebrian",
+        "aragorn-ii",
+        "vardamir",
+        "tindomiel",
+        "manwendil",
+        "atanalcar",
+        "tar-amandil"
+      ],
+      "note": "Связь домов эльфов и людей, две судьбы братьев и повторное соединение ветвей через брак Арагорна и Арвен.",
+      "source": "S2"
+    },
+    {
+      "id": "numenor",
+      "name": "Элрос и владыки Андуниэ",
+      "root": "elros",
+      "members": [
+        "elros",
+        "vardamir",
+        "tindomiel",
+        "manwendil",
+        "atanalcar",
+        "tar-amandil",
+        "tar-elendil",
+        "silmarien",
+        "isilme",
+        "tar-meneldur",
+        "elatan",
+        "valandil-andunie",
+        "numendil",
+        "amandil",
+        "elendil",
+        "isildur",
+        "anarion",
+        "aragorn-ii"
+      ],
+      "note": "Линия до Сильмариэн и ветвь владык Андуниэ. Не полный список монархов Нуменора; неназванные промежутки отмечены.",
+      "source": "UT"
+    },
+    {
+      "id": "isildur",
+      "name": "Северная линия Исилдура",
+      "root": "isildur",
+      "members": [
+        "elendil",
+        "isildur",
+        "anarion",
+        "meneldil",
+        "elendur-isildur",
+        "aratan",
+        "ciryon",
+        "valandil",
+        "eldacar-arnor",
+        "arantar",
+        "tarcil",
+        "tarondor-arnor",
+        "valandur",
+        "elendur-arnor",
+        "earendur-arnor",
+        "amlaith",
+        "beleg-arnor",
+        "mallor",
+        "celepharn",
+        "celebrindor",
+        "malvegil",
+        "argeleb-i",
+        "arveleg-i",
+        "araphor",
+        "argeleb-ii",
+        "arvegil",
+        "arveleg-ii",
+        "araval",
+        "araphant",
+        "arvedui",
+        "firiel",
+        "ondoher",
+        "aranarth",
+        "arahael",
+        "aranuir",
+        "aravir",
+        "aragorn-i",
+        "araglas",
+        "arahad-i",
+        "aragost",
+        "aravorn",
+        "arahad-ii",
+        "arassuil",
+        "arathorn-i",
+        "argonui",
+        "arador",
+        "arathorn-ii",
+        "gilraen",
+        "dirhael",
+        "ivorwen",
+        "aragorn-ii",
+        "arwen",
+        "eldarion",
+        "daughters-aragorn",
+        "amandil"
+      ],
+      "note": "Все правители северной линии, перечисленные в Приложении А от Исилдура до Элессара. Королевская преемственность не заменяет родственные связи.",
+      "source": "A"
+    },
+    {
+      "id": "durin",
+      "name": "Гномы Эребора",
+      "root": "durin-vi",
+      "members": [
+        "durin-i",
+        "durin-vi",
+        "nain-i",
+        "thrain-i",
+        "thorin-i",
+        "gloin-king",
+        "oin-king",
+        "nain-ii",
+        "dain-i",
+        "borin",
+        "thror",
+        "fror",
+        "gror",
+        "farin",
+        "thrain-ii",
+        "nain-gror",
+        "fundin",
+        "groin",
+        "thorin-ii",
+        "frerin",
+        "dis",
+        "dain-ii",
+        "balin",
+        "dwalin",
+        "oin-companion",
+        "gloin-companion",
+        "fili",
+        "kili",
+        "thorin-iii",
+        "durin-vii",
+        "gimli"
+      ],
+      "note": "Названные члены древа гномов Эребора в Приложении А. Древо не заполняет разрыв до Дурина VI или после Торина III.",
+      "source": "D"
+    },
+    {
+      "id": "baggins",
+      "name": "Бэггинсы и Саквиль-Бэггинсы",
+      "root": "balbo",
+      "members": [
+        "balbo",
+        "berylla",
+        "mungo",
+        "pansy",
+        "ponto-i",
+        "largo",
+        "lily-baggins",
+        "laura-grubb",
+        "bungo",
+        "beba",
+        "longo",
+        "linda",
+        "bingo",
+        "camellia",
+        "otho",
+        "lobelia",
+        "lotho",
+        "rosa-baggins",
+        "tanta",
+        "fosco",
+        "ruby-bolger",
+        "dora",
+        "drogo",
+        "dudo",
+        "bilbo",
+        "frodo",
+        "belladonna",
+        "primula",
+        "hildigrim",
+        "polo",
+        "posco",
+        "prisca",
+        "ponto-ii",
+        "porto",
+        "peony",
+        "angelica",
+        "daisy-baggins",
+        "falco",
+        "poppy",
+        "odo-proudfoot",
+        "olo-proudfoot",
+        "sancho-proudfoot",
+        "gilly-brownlock",
+        "mimosa-bunce",
+        "wilbald",
+        "bodo-proudfoot",
+        "chica-chubb",
+        "milo-burrows",
+        "griffo",
+        "filbert-bolger",
+        "fastolph-bolger",
+        "rudigar-bolger",
+        "mirabella"
+      ],
+      "note": "Основные ветви Бильбо, Фродо, Ото и Лото, со связями к Тукам и Брендибакам; не все боковые ветви Приложения С.",
+      "source": "C"
+    },
+    {
+      "id": "took",
+      "name": "Туки и Брендибаки",
+      "root": "gerontius",
+      "members": [
+        "isengrim-ii",
+        "isumbras-iii",
+        "ferumbras-ii",
+        "fortinbras-i",
+        "gerontius",
+        "adamanta",
+        "isengrim-iii",
+        "isumbras-iv",
+        "hildigrim",
+        "isembold",
+        "hildifons",
+        "hildibrand",
+        "belladonna",
+        "donnamira",
+        "mirabella",
+        "isengar",
+        "fortinbras-ii",
+        "ferumbras-iii",
+        "adalgrim",
+        "paladin-ii",
+        "eglantine",
+        "esmeralda",
+        "pearl",
+        "pimpernel",
+        "pervinca",
+        "pippin",
+        "diamond",
+        "faramir-took",
+        "gormadoc",
+        "malva",
+        "maddoc",
+        "marmadoc",
+        "adaldrida",
+        "gorbadoc",
+        "rorymac",
+        "primula",
+        "saradoc",
+        "merimac",
+        "merry",
+        "estella",
+        "bungo",
+        "bilbo",
+        "drogo",
+        "frodo",
+        "rosa-baggins",
+        "goldilocks",
+        "hildigard",
+        "isembard",
+        "bandobras"
+      ],
+      "note": "Избранные ветви Старого Тука, Мерри, Пиппина, Бильбо и Фродо. Годы по летосчислению Шира.",
+      "source": "C"
+    },
+    {
+      "id": "gamgee",
+      "name": "Гэмджи, Садовники и Фэйрбэрны",
+      "root": "samwise",
+      "members": [
+        "hobson",
+        "andwise",
+        "hamfast",
+        "bell",
+        "hamson",
+        "halfred",
+        "daisy-gamgee",
+        "may-gamgee",
+        "samwise",
+        "marigold",
+        "rose-cotton",
+        "tolman-cotton",
+        "lily-brown",
+        "elanor",
+        "frodo-gardner",
+        "rose-gardner",
+        "merry-gardner",
+        "pippin-gardner",
+        "goldilocks",
+        "hamfast-gardner",
+        "daisy-gardner",
+        "primrose-gardner",
+        "bilbo-gardner",
+        "ruby-gardner",
+        "robin-gardner",
+        "tolman-gardner",
+        "fastred",
+        "elfstan",
+        "holfast",
+        "harding",
+        "pippin",
+        "faramir-took",
+        "hamfast-gamwich",
+        "wiseman",
+        "hob-gammidge"
+      ],
+      "note": "Прямая ветвь Гэмджи, все тринадцать названных детей Сэма и Розы и связь с Туками; боковые ветви не исчерпаны.",
+      "source": "C"
+    }
+  ],
+  "people": {
+    "finwe": {
+      "name": "Финвэ",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "years-of-trees",
+          "year": 1495,
+          "source": "WJ"
+        }
+      ],
+      "source": "S1"
+    },
+    "miriel": {
+      "name": "Мириэль Сериндэ",
+      "dates": [],
+      "source": "S1"
+    },
+    "indis": {
+      "name": "Индис",
+      "dates": [],
+      "source": "S1"
+    },
+    "feanor": {
+      "name": "Феанор",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "years-of-trees",
+          "year": 1497,
+          "source": "WJ"
+        }
+      ],
+      "source": "S1"
+    },
+    "nerdanel": {
+      "name": "Нерданэль",
+      "dates": [],
+      "source": "S1"
+    },
+    "maedhros": {
+      "name": "Маэдрос",
+      "dates": [],
+      "source": "S1"
+    },
+    "maglor": {
+      "name": "Маглор",
+      "dates": [],
+      "source": "S1"
+    },
+    "celegorm": {
+      "name": "Келегорм",
+      "dates": [],
+      "source": "S1"
+    },
+    "caranthir": {
+      "name": "Карантир",
+      "dates": [],
+      "source": "S1"
+    },
+    "curufin": {
+      "name": "Куруфин",
+      "dates": [],
+      "source": "S1"
+    },
+    "amrod": {
+      "name": "Амрод",
+      "dates": [],
+      "source": "S1"
+    },
+    "amras": {
+      "name": "Амрас",
+      "dates": [],
+      "source": "S1"
+    },
+    "celebrimbor": {
+      "name": "Келебримбор",
+      "dates": [],
+      "source": "S1"
+    },
+    "fingolfin": {
+      "name": "Финголфин",
+      "dates": [],
+      "source": "S1"
+    },
+    "anaire": {
+      "name": "Анаирэ",
+      "dates": [],
+      "source": "S1"
+    },
+    "fingon": {
+      "name": "Фингон",
+      "dates": [],
+      "source": "S1"
+    },
+    "turgon": {
+      "name": "Тургон",
+      "dates": [],
+      "source": "S1"
+    },
+    "elenwe": {
+      "name": "Эленвэ",
+      "dates": [],
+      "source": "S1"
+    },
+    "aredhel": {
+      "name": "Арэдель",
+      "dates": [],
+      "source": "S1"
+    },
+    "eol": {
+      "name": "Эол",
+      "dates": [],
+      "source": "S1"
+    },
+    "maeglin": {
+      "name": "Маэглин",
+      "dates": [],
+      "source": "S1"
+    },
+    "idril": {
+      "name": "Идриль",
+      "dates": [],
+      "source": "S1"
+    },
+    "finarfin": {
+      "name": "Финарфин",
+      "dates": [],
+      "source": "S1"
+    },
+    "earwen": {
+      "name": "Эарвен",
+      "dates": [],
+      "source": "S1"
+    },
+    "finrod": {
+      "name": "Финрод Фелагунд",
+      "dates": [],
+      "source": "S1"
+    },
+    "orodreth": {
+      "name": "Ородрет",
+      "dates": [],
+      "source": "S1",
+      "note": "Сын Финарфина в опубликованном «Сильмариллионе»; сын Ангрода в поздней родословной."
+    },
+    "angrod": {
+      "name": "Ангрод",
+      "dates": [],
+      "source": "S1"
+    },
+    "aegnor": {
+      "name": "Аэгнор",
+      "dates": [],
+      "source": "S1"
+    },
+    "galadriel": {
+      "name": "Галадриэль",
+      "dates": [
+        {
+          "kind": "departure",
+          "era": "third",
+          "year": 3021
+        }
+      ],
+      "source": "S1",
+      "note": "Отплыла в Аман в конце Третьей эпохи."
+    },
+    "finduilas": {
+      "name": "Финдуилас",
+      "dates": [],
+      "source": "S1"
+    },
+    "gil-galad": {
+      "name": "Гил-галад",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 3441
+        }
+      ],
+      "source": "S1",
+      "note": "В опубликованном «Сильмариллионе» сын Фингона; в позднем варианте сын Ородрета."
+    },
+    "findis": {
+      "name": "Финдис",
+      "dates": [],
+      "source": "PM",
+      "note": "Указана как дочь Финвэ и Индис в поздних материалах."
+    },
+    "irime": {
+      "name": "Иримэ (Лалвэн)",
+      "dates": [],
+      "source": "PM",
+      "note": "Указана как дочь Финвэ и Индис в поздних материалах."
+    },
+    "argon": {
+      "name": "Аргон (Аракано)",
+      "dates": [],
+      "source": "PM",
+      "note": "Младший сын Финголфина и Анаирэ в поздних материалах, не в опубликованной таблице."
+    },
+    "eldalote": {
+      "name": "Эльдалотэ (Эделлос)",
+      "dates": [],
+      "source": "PM",
+      "note": "Жена Ангрода в поздних материалах."
+    },
+    "faniel": {
+      "name": "Фаниэль",
+      "dates": [],
+      "source": "PM",
+      "note": "Дочь Финвэ и Индис в некоторых черновых таблицах, отсутствует в позднем очерке."
+    },
+    "olwe": {
+      "name": "Олвэ",
+      "dates": [],
+      "source": "S2"
+    },
+    "elwe": {
+      "name": "Эльвэ Тингол",
+      "dates": [],
+      "source": "S2"
+    },
+    "elwe-family": {
+      "name": "Элмо",
+      "dates": [],
+      "source": "UT",
+      "note": "Брат Тингола в одном из поздних текстов, не во всех версиях. Связь обозначена как вариант."
+    },
+    "galadhon": {
+      "name": "Галадон",
+      "dates": [],
+      "source": "UT",
+      "note": "Отец Келеборна в одной из родословных. Связь обозначена как вариант."
+    },
+    "galathil": {
+      "name": "Галатиль",
+      "dates": [],
+      "source": "UT",
+      "note": "Отец Нимлот в одной из родословных. Связь обозначена как вариант."
+    },
+    "melian": {
+      "name": "Мелиан",
+      "dates": [],
+      "source": "S2"
+    },
+    "luthien": {
+      "name": "Лутиэн",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 503,
+          "source": "WJ"
+        }
+      ],
+      "source": "S2",
+      "note": "Указана поздняя датировка окончательной смерти; Лутиэн вернулась из чертогов Мандоса и приняла смертную судьбу."
+    },
+    "dior": {
+      "name": "Диор",
+      "dates": [],
+      "source": "S2"
+    },
+    "nimloth": {
+      "name": "Нимлот",
+      "dates": [],
+      "source": "S2"
+    },
+    "elured": {
+      "name": "Элурэд",
+      "dates": [],
+      "source": "S2"
+    },
+    "elurin": {
+      "name": "Элурин",
+      "dates": [],
+      "source": "S2"
+    },
+    "elwing": {
+      "name": "Эльвинг",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 503,
+          "source": "WJ"
+        }
+      ],
+      "source": "S2",
+      "note": "Дата рождения по поздней «Повести лет». Ее брак с Эарендилом соединил ветви Тингола, Беора, Хадора и Финвэ."
+    },
+    "celeborn": {
+      "name": "Келеборн",
+      "dates": [],
+      "source": "S2",
+      "note": "Происхождение имеет варианты: синда из рода Тингола или Телепорно, родич Олвэ."
+    },
+    "celebrian": {
+      "name": "Келебриан",
+      "dates": [
+        {
+          "kind": "departure",
+          "era": "third",
+          "year": 2510
+        }
+      ],
+      "source": "S2",
+      "note": "Отплыла на Запад в Третью эпоху."
+    },
+    "beor": {
+      "name": "Беор Старый",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 262,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 355,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "baran": {
+      "name": "Баран",
+      "dates": [],
+      "source": "S3"
+    },
+    "belen": {
+      "name": "Белен",
+      "dates": [],
+      "source": "S3"
+    },
+    "boron": {
+      "name": "Борон",
+      "dates": [],
+      "source": "S3"
+    },
+    "boromir-beor": {
+      "name": "Боромир из дома Беора",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 338,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 432,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "bregor": {
+      "name": "Брегор",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 359,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 448,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "bregolas": {
+      "name": "Бреголас",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 393,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 455,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "barahir": {
+      "name": "Барахир",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 400,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 460,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "emeldir": {
+      "name": "Эмельдир",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 406,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "beren": {
+      "name": "Берен",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 432,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 503,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3",
+      "note": "Указана поздняя датировка окончательной смерти; в рассказе Берен умирает и возвращается."
+    },
+    "baragund": {
+      "name": "Барагунд",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 420,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 460,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "belegund": {
+      "name": "Белегунд",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 422,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 460,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "morwen": {
+      "name": "Морвен",
+      "dates": [],
+      "source": "S3"
+    },
+    "rian": {
+      "name": "Риан",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 450,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 472,
+          "source": "WJ"
+        }
+      ],
+      "source": "S3"
+    },
+    "andreth": {
+      "name": "Андрэт",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 361,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 455,
+          "source": "WJ"
+        }
+      ],
+      "source": "WJ"
+    },
+    "bregil": {
+      "name": "Брегиль",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 386,
+          "source": "WJ"
+        }
+      ],
+      "source": "WJ"
+    },
+    "hiril": {
+      "name": "Хирвэн",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 389,
+          "source": "WJ"
+        }
+      ],
+      "source": "WJ"
+    },
+    "marach": {
+      "name": "Марах",
+      "dates": [],
+      "source": "S4"
+    },
+    "malach": {
+      "name": "Малах Арадан",
+      "dates": [],
+      "source": "S4"
+    },
+    "magor": {
+      "name": "Магор",
+      "dates": [],
+      "source": "S4"
+    },
+    "hathol": {
+      "name": "Хатол",
+      "dates": [],
+      "source": "S4"
+    },
+    "hador": {
+      "name": "Хадор Златовласый",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 455,
+          "source": "WJ"
+        }
+      ],
+      "source": "S4"
+    },
+    "gildis": {
+      "name": "Гильдис",
+      "dates": [],
+      "source": "S4"
+    },
+    "galdor": {
+      "name": "Галдор Высокий",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 462,
+          "source": "WJ"
+        }
+      ],
+      "source": "S4"
+    },
+    "gloredhel": {
+      "name": "Глорэдель",
+      "dates": [],
+      "source": "S4"
+    },
+    "gundor": {
+      "name": "Гундор",
+      "dates": [],
+      "source": "S4"
+    },
+    "hareth": {
+      "name": "Харет",
+      "dates": [],
+      "source": "S4"
+    },
+    "halmir": {
+      "name": "Хальмир",
+      "dates": [],
+      "source": "S4"
+    },
+    "haldir-haleth": {
+      "name": "Хальдир из народа Халет",
+      "dates": [],
+      "source": "S4"
+    },
+    "handir": {
+      "name": "Хандир",
+      "dates": [],
+      "source": "S4"
+    },
+    "brandir": {
+      "name": "Брандир",
+      "dates": [],
+      "source": "S4"
+    },
+    "hurin": {
+      "name": "Хурин Талион",
+      "dates": [],
+      "source": "S4"
+    },
+    "huor": {
+      "name": "Хуор",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 444,
+          "source": "WJ"
+        },
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 472,
+          "source": "WJ"
+        }
+      ],
+      "source": "S4"
+    },
+    "turin": {
+      "name": "Турин Турамбар",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 499,
+          "source": "WJ"
+        }
+      ],
+      "source": "S4"
+    },
+    "lalaith": {
+      "name": "Лалайт",
+      "dates": [],
+      "source": "S4"
+    },
+    "nienor": {
+      "name": "Ниэнор",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "first",
+          "year": 499,
+          "source": "WJ"
+        }
+      ],
+      "source": "S4"
+    },
+    "tuor": {
+      "name": "Туор",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 472,
+          "source": "WJ"
+        }
+      ],
+      "source": "S4"
+    },
+    "earendil": {
+      "name": "Эарендил",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 503,
+          "source": "WJ"
+        }
+      ],
+      "source": "S4",
+      "note": "Дата рождения по поздней «Повести лет». Мореплаватель из рода Хадора и дома Финвэ."
+    },
+    "elrond": {
+      "name": "Элронд",
+      "dates": [
+        {
+          "kind": "departure",
+          "era": "third",
+          "year": 3021
+        },
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 532,
+          "source": "WJ"
+        }
+      ],
+      "source": "S2",
+      "note": "Отплыл на Запад в конце Третьей эпохи."
+    },
+    "elros": {
+      "name": "Элрос Тар-Миньятур",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 442
+        },
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 532,
+          "source": "WJ"
+        }
+      ],
+      "source": "S2",
+      "note": "Первый король Нуменора; выбрал судьбу людей."
+    },
+    "elladan": {
+      "name": "Элладан",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 130
+        }
+      ],
+      "source": "S2"
+    },
+    "elrohir": {
+      "name": "Элрохир",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 130
+        }
+      ],
+      "source": "S2"
+    },
+    "arwen": {
+      "name": "Арвен Ундомиэль",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 241
+        },
+        {
+          "kind": "death",
+          "era": "fourth",
+          "year": 121
+        },
+        {
+          "kind": "marriage",
+          "era": "third",
+          "year": 3019
+        }
+      ],
+      "source": "S2",
+      "note": "Дочь Элронда и Келебриан; выбрала судьбу смертных."
+    },
+    "eldarion": {
+      "name": "Эльдарион",
+      "dates": [],
+      "source": "S2",
+      "note": "Сын Арагорна и Арвен; год рождения в опубликованных приложениях не указан."
+    },
+    "daughters-aragorn": {
+      "name": "Дочери Арагорна и Арвен",
+      "dates": [],
+      "source": "S2",
+      "note": "Дочери упомянуты в Приложении А, но имена и точное число не названы."
+    },
+    "vardamir": {
+      "name": "Вардамир Нолимон",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "second",
+          "year": 61
+        },
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 471
+        }
+      ],
+      "source": "UT"
+    },
+    "tindomiel": {
+      "name": "Тиндомиэль",
+      "dates": [],
+      "source": "UT"
+    },
+    "manwendil": {
+      "name": "Манвендиль",
+      "dates": [],
+      "source": "UT"
+    },
+    "atanalcar": {
+      "name": "Атаналькар",
+      "dates": [],
+      "source": "UT"
+    },
+    "tar-amandil": {
+      "name": "Тар-Амандиль",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "second",
+          "year": 192
+        },
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 603
+        }
+      ],
+      "source": "UT"
+    },
+    "tar-elendil": {
+      "name": "Тар-Элендиль",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "second",
+          "year": 350
+        },
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 751
+        }
+      ],
+      "source": "UT"
+    },
+    "silmarien": {
+      "name": "Сильмариэн",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "second",
+          "year": 521
+        }
+      ],
+      "source": "UT"
+    },
+    "isilme": {
+      "name": "Исильмэ",
+      "dates": [],
+      "source": "UT"
+    },
+    "tar-meneldur": {
+      "name": "Тар-Менельдур",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "second",
+          "year": 543
+        },
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 942
+        }
+      ],
+      "source": "UT"
+    },
+    "elatan": {
+      "name": "Элатан из Андуниэ",
+      "dates": [],
+      "source": "UT"
+    },
+    "valandil-andunie": {
+      "name": "Валандиль из Андуниэ",
+      "dates": [],
+      "source": "UT",
+      "note": "Первый владыка Андуниэ; не Валандиль, сын Исилдура."
+    },
+    "numendil": {
+      "name": "Нумендиль",
+      "dates": [],
+      "source": "UT",
+      "note": "Пропущенные поколения между первым и поздними владыками не реконструируются."
+    },
+    "amandil": {
+      "name": "Амандиль",
+      "dates": [],
+      "source": "UT",
+      "note": "Последний владыка Андуниэ; не король Тар-Амандиль."
+    },
+    "elendil": {
+      "name": "Элендиль",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 3441
+        }
+      ],
+      "source": "A"
+    },
+    "isildur": {
+      "name": "Исилдур",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2
+        }
+      ],
+      "source": "A"
+    },
+    "anarion": {
+      "name": "Анарион",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "second",
+          "year": 3440
+        }
+      ],
+      "source": "A"
+    },
+    "meneldil": {
+      "name": "Менельдиль",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 158
+        }
+      ],
+      "source": "A"
+    },
+    "elendur-isildur": {
+      "name": "Элендур, сын Исилдура",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2
+        }
+      ],
+      "source": "A"
+    },
+    "aratan": {
+      "name": "Аратан",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2
+        }
+      ],
+      "source": "A"
+    },
+    "ciryon": {
+      "name": "Кирион",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2
+        }
+      ],
+      "source": "A"
+    },
+    "valandil": {
+      "name": "Валандиль",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 249
+        }
+      ],
+      "source": "A"
+    },
+    "eldacar-arnor": {
+      "name": "Эльдакар Арнорский",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 339
+        }
+      ],
+      "source": "A"
+    },
+    "arantar": {
+      "name": "Арантар",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 435
+        }
+      ],
+      "source": "A"
+    },
+    "tarcil": {
+      "name": "Таркиль",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 515
+        }
+      ],
+      "source": "A"
+    },
+    "tarondor-arnor": {
+      "name": "Тарондор Арнорский",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 602
+        }
+      ],
+      "source": "A"
+    },
+    "valandur": {
+      "name": "Валандур",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 652
+        }
+      ],
+      "source": "A"
+    },
+    "elendur-arnor": {
+      "name": "Элендур Арнорский",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 777
+        }
+      ],
+      "source": "A"
+    },
+    "earendur-arnor": {
+      "name": "Эарендур Арнорский",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 861
+        }
+      ],
+      "source": "A"
+    },
+    "amlaith": {
+      "name": "Амлайт из Форноста",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 946
+        }
+      ],
+      "source": "A"
+    },
+    "beleg-arnor": {
+      "name": "Белег Артэдайнский",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1029
+        }
+      ],
+      "source": "A"
+    },
+    "mallor": {
+      "name": "Маллор",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1110
+        }
+      ],
+      "source": "A"
+    },
+    "celepharn": {
+      "name": "Келефарн",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1191
+        }
+      ],
+      "source": "A"
+    },
+    "celebrindor": {
+      "name": "Келебриндор",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1272
+        }
+      ],
+      "source": "A"
+    },
+    "malvegil": {
+      "name": "Мальвегиль",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1349
+        }
+      ],
+      "source": "A"
+    },
+    "argeleb-i": {
+      "name": "Аргелеб I",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1356
+        }
+      ],
+      "source": "A"
+    },
+    "arveleg-i": {
+      "name": "Арвелег I",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1409
+        }
+      ],
+      "source": "A"
+    },
+    "araphor": {
+      "name": "Арафор",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1589
+        }
+      ],
+      "source": "A"
+    },
+    "argeleb-ii": {
+      "name": "Аргелеб II",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1670
+        }
+      ],
+      "source": "A"
+    },
+    "arvegil": {
+      "name": "Арвегиль",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1743
+        }
+      ],
+      "source": "A"
+    },
+    "arveleg-ii": {
+      "name": "Арвелег II",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1813
+        }
+      ],
+      "source": "A"
+    },
+    "araval": {
+      "name": "Аравал",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1891
+        }
+      ],
+      "source": "A"
+    },
+    "araphant": {
+      "name": "Арафант",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1964
+        }
+      ],
+      "source": "A"
+    },
+    "arvedui": {
+      "name": "Арведуи",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1975
+        }
+      ],
+      "source": "A"
+    },
+    "firiel": {
+      "name": "Фириэль",
+      "dates": [],
+      "source": "A",
+      "note": "Дочь короля Гондора Ондогера. Ее брак с Арведуи связал две королевские линии."
+    },
+    "ondoher": {
+      "name": "Ондогер",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1944
+        }
+      ],
+      "source": "A"
+    },
+    "aranarth": {
+      "name": "Аранарт",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2106
+        }
+      ],
+      "source": "A"
+    },
+    "arahael": {
+      "name": "Арахаэль",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2177
+        }
+      ],
+      "source": "A"
+    },
+    "aranuir": {
+      "name": "Арануир",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2247
+        }
+      ],
+      "source": "A"
+    },
+    "aravir": {
+      "name": "Аравир",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2319
+        }
+      ],
+      "source": "A"
+    },
+    "aragorn-i": {
+      "name": "Арагорн I",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2327
+        }
+      ],
+      "source": "A"
+    },
+    "araglas": {
+      "name": "Араглас",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2455
+        }
+      ],
+      "source": "A"
+    },
+    "arahad-i": {
+      "name": "Арахад I",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2523
+        }
+      ],
+      "source": "A"
+    },
+    "aragost": {
+      "name": "Арагост",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2588
+        }
+      ],
+      "source": "A"
+    },
+    "aravorn": {
+      "name": "Араворн",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2654
+        }
+      ],
+      "source": "A"
+    },
+    "arahad-ii": {
+      "name": "Арахад II",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2719
+        }
+      ],
+      "source": "A"
+    },
+    "arassuil": {
+      "name": "Арассуиль",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2784
+        }
+      ],
+      "source": "A"
+    },
+    "arathorn-i": {
+      "name": "Араторн I",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2848
+        }
+      ],
+      "source": "A"
+    },
+    "argonui": {
+      "name": "Аргонуи",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2912
+        }
+      ],
+      "source": "A"
+    },
+    "arador": {
+      "name": "Арадор",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2930
+        }
+      ],
+      "source": "A"
+    },
+    "arathorn-ii": {
+      "name": "Араторн II",
+      "dates": [
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2933
+        }
+      ],
+      "source": "A"
+    },
+    "gilraen": {
+      "name": "Гильраэнь",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2907
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 3007
+        }
+      ],
+      "source": "A"
+    },
+    "dirhael": {
+      "name": "Дирхаэль",
+      "dates": [],
+      "source": "A"
+    },
+    "ivorwen": {
+      "name": "Иворвэнь",
+      "dates": [],
+      "source": "A"
+    },
+    "aragorn-ii": {
+      "name": "Арагорн II Элессар",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2931
+        },
+        {
+          "kind": "death",
+          "era": "fourth",
+          "year": 120
+        },
+        {
+          "kind": "coronation",
+          "era": "third",
+          "year": 3019
+        },
+        {
+          "kind": "marriage",
+          "era": "third",
+          "year": 3019
+        }
+      ],
+      "source": "A",
+      "note": "Стал королем Воссоединенного королевства в 3019 году Третьей эпохи."
+    },
+    "durin-i": {
+      "name": "Дурин Бессмертный",
+      "dates": [],
+      "source": "D",
+      "note": "Прародитель; последующие правители считались его возвращениями. Промежуточные поколения до Дурина VI не восстановлены."
+    },
+    "durin-vi": {
+      "name": "Дурин VI",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 1731
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1980
+        }
+      ],
+      "source": "D"
+    },
+    "nain-i": {
+      "name": "Наин I",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 1832
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 1981
+        }
+      ],
+      "source": "D"
+    },
+    "thrain-i": {
+      "name": "Траин I",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 1934
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2190
+        }
+      ],
+      "source": "D"
+    },
+    "thorin-i": {
+      "name": "Торин I",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2035
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2289
+        }
+      ],
+      "source": "D"
+    },
+    "gloin-king": {
+      "name": "Глоин, король",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2136
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2385
+        }
+      ],
+      "source": "D"
+    },
+    "oin-king": {
+      "name": "Оин, король",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2238
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2488
+        }
+      ],
+      "source": "D"
+    },
+    "nain-ii": {
+      "name": "Наин II",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2338
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2585
+        }
+      ],
+      "source": "D"
+    },
+    "dain-i": {
+      "name": "Даин I",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2440
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2589
+        }
+      ],
+      "source": "D"
+    },
+    "borin": {
+      "name": "Борин",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2450
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2711
+        }
+      ],
+      "source": "D"
+    },
+    "thror": {
+      "name": "Трор",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2542
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2790
+        }
+      ],
+      "source": "D"
+    },
+    "fror": {
+      "name": "Фрор",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2552
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2589
+        }
+      ],
+      "source": "D"
+    },
+    "gror": {
+      "name": "Грор",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2563
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2805
+        }
+      ],
+      "source": "D"
+    },
+    "farin": {
+      "name": "Фарин",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2560
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2803
+        }
+      ],
+      "source": "D"
+    },
+    "thrain-ii": {
+      "name": "Траин II",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2644
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2850
+        }
+      ],
+      "source": "D"
+    },
+    "nain-gror": {
+      "name": "Наин, сын Грора",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2665
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2799
+        }
+      ],
+      "source": "D"
+    },
+    "fundin": {
+      "name": "Фундин",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2662
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2799
+        }
+      ],
+      "source": "D"
+    },
+    "groin": {
+      "name": "Гроин",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2671
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2923
+        }
+      ],
+      "source": "D"
+    },
+    "thorin-ii": {
+      "name": "Торин II Дубощит",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2746
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2941
+        }
+      ],
+      "source": "D"
+    },
+    "frerin": {
+      "name": "Фрерин",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2751
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2799
+        }
+      ],
+      "source": "D"
+    },
+    "dis": {
+      "name": "Дис",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2760
+        }
+      ],
+      "source": "D",
+      "note": "Мать Фили и Кили; отец в родословной не назван."
+    },
+    "dain-ii": {
+      "name": "Даин II Железностоп",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2767
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 3019
+        }
+      ],
+      "source": "D"
+    },
+    "balin": {
+      "name": "Балин",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2763
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2994
+        }
+      ],
+      "source": "D"
+    },
+    "dwalin": {
+      "name": "Двалин",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2772
+        },
+        {
+          "kind": "death",
+          "era": "fourth",
+          "year": 91
+        }
+      ],
+      "source": "D"
+    },
+    "oin-companion": {
+      "name": "Оин, спутник Торина",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2774
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2994
+        }
+      ],
+      "source": "D"
+    },
+    "gloin-companion": {
+      "name": "Глоин, отец Гимли",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2783
+        },
+        {
+          "kind": "death",
+          "era": "fourth",
+          "year": 15
+        }
+      ],
+      "source": "D"
+    },
+    "fili": {
+      "name": "Фили",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2859
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2941
+        }
+      ],
+      "source": "D"
+    },
+    "kili": {
+      "name": "Кили",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2864
+        },
+        {
+          "kind": "death",
+          "era": "third",
+          "year": 2941
+        }
+      ],
+      "source": "D"
+    },
+    "thorin-iii": {
+      "name": "Торин III Камнешлем",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2866
+        }
+      ],
+      "source": "D"
+    },
+    "durin-vii": {
+      "name": "Дурин VII Последний",
+      "dates": [],
+      "source": "D",
+      "note": "Таблица не называет прямого отца; пунктир оставляет пробел."
+    },
+    "gimli": {
+      "name": "Гимли",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "third",
+          "year": 2879
+        },
+        {
+          "kind": "departure",
+          "era": "fourth",
+          "year": 120
+        }
+      ],
+      "source": "D",
+      "note": "Отплыл на Запад, согласно преданию, вместе с Леголасом. Дата смерти неизвестна."
+    },
+    "balbo": {
+      "name": "Бальбо Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1167
+        }
+      ],
+      "source": "C"
+    },
+    "berylla": {
+      "name": "Берилла Боффин",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1172
+        }
+      ],
+      "source": "C"
+    },
+    "mungo": {
+      "name": "Манго Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1207
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1300
+        }
+      ],
+      "source": "C"
+    },
+    "pansy": {
+      "name": "Пэнси Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1212
+        }
+      ],
+      "source": "C"
+    },
+    "ponto-i": {
+      "name": "Понто Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1216
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1311
+        }
+      ],
+      "source": "C"
+    },
+    "largo": {
+      "name": "Ларго Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1220
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1312
+        }
+      ],
+      "source": "C"
+    },
+    "lily-baggins": {
+      "name": "Лили Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1222
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1312
+        }
+      ],
+      "source": "C"
+    },
+    "laura-grubb": {
+      "name": "Лаура Грабб",
+      "dates": [],
+      "source": "C"
+    },
+    "bungo": {
+      "name": "Банго Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1246
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1326
+        }
+      ],
+      "source": "C"
+    },
+    "beba": {
+      "name": "Беба Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1256
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1356
+        }
+      ],
+      "source": "C"
+    },
+    "longo": {
+      "name": "Лонго Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1260
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1350
+        }
+      ],
+      "source": "C"
+    },
+    "linda": {
+      "name": "Линда Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1262
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1363
+        }
+      ],
+      "source": "C"
+    },
+    "bingo": {
+      "name": "Бинго Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1264
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1363
+        }
+      ],
+      "source": "C"
+    },
+    "camellia": {
+      "name": "Камелия Саквиль",
+      "dates": [],
+      "source": "C"
+    },
+    "otho": {
+      "name": "Ото Саквиль-Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1310
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1412
+        }
+      ],
+      "source": "C"
+    },
+    "lobelia": {
+      "name": "Лобелия Брейсгердл",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1318
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1420
+        }
+      ],
+      "source": "C"
+    },
+    "lotho": {
+      "name": "Лото Саквиль-Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1364
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1419
+        }
+      ],
+      "source": "C"
+    },
+    "rosa-baggins": {
+      "name": "Роза Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1256
+        }
+      ],
+      "source": "C"
+    },
+    "tanta": {
+      "name": "Танта Хорнблауэр",
+      "dates": [],
+      "source": "C"
+    },
+    "fosco": {
+      "name": "Фоско Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1264
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1360
+        }
+      ],
+      "source": "C"
+    },
+    "ruby-bolger": {
+      "name": "Руби Болджер",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1264
+        }
+      ],
+      "source": "C"
+    },
+    "dora": {
+      "name": "Дора Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1302
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1406
+        }
+      ],
+      "source": "C"
+    },
+    "drogo": {
+      "name": "Дрого Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1308
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1380
+        }
+      ],
+      "source": "C"
+    },
+    "dudo": {
+      "name": "Дудо Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1311
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1409
+        }
+      ],
+      "source": "C"
+    },
+    "bilbo": {
+      "name": "Бильбо Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1290
+        },
+        {
+          "kind": "departure",
+          "era": "third",
+          "year": 3021
+        }
+      ],
+      "source": "C",
+      "note": "Дата смерти не указана; отплыл на Запад."
+    },
+    "frodo": {
+      "name": "Фродо Бэггинс",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1368
+        },
+        {
+          "kind": "departure",
+          "era": "third",
+          "year": 3021
+        }
+      ],
+      "source": "C",
+      "note": "Дата смерти не указана; отплыл на Запад."
+    },
+    "isengrim-ii": {
+      "name": "Изенгрим II Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1020
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1122
+        }
+      ],
+      "source": "C"
+    },
+    "isumbras-iii": {
+      "name": "Изумбрас III Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1066
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1159
+        }
+      ],
+      "source": "C"
+    },
+    "ferumbras-ii": {
+      "name": "Ферумбрас II Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1101
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1201
+        }
+      ],
+      "source": "C"
+    },
+    "fortinbras-i": {
+      "name": "Фортинбрас I Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1145
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1248
+        }
+      ],
+      "source": "C"
+    },
+    "gerontius": {
+      "name": "Геронтиус, Старый Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1190
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1320
+        }
+      ],
+      "source": "C"
+    },
+    "adamanta": {
+      "name": "Адаманта Чабб",
+      "dates": [],
+      "source": "C"
+    },
+    "isengrim-iii": {
+      "name": "Изенгрим III Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1232
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1330
+        }
+      ],
+      "source": "C"
+    },
+    "isumbras-iv": {
+      "name": "Изумбрас IV Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1238
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1339
+        }
+      ],
+      "source": "C"
+    },
+    "hildigrim": {
+      "name": "Хильдигрим Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1240
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1341
+        }
+      ],
+      "source": "C"
+    },
+    "isembold": {
+      "name": "Изембольд Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1242
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1346
+        }
+      ],
+      "source": "C"
+    },
+    "hildifons": {
+      "name": "Хильдифонс Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1244
+        }
+      ],
+      "source": "C"
+    },
+    "hildibrand": {
+      "name": "Хильдибранд Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1249
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1334
+        }
+      ],
+      "source": "C"
+    },
+    "belladonna": {
+      "name": "Белладонна Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1252
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1334
+        }
+      ],
+      "source": "C"
+    },
+    "donnamira": {
+      "name": "Доннамира Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1256
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1348
+        }
+      ],
+      "source": "C"
+    },
+    "mirabella": {
+      "name": "Мирабелла Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1260
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1360
+        }
+      ],
+      "source": "C"
+    },
+    "isengar": {
+      "name": "Изенгар Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1262
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1360
+        }
+      ],
+      "source": "C"
+    },
+    "fortinbras-ii": {
+      "name": "Фортинбрас II Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1278
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1380
+        }
+      ],
+      "source": "C"
+    },
+    "ferumbras-iii": {
+      "name": "Ферумбрас III Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1316
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1415
+        }
+      ],
+      "source": "C"
+    },
+    "adalgrim": {
+      "name": "Адалгрим Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1280
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1382
+        }
+      ],
+      "source": "C"
+    },
+    "paladin-ii": {
+      "name": "Паладин II Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1333
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1434
+        }
+      ],
+      "source": "C"
+    },
+    "eglantine": {
+      "name": "Эглантина Бэнкс",
+      "dates": [],
+      "source": "C"
+    },
+    "esmeralda": {
+      "name": "Эсмеральда Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1336
+        }
+      ],
+      "source": "C"
+    },
+    "pearl": {
+      "name": "Перл Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1375
+        }
+      ],
+      "source": "C"
+    },
+    "pimpernel": {
+      "name": "Пимпернель Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1379
+        }
+      ],
+      "source": "C"
+    },
+    "pervinca": {
+      "name": "Первинка Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1385
+        }
+      ],
+      "source": "C"
+    },
+    "pippin": {
+      "name": "Перегрин Тук (Пиппин)",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1390
+        }
+      ],
+      "source": "C"
+    },
+    "diamond": {
+      "name": "Диаманта из Долгой Лощины",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1395
+        }
+      ],
+      "source": "C"
+    },
+    "faramir-took": {
+      "name": "Фарамир Тук",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1430
+        }
+      ],
+      "source": "C"
+    },
+    "gormadoc": {
+      "name": "Гормадок Брендибак",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1134
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1236
+        }
+      ],
+      "source": "C"
+    },
+    "malva": {
+      "name": "Мальва Хорнблауэр",
+      "dates": [],
+      "source": "C"
+    },
+    "maddoc": {
+      "name": "Маддок Брендибак",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1175
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1277
+        }
+      ],
+      "source": "C"
+    },
+    "marmadoc": {
+      "name": "Мармадок Брендибак",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1217
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1310
+        }
+      ],
+      "source": "C"
+    },
+    "adaldrida": {
+      "name": "Адальдрида Болджер",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1218
+        }
+      ],
+      "source": "C"
+    },
+    "gorbadoc": {
+      "name": "Горбадок Брендибак",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1260
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1363
+        }
+      ],
+      "source": "C"
+    },
+    "rorymac": {
+      "name": "Роримак Брендибак",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1302
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1408
+        }
+      ],
+      "source": "C"
+    },
+    "primula": {
+      "name": "Примула Брендибак",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1320
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1380
+        }
+      ],
+      "source": "C"
+    },
+    "saradoc": {
+      "name": "Сарадок Брендибак",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1340
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1432
+        }
+      ],
+      "source": "C"
+    },
+    "merimac": {
+      "name": "Меримак Брендибак",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1342
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1439
+        }
+      ],
+      "source": "C"
+    },
+    "merry": {
+      "name": "Мериадок Брендибак (Мерри)",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1382
+        }
+      ],
+      "source": "C"
+    },
+    "estella": {
+      "name": "Эстелла Болджер",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1385
+        }
+      ],
+      "source": "C"
+    },
+    "hamfast-gamwich": {
+      "name": "Хэмфаст из Гэмвича",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1160
+        }
+      ],
+      "source": "C"
+    },
+    "wiseman": {
+      "name": "Уайзмен Гэмвич",
+      "dates": [],
+      "source": "C"
+    },
+    "hob-gammidge": {
+      "name": "Хоб Гэммидж",
+      "dates": [],
+      "source": "C"
+    },
+    "hobson": {
+      "name": "Хобсон Гэмджи (Ропер)",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1285
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1384
+        }
+      ],
+      "source": "C"
+    },
+    "andwise": {
+      "name": "Эндуайз Ропер",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1323
+        }
+      ],
+      "source": "C"
+    },
+    "hamfast": {
+      "name": "Хэмфаст Гэмджи (Старик)",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1326
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1428
+        }
+      ],
+      "source": "C"
+    },
+    "bell": {
+      "name": "Белл Гудчайлд",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1328
+        }
+      ],
+      "source": "C"
+    },
+    "hamson": {
+      "name": "Хэмсон Гэмджи",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1365
+        }
+      ],
+      "source": "C"
+    },
+    "halfred": {
+      "name": "Халфред Гэмджи",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1369
+        }
+      ],
+      "source": "C"
+    },
+    "daisy-gamgee": {
+      "name": "Дейзи Гэмджи",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1372
+        }
+      ],
+      "source": "C"
+    },
+    "may-gamgee": {
+      "name": "Мэй Гэмджи",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1376
+        }
+      ],
+      "source": "C"
+    },
+    "samwise": {
+      "name": "Сэмуайз Гэмджи",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1380
+        },
+        {
+          "kind": "departure",
+          "era": "shire",
+          "year": 1482
+        }
+      ],
+      "source": "C",
+      "note": "Отплыл на Запад по семейному преданию, не дата смерти."
+    },
+    "marigold": {
+      "name": "Мэриголд Гэмджи",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1383
+        }
+      ],
+      "source": "C"
+    },
+    "rose-cotton": {
+      "name": "Роза Коттон",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1384
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1482
+        }
+      ],
+      "source": "C"
+    },
+    "tolman-cotton": {
+      "name": "Толман Коттон",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1341
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1440
+        }
+      ],
+      "source": "C"
+    },
+    "lily-brown": {
+      "name": "Лили Браун",
+      "dates": [],
+      "source": "C"
+    },
+    "elanor": {
+      "name": "Эланор Прекрасная",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1421
+        }
+      ],
+      "source": "C"
+    },
+    "frodo-gardner": {
+      "name": "Фродо Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1423
+        }
+      ],
+      "source": "C"
+    },
+    "rose-gardner": {
+      "name": "Роза Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1425
+        }
+      ],
+      "source": "C"
+    },
+    "merry-gardner": {
+      "name": "Мерри Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1427
+        }
+      ],
+      "source": "C"
+    },
+    "pippin-gardner": {
+      "name": "Пиппин Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1429
+        }
+      ],
+      "source": "C"
+    },
+    "goldilocks": {
+      "name": "Златовласка Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1431
+        }
+      ],
+      "source": "C"
+    },
+    "hamfast-gardner": {
+      "name": "Хэмфаст Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1432
+        }
+      ],
+      "source": "C"
+    },
+    "daisy-gardner": {
+      "name": "Дейзи Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1433
+        }
+      ],
+      "source": "C"
+    },
+    "primrose-gardner": {
+      "name": "Примроза Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1435
+        }
+      ],
+      "source": "C"
+    },
+    "bilbo-gardner": {
+      "name": "Бильбо Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1436
+        }
+      ],
+      "source": "C"
+    },
+    "ruby-gardner": {
+      "name": "Руби Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1438
+        }
+      ],
+      "source": "C"
+    },
+    "robin-gardner": {
+      "name": "Робин Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1440
+        }
+      ],
+      "source": "C"
+    },
+    "tolman-gardner": {
+      "name": "Толман Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1442
+        }
+      ],
+      "source": "C"
+    },
+    "fastred": {
+      "name": "Фастред из Гринхолма",
+      "dates": [],
+      "source": "C"
+    },
+    "elfstan": {
+      "name": "Эльфстан Фэйрбэрн",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1454
+        }
+      ],
+      "source": "C"
+    },
+    "holfast": {
+      "name": "Холфаст Садовник",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1462
+        }
+      ],
+      "source": "C"
+    },
+    "harding": {
+      "name": "Хардинг с Холма",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1501
+        }
+      ],
+      "source": "C"
+    },
+    "beril-beor": {
+      "name": "Бериль",
+      "source": "WJ",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 365,
+          "source": "WJ"
+        }
+      ]
+    },
+    "beren-beor-older": {
+      "name": "Берен, сын Боромира",
+      "source": "WJ",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 374,
+          "source": "WJ"
+        }
+      ]
+    },
+    "gilwen": {
+      "name": "Гильвэн",
+      "source": "WJ",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "first",
+          "year": 397,
+          "source": "WJ"
+        }
+      ]
+    },
+    "hildigard": {
+      "name": "Хильдигард Тук",
+      "source": "C",
+      "dates": [],
+      "note": "В опубликованной таблице Туков точных дат нет; отмечено, что он умер молодым."
+    },
+    "isembard": {
+      "name": "Изембард Тук",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1247,
+          "source": "C"
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1346,
+          "source": "C"
+        }
+      ]
+    },
+    "bandobras": {
+      "name": "Бандобрас Тук (Бычий Рев)",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1104,
+          "source": "C"
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1206,
+          "source": "C"
+        }
+      ],
+      "note": "Сын Изумбраса III в таблице Туков; в прологе его отцом назван Изенгрим II."
+    },
+    "polo": {
+      "name": "Поло Бэггинс",
+      "source": "C",
+      "dates": []
+    },
+    "posco": {
+      "name": "Поско Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1302,
+          "source": "C"
+        }
+      ]
+    },
+    "prisca": {
+      "name": "Приска Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1306,
+          "source": "C"
+        }
+      ]
+    },
+    "ponto-ii": {
+      "name": "Понто II Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1346,
+          "source": "C"
+        }
+      ]
+    },
+    "porto": {
+      "name": "Порто Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1348,
+          "source": "C"
+        }
+      ]
+    },
+    "peony": {
+      "name": "Пиони Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1350,
+          "source": "C"
+        }
+      ]
+    },
+    "angelica": {
+      "name": "Анджелика Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1381,
+          "source": "C"
+        }
+      ]
+    },
+    "daisy-baggins": {
+      "name": "Дейзи Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1350,
+          "source": "C"
+        }
+      ]
+    },
+    "falco": {
+      "name": "Фалько Чабб-Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1303,
+          "source": "C"
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1399,
+          "source": "C"
+        }
+      ]
+    },
+    "poppy": {
+      "name": "Поппи Чабб-Бэггинс",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1344,
+          "source": "C"
+        }
+      ]
+    },
+    "odo-proudfoot": {
+      "name": "Одо Праудфут",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1304,
+          "source": "C"
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1405,
+          "source": "C"
+        }
+      ]
+    },
+    "olo-proudfoot": {
+      "name": "Оло Праудфут",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1346,
+          "source": "C"
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1435,
+          "source": "C"
+        }
+      ]
+    },
+    "sancho-proudfoot": {
+      "name": "Санчо Праудфут",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1390,
+          "source": "C"
+        }
+      ]
+    },
+    "gilly-brownlock": {
+      "name": "Джилли Браунлок",
+      "source": "C",
+      "dates": []
+    },
+    "mimosa-bunce": {
+      "name": "Мимоза Банс",
+      "source": "C",
+      "dates": []
+    },
+    "wilbald": {
+      "name": "Вилибальд Болджер",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1304,
+          "source": "C"
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1400,
+          "source": "C"
+        }
+      ]
+    },
+    "bodo-proudfoot": {
+      "name": "Бодо Праудфут",
+      "source": "C",
+      "dates": []
+    },
+    "chica-chubb": {
+      "name": "Чика Чабб",
+      "source": "C",
+      "dates": []
+    },
+    "milo-burrows": {
+      "name": "Майло Барроуз",
+      "source": "C",
+      "dates": []
+    },
+    "griffo": {
+      "name": "Гриффо Боффин",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1346,
+          "source": "C"
+        }
+      ]
+    },
+    "filbert-bolger": {
+      "name": "Филберт Болджер",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1342,
+          "source": "C"
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1443,
+          "source": "C"
+        }
+      ]
+    },
+    "fastolph-bolger": {
+      "name": "Фастольф Болджер",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1210,
+          "source": "C"
+        }
+      ]
+    },
+    "rudigar-bolger": {
+      "name": "Рудигар Болджер",
+      "source": "C",
+      "dates": [
+        {
+          "kind": "birth",
+          "era": "shire",
+          "year": 1255,
+          "source": "C"
+        },
+        {
+          "kind": "death",
+          "era": "shire",
+          "year": 1348,
+          "source": "C"
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "from": "finwe",
+      "to": "feanor",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "finwe",
+      "to": "fingolfin",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "finwe",
+      "to": "finarfin",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "miriel",
+      "to": "feanor",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "indis",
+      "to": "fingolfin",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "indis",
+      "to": "finarfin",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "feanor",
+      "to": "maedhros",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "feanor",
+      "to": "maglor",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "feanor",
+      "to": "celegorm",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "feanor",
+      "to": "caranthir",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "feanor",
+      "to": "curufin",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "feanor",
+      "to": "amrod",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "feanor",
+      "to": "amras",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "nerdanel",
+      "to": "maedhros",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "nerdanel",
+      "to": "maglor",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "nerdanel",
+      "to": "celegorm",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "nerdanel",
+      "to": "caranthir",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "nerdanel",
+      "to": "curufin",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "nerdanel",
+      "to": "amrod",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "nerdanel",
+      "to": "amras",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "curufin",
+      "to": "celebrimbor",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "fingolfin",
+      "to": "fingon",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "fingolfin",
+      "to": "turgon",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "fingolfin",
+      "to": "aredhel",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "anaire",
+      "to": "fingon",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "anaire",
+      "to": "turgon",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "anaire",
+      "to": "aredhel",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "turgon",
+      "to": "idril",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "elenwe",
+      "to": "idril",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "aredhel",
+      "to": "maeglin",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "eol",
+      "to": "maeglin",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "finarfin",
+      "to": "finrod",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "finarfin",
+      "to": "orodreth",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "finarfin",
+      "to": "angrod",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "finarfin",
+      "to": "aegnor",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "finarfin",
+      "to": "galadriel",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "earwen",
+      "to": "finrod",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "earwen",
+      "to": "orodreth",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "earwen",
+      "to": "angrod",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "earwen",
+      "to": "aegnor",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "earwen",
+      "to": "galadriel",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "orodreth",
+      "to": "finduilas",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "fingon",
+      "to": "gil-galad",
+      "kind": "parent",
+      "source": "S1"
+    },
+    {
+      "from": "finwe",
+      "to": "miriel",
+      "kind": "spouse",
+      "source": "S1"
+    },
+    {
+      "from": "finwe",
+      "to": "indis",
+      "kind": "spouse",
+      "source": "S1"
+    },
+    {
+      "from": "feanor",
+      "to": "nerdanel",
+      "kind": "spouse",
+      "source": "S1"
+    },
+    {
+      "from": "fingolfin",
+      "to": "anaire",
+      "kind": "spouse",
+      "source": "S1"
+    },
+    {
+      "from": "turgon",
+      "to": "elenwe",
+      "kind": "spouse",
+      "source": "S1"
+    },
+    {
+      "from": "aredhel",
+      "to": "eol",
+      "kind": "spouse",
+      "source": "S1"
+    },
+    {
+      "from": "finarfin",
+      "to": "earwen",
+      "kind": "spouse",
+      "source": "S1"
+    },
+    {
+      "from": "finwe",
+      "to": "findis",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздние записи"
+    },
+    {
+      "from": "indis",
+      "to": "findis",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздние записи"
+    },
+    {
+      "from": "finwe",
+      "to": "irime",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздние записи"
+    },
+    {
+      "from": "indis",
+      "to": "irime",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздние записи"
+    },
+    {
+      "from": "finwe",
+      "to": "faniel",
+      "kind": "version",
+      "source": "PM",
+      "note": "только часть черновиков"
+    },
+    {
+      "from": "indis",
+      "to": "faniel",
+      "kind": "version",
+      "source": "PM",
+      "note": "только часть черновиков"
+    },
+    {
+      "from": "fingolfin",
+      "to": "argon",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздние записи"
+    },
+    {
+      "from": "anaire",
+      "to": "argon",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздние записи"
+    },
+    {
+      "from": "angrod",
+      "to": "orodreth",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздний вариант: отец Ородрета"
+    },
+    {
+      "from": "eldalote",
+      "to": "orodreth",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздний вариант: мать Ородрета"
+    },
+    {
+      "from": "orodreth",
+      "to": "gil-galad",
+      "kind": "version",
+      "source": "PM",
+      "note": "поздний вариант: отец Гил-галада"
+    },
+    {
+      "from": "angrod",
+      "to": "eldalote",
+      "kind": "spouse",
+      "source": "PM"
+    },
+    {
+      "from": "olwe",
+      "to": "earwen",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "elwe",
+      "to": "luthien",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "melian",
+      "to": "luthien",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "beren",
+      "to": "dior",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "luthien",
+      "to": "dior",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "dior",
+      "to": "elured",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "dior",
+      "to": "elurin",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "dior",
+      "to": "elwing",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "nimloth",
+      "to": "elured",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "nimloth",
+      "to": "elurin",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "nimloth",
+      "to": "elwing",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "galadriel",
+      "to": "celebrian",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "celeborn",
+      "to": "celebrian",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "tuor",
+      "to": "earendil",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "idril",
+      "to": "earendil",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "earendil",
+      "to": "elrond",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "earendil",
+      "to": "elros",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "elwing",
+      "to": "elrond",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "elwing",
+      "to": "elros",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "elrond",
+      "to": "elladan",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "elrond",
+      "to": "elrohir",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "elrond",
+      "to": "arwen",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "celebrian",
+      "to": "elladan",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "celebrian",
+      "to": "elrohir",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "celebrian",
+      "to": "arwen",
+      "kind": "parent",
+      "source": "S2"
+    },
+    {
+      "from": "elwe",
+      "to": "melian",
+      "kind": "spouse",
+      "source": "S2"
+    },
+    {
+      "from": "beren",
+      "to": "luthien",
+      "kind": "spouse",
+      "source": "S2"
+    },
+    {
+      "from": "dior",
+      "to": "nimloth",
+      "kind": "spouse",
+      "source": "S2"
+    },
+    {
+      "from": "tuor",
+      "to": "idril",
+      "kind": "spouse",
+      "source": "S2"
+    },
+    {
+      "from": "earendil",
+      "to": "elwing",
+      "kind": "spouse",
+      "source": "S2"
+    },
+    {
+      "from": "galadriel",
+      "to": "celeborn",
+      "kind": "spouse",
+      "source": "S2"
+    },
+    {
+      "from": "elrond",
+      "to": "celebrian",
+      "kind": "spouse",
+      "source": "S2"
+    },
+    {
+      "from": "elwe-family",
+      "to": "galadhon",
+      "kind": "version",
+      "source": "UT",
+      "note": "синдарский вариант"
+    },
+    {
+      "from": "galadhon",
+      "to": "celeborn",
+      "kind": "version",
+      "source": "UT",
+      "note": "синдарский вариант"
+    },
+    {
+      "from": "galadhon",
+      "to": "galathil",
+      "kind": "version",
+      "source": "UT",
+      "note": "синдарский вариант"
+    },
+    {
+      "from": "galathil",
+      "to": "nimloth",
+      "kind": "version",
+      "source": "UT",
+      "note": "синдарский вариант"
+    },
+    {
+      "from": "beor",
+      "to": "baran",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "beor",
+      "to": "belen",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "baran",
+      "to": "boron",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "boron",
+      "to": "boromir-beor",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "boromir-beor",
+      "to": "bregor",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "bregor",
+      "to": "bregolas",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "bregor",
+      "to": "barahir",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "bregor",
+      "to": "bregil",
+      "kind": "parent",
+      "source": "WJ"
+    },
+    {
+      "from": "bregor",
+      "to": "hiril",
+      "kind": "parent",
+      "source": "WJ"
+    },
+    {
+      "from": "bregolas",
+      "to": "baragund",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "bregolas",
+      "to": "belegund",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "baragund",
+      "to": "morwen",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "belegund",
+      "to": "rian",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "barahir",
+      "to": "beren",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "emeldir",
+      "to": "beren",
+      "kind": "parent",
+      "source": "S3"
+    },
+    {
+      "from": "barahir",
+      "to": "emeldir",
+      "kind": "spouse",
+      "source": "S3"
+    },
+    {
+      "from": "marach",
+      "to": "malach",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "malach",
+      "to": "magor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "magor",
+      "to": "hathol",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hathol",
+      "to": "hador",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hador",
+      "to": "galdor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hador",
+      "to": "gloredhel",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hador",
+      "to": "gundor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "gildis",
+      "to": "galdor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "gildis",
+      "to": "gloredhel",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "gildis",
+      "to": "gundor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "halmir",
+      "to": "haldir-haleth",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "halmir",
+      "to": "hareth",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "galdor",
+      "to": "hurin",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "galdor",
+      "to": "huor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hareth",
+      "to": "hurin",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hareth",
+      "to": "huor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "haldir-haleth",
+      "to": "handir",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "gloredhel",
+      "to": "handir",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "handir",
+      "to": "brandir",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hurin",
+      "to": "turin",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hurin",
+      "to": "lalaith",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hurin",
+      "to": "nienor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "morwen",
+      "to": "turin",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "morwen",
+      "to": "lalaith",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "morwen",
+      "to": "nienor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "huor",
+      "to": "tuor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "rian",
+      "to": "tuor",
+      "kind": "parent",
+      "source": "S4"
+    },
+    {
+      "from": "hador",
+      "to": "gildis",
+      "kind": "spouse",
+      "source": "S4"
+    },
+    {
+      "from": "galdor",
+      "to": "hareth",
+      "kind": "spouse",
+      "source": "S4"
+    },
+    {
+      "from": "gloredhel",
+      "to": "haldir-haleth",
+      "kind": "spouse",
+      "source": "S4"
+    },
+    {
+      "from": "hurin",
+      "to": "morwen",
+      "kind": "spouse",
+      "source": "S4"
+    },
+    {
+      "from": "huor",
+      "to": "rian",
+      "kind": "spouse",
+      "source": "S4"
+    },
+    {
+      "from": "turin",
+      "to": "nienor",
+      "kind": "spouse",
+      "source": "S4"
+    },
+    {
+      "from": "elros",
+      "to": "vardamir",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "elros",
+      "to": "tindomiel",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "elros",
+      "to": "manwendil",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "elros",
+      "to": "atanalcar",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "vardamir",
+      "to": "tar-amandil",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "tar-amandil",
+      "to": "tar-elendil",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "tar-elendil",
+      "to": "silmarien",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "tar-elendil",
+      "to": "isilme",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "tar-elendil",
+      "to": "tar-meneldur",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "silmarien",
+      "to": "valandil-andunie",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "elatan",
+      "to": "valandil-andunie",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "numendil",
+      "to": "amandil",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "amandil",
+      "to": "elendil",
+      "kind": "parent",
+      "source": "UT"
+    },
+    {
+      "from": "silmarien",
+      "to": "elatan",
+      "kind": "spouse",
+      "source": "UT"
+    },
+    {
+      "from": "valandil-andunie",
+      "to": "numendil",
+      "kind": "descendant",
+      "source": "UT",
+      "note": "Между ними есть поколения; без додумывания отцовства."
+    },
+    {
+      "from": "elendil",
+      "to": "isildur",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "elendil",
+      "to": "anarion",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "anarion",
+      "to": "meneldil",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "isildur",
+      "to": "elendur-isildur",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "isildur",
+      "to": "aratan",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "isildur",
+      "to": "ciryon",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "isildur",
+      "to": "valandil",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "earendur-arnor",
+      "to": "amlaith",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arvedui",
+      "to": "aranarth",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "ondoher",
+      "to": "firiel",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "firiel",
+      "to": "aranarth",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arathorn-ii",
+      "to": "aragorn-ii",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "gilraen",
+      "to": "aragorn-ii",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "dirhael",
+      "to": "gilraen",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "ivorwen",
+      "to": "gilraen",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "aragorn-ii",
+      "to": "eldarion",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "aragorn-ii",
+      "to": "daughters-aragorn",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arwen",
+      "to": "eldarion",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "arwen",
+      "to": "daughters-aragorn",
+      "kind": "parent",
+      "source": "A"
+    },
+    {
+      "from": "arvedui",
+      "to": "firiel",
+      "kind": "spouse",
+      "source": "A"
+    },
+    {
+      "from": "arathorn-ii",
+      "to": "gilraen",
+      "kind": "spouse",
+      "source": "A"
+    },
+    {
+      "from": "dirhael",
+      "to": "ivorwen",
+      "kind": "spouse",
+      "source": "A"
+    },
+    {
+      "from": "aragorn-ii",
+      "to": "arwen",
+      "kind": "spouse",
+      "source": "A"
+    },
+    {
+      "from": "elendil",
+      "to": "isildur",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "isildur",
+      "to": "valandil",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "valandil",
+      "to": "eldacar-arnor",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "eldacar-arnor",
+      "to": "arantar",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arantar",
+      "to": "tarcil",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "tarcil",
+      "to": "tarondor-arnor",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "tarondor-arnor",
+      "to": "valandur",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "valandur",
+      "to": "elendur-arnor",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "elendur-arnor",
+      "to": "earendur-arnor",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "earendur-arnor",
+      "to": "amlaith",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "amlaith",
+      "to": "beleg-arnor",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "beleg-arnor",
+      "to": "mallor",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "mallor",
+      "to": "celepharn",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "celepharn",
+      "to": "celebrindor",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "celebrindor",
+      "to": "malvegil",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "malvegil",
+      "to": "argeleb-i",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "argeleb-i",
+      "to": "arveleg-i",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arveleg-i",
+      "to": "araphor",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "araphor",
+      "to": "argeleb-ii",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "argeleb-ii",
+      "to": "arvegil",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arvegil",
+      "to": "arveleg-ii",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arveleg-ii",
+      "to": "araval",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "araval",
+      "to": "araphant",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "araphant",
+      "to": "arvedui",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arvedui",
+      "to": "aranarth",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "aranarth",
+      "to": "arahael",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arahael",
+      "to": "aranuir",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "aranuir",
+      "to": "aravir",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "aravir",
+      "to": "aragorn-i",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "aragorn-i",
+      "to": "araglas",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "araglas",
+      "to": "arahad-i",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arahad-i",
+      "to": "aragost",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "aragost",
+      "to": "aravorn",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "aravorn",
+      "to": "arahad-ii",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arahad-ii",
+      "to": "arassuil",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arassuil",
+      "to": "arathorn-i",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arathorn-i",
+      "to": "argonui",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "argonui",
+      "to": "arador",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arador",
+      "to": "arathorn-ii",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "arathorn-ii",
+      "to": "aragorn-ii",
+      "kind": "successor",
+      "source": "A",
+      "note": "Порядок наследования, сам по себе не доказательство прямого родства."
+    },
+    {
+      "from": "valandil",
+      "to": "eldacar-arnor",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "eldacar-arnor",
+      "to": "arantar",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arantar",
+      "to": "tarcil",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "tarcil",
+      "to": "tarondor-arnor",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "tarondor-arnor",
+      "to": "valandur",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "valandur",
+      "to": "elendur-arnor",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "elendur-arnor",
+      "to": "earendur-arnor",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "amlaith",
+      "to": "beleg-arnor",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "beleg-arnor",
+      "to": "mallor",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "mallor",
+      "to": "celepharn",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "celepharn",
+      "to": "celebrindor",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "celebrindor",
+      "to": "malvegil",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "malvegil",
+      "to": "argeleb-i",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "argeleb-i",
+      "to": "arveleg-i",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arveleg-i",
+      "to": "araphor",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "araphor",
+      "to": "argeleb-ii",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "argeleb-ii",
+      "to": "arvegil",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arvegil",
+      "to": "arveleg-ii",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arveleg-ii",
+      "to": "araval",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "araval",
+      "to": "araphant",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "araphant",
+      "to": "arvedui",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "aranarth",
+      "to": "arahael",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arahael",
+      "to": "aranuir",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "aranuir",
+      "to": "aravir",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "aravir",
+      "to": "aragorn-i",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "aragorn-i",
+      "to": "araglas",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "araglas",
+      "to": "arahad-i",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arahad-i",
+      "to": "aragost",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "aragost",
+      "to": "aravorn",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "aravorn",
+      "to": "arahad-ii",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arahad-ii",
+      "to": "arassuil",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arassuil",
+      "to": "arathorn-i",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arathorn-i",
+      "to": "argonui",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "argonui",
+      "to": "arador",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "arador",
+      "to": "arathorn-ii",
+      "kind": "parent",
+      "source": "PE"
+    },
+    {
+      "from": "durin-vi",
+      "to": "nain-i",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "nain-i",
+      "to": "thrain-i",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "thrain-i",
+      "to": "thorin-i",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "thorin-i",
+      "to": "gloin-king",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "gloin-king",
+      "to": "oin-king",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "oin-king",
+      "to": "nain-ii",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "nain-ii",
+      "to": "dain-i",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "nain-ii",
+      "to": "borin",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "dain-i",
+      "to": "thror",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "dain-i",
+      "to": "fror",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "dain-i",
+      "to": "gror",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "borin",
+      "to": "farin",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "thror",
+      "to": "thrain-ii",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "thrain-ii",
+      "to": "thorin-ii",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "thrain-ii",
+      "to": "frerin",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "thrain-ii",
+      "to": "dis",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "dis",
+      "to": "fili",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "dis",
+      "to": "kili",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "gror",
+      "to": "nain-gror",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "nain-gror",
+      "to": "dain-ii",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "dain-ii",
+      "to": "thorin-iii",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "farin",
+      "to": "fundin",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "farin",
+      "to": "groin",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "fundin",
+      "to": "balin",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "fundin",
+      "to": "dwalin",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "groin",
+      "to": "oin-companion",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "groin",
+      "to": "gloin-companion",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "gloin-companion",
+      "to": "gimli",
+      "kind": "parent",
+      "source": "D"
+    },
+    {
+      "from": "durin-i",
+      "to": "durin-vi",
+      "kind": "descendant",
+      "source": "D",
+      "note": "Предки между ними в таблице не названы."
+    },
+    {
+      "from": "thorin-iii",
+      "to": "durin-vii",
+      "kind": "descendant",
+      "source": "D",
+      "note": "Точная степень родства и дата не установлены."
+    },
+    {
+      "from": "thorin-ii",
+      "to": "dain-ii",
+      "kind": "successor",
+      "source": "D",
+      "note": "Корону наследовал двоюродный родственник, а не сын."
+    },
+    {
+      "from": "balbo",
+      "to": "mungo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "balbo",
+      "to": "pansy",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "balbo",
+      "to": "ponto-i",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "balbo",
+      "to": "largo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "balbo",
+      "to": "lily-baggins",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "berylla",
+      "to": "mungo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "berylla",
+      "to": "pansy",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "berylla",
+      "to": "ponto-i",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "berylla",
+      "to": "largo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "berylla",
+      "to": "lily-baggins",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mungo",
+      "to": "bungo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mungo",
+      "to": "beba",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mungo",
+      "to": "longo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mungo",
+      "to": "linda",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mungo",
+      "to": "bingo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "laura-grubb",
+      "to": "bungo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "laura-grubb",
+      "to": "beba",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "laura-grubb",
+      "to": "longo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "laura-grubb",
+      "to": "linda",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "laura-grubb",
+      "to": "bingo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bungo",
+      "to": "bilbo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "belladonna",
+      "to": "bilbo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "longo",
+      "to": "otho",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "camellia",
+      "to": "otho",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "otho",
+      "to": "lotho",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "lobelia",
+      "to": "lotho",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "ponto-i",
+      "to": "rosa-baggins",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "largo",
+      "to": "fosco",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "tanta",
+      "to": "fosco",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "fosco",
+      "to": "dora",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "fosco",
+      "to": "drogo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "fosco",
+      "to": "dudo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "ruby-bolger",
+      "to": "dora",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "ruby-bolger",
+      "to": "drogo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "ruby-bolger",
+      "to": "dudo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "drogo",
+      "to": "frodo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "primula",
+      "to": "frodo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "isengrim-ii",
+      "to": "isumbras-iii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "isumbras-iii",
+      "to": "ferumbras-ii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "ferumbras-ii",
+      "to": "fortinbras-i",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "fortinbras-i",
+      "to": "gerontius",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "isengrim-iii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "isumbras-iv",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "hildigrim",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "isembold",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "hildifons",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "hildibrand",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "belladonna",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "donnamira",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "mirabella",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "isengar",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "isengrim-iii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "isumbras-iv",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "hildigrim",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "isembold",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "hildifons",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "hildibrand",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "belladonna",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "donnamira",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "mirabella",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "isengar",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "isumbras-iv",
+      "to": "fortinbras-ii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "fortinbras-ii",
+      "to": "ferumbras-iii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hildigrim",
+      "to": "adalgrim",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rosa-baggins",
+      "to": "adalgrim",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adalgrim",
+      "to": "paladin-ii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adalgrim",
+      "to": "esmeralda",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "paladin-ii",
+      "to": "pearl",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "paladin-ii",
+      "to": "pimpernel",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "paladin-ii",
+      "to": "pervinca",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "paladin-ii",
+      "to": "pippin",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "eglantine",
+      "to": "pearl",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "eglantine",
+      "to": "pimpernel",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "eglantine",
+      "to": "pervinca",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "eglantine",
+      "to": "pippin",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "pippin",
+      "to": "faramir-took",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "diamond",
+      "to": "faramir-took",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gormadoc",
+      "to": "maddoc",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "malva",
+      "to": "maddoc",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "marmadoc",
+      "to": "gorbadoc",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adaldrida",
+      "to": "gorbadoc",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gorbadoc",
+      "to": "rorymac",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gorbadoc",
+      "to": "primula",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mirabella",
+      "to": "rorymac",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mirabella",
+      "to": "primula",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rorymac",
+      "to": "saradoc",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rorymac",
+      "to": "merimac",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "saradoc",
+      "to": "merry",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "esmeralda",
+      "to": "merry",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hamfast-gamwich",
+      "to": "wiseman",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "wiseman",
+      "to": "hob-gammidge",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hob-gammidge",
+      "to": "hobson",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hobson",
+      "to": "andwise",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hobson",
+      "to": "hamfast",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hamfast",
+      "to": "hamson",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hamfast",
+      "to": "halfred",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hamfast",
+      "to": "daisy-gamgee",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hamfast",
+      "to": "may-gamgee",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hamfast",
+      "to": "samwise",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "hamfast",
+      "to": "marigold",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bell",
+      "to": "hamson",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bell",
+      "to": "halfred",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bell",
+      "to": "daisy-gamgee",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bell",
+      "to": "may-gamgee",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bell",
+      "to": "samwise",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bell",
+      "to": "marigold",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "tolman-cotton",
+      "to": "rose-cotton",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "lily-brown",
+      "to": "rose-cotton",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "elanor",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "frodo-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "rose-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "merry-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "pippin-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "goldilocks",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "hamfast-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "daisy-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "primrose-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "bilbo-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "ruby-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "robin-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "tolman-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "elanor",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "frodo-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "rose-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "merry-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "pippin-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "goldilocks",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "hamfast-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "daisy-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "primrose-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "bilbo-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "ruby-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "robin-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "rose-cotton",
+      "to": "tolman-gardner",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "elanor",
+      "to": "elfstan",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "fastred",
+      "to": "elfstan",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "frodo-gardner",
+      "to": "holfast",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "holfast",
+      "to": "harding",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "balbo",
+      "to": "berylla",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "mungo",
+      "to": "laura-grubb",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "bungo",
+      "to": "belladonna",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "longo",
+      "to": "camellia",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "otho",
+      "to": "lobelia",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "largo",
+      "to": "tanta",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "fosco",
+      "to": "ruby-bolger",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "drogo",
+      "to": "primula",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "adamanta",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "hildigrim",
+      "to": "rosa-baggins",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "paladin-ii",
+      "to": "eglantine",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "pippin",
+      "to": "diamond",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "faramir-took",
+      "to": "goldilocks",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "gormadoc",
+      "to": "malva",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "marmadoc",
+      "to": "adaldrida",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "gorbadoc",
+      "to": "mirabella",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "saradoc",
+      "to": "esmeralda",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "merry",
+      "to": "estella",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "hamfast",
+      "to": "bell",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "tolman-cotton",
+      "to": "lily-brown",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "samwise",
+      "to": "rose-cotton",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "elanor",
+      "to": "fastred",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "balbo",
+      "to": "frodo",
+      "kind": "descendant",
+      "source": "C",
+      "note": "Фродо и Бильбо состоят в родстве через разные ветви Бэггинсов; Бильбо сделал Фродо наследником, но не был его отцом."
+    },
+    {
+      "from": "olwe",
+      "to": "elwe",
+      "kind": "sibling",
+      "source": "S2",
+      "note": "Олвэ и Эльвэ — братья; их родители не названы."
+    },
+    {
+      "from": "olwe",
+      "to": "elwe-family",
+      "kind": "version",
+      "source": "UT",
+      "note": "Элмо — брат Эльвэ и Олвэ в одной из версий."
+    },
+    {
+      "from": "elwe",
+      "to": "elwe-family",
+      "kind": "version",
+      "source": "UT",
+      "note": "Элмо — брат Эльвэ и Олвэ в одной из версий."
+    },
+    {
+      "from": "boromir-beor",
+      "to": "andreth",
+      "kind": "parent",
+      "source": "WJ",
+      "note": "Развернутая родословная в The War of the Jewels."
+    },
+    {
+      "from": "boromir-beor",
+      "to": "beril-beor",
+      "kind": "parent",
+      "source": "WJ"
+    },
+    {
+      "from": "boromir-beor",
+      "to": "beren-beor-older",
+      "kind": "parent",
+      "source": "WJ"
+    },
+    {
+      "from": "bregor",
+      "to": "gilwen",
+      "kind": "parent",
+      "source": "WJ"
+    },
+    {
+      "from": "gerontius",
+      "to": "hildigard",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "hildigard",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gerontius",
+      "to": "isembard",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "adamanta",
+      "to": "isembard",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "isumbras-iii",
+      "to": "bandobras",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "isengrim-ii",
+      "to": "bandobras",
+      "kind": "version",
+      "source": "C",
+      "note": "Альтернатива в прологе «Властелина колец» (О хоббитах)."
+    },
+    {
+      "from": "ponto-i",
+      "to": "polo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mimosa-bunce",
+      "to": "polo",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "mimosa-bunce",
+      "to": "rosa-baggins",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "polo",
+      "to": "posco",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "polo",
+      "to": "prisca",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "posco",
+      "to": "ponto-ii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "posco",
+      "to": "porto",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "posco",
+      "to": "peony",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gilly-brownlock",
+      "to": "ponto-ii",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gilly-brownlock",
+      "to": "porto",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "gilly-brownlock",
+      "to": "peony",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "ponto-ii",
+      "to": "angelica",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "dudo",
+      "to": "daisy-baggins",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bingo",
+      "to": "falco",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "chica-chubb",
+      "to": "falco",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "falco",
+      "to": "poppy",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "linda",
+      "to": "odo-proudfoot",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "bodo-proudfoot",
+      "to": "odo-proudfoot",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "odo-proudfoot",
+      "to": "olo-proudfoot",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "olo-proudfoot",
+      "to": "sancho-proudfoot",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "pansy",
+      "to": "fastolph-bolger",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "ponto-i",
+      "to": "mimosa-bunce",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "beba",
+      "to": "rudigar-bolger",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "linda",
+      "to": "bodo-proudfoot",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "bingo",
+      "to": "chica-chubb",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "posco",
+      "to": "gilly-brownlock",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "prisca",
+      "to": "wilbald",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "peony",
+      "to": "milo-burrows",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "daisy-baggins",
+      "to": "griffo",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "poppy",
+      "to": "filbert-bolger",
+      "kind": "spouse",
+      "source": "C"
+    },
+    {
+      "from": "gormadoc",
+      "to": "marmadoc",
+      "kind": "parent",
+      "source": "C"
+    },
+    {
+      "from": "malva",
+      "to": "marmadoc",
+      "kind": "parent",
+      "source": "C"
+    }
+  ],
+  "note": "Отсутствие даты означает, что год не указан здесь, а не что персонаж не существовал в этот период. Даты Шира сохранены в исходном календаре. Ранние годы и спорные родства не сведены к единому календарю."
+}

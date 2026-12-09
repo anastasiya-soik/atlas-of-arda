@@ -1,0 +1,5386 @@
+[
+  {
+    "name": "Finwë",
+    "kind": "person",
+    "description": "Spouse: Míriel Serindë, Indis. Children: Fëanor, Fingolfin, Finarfin.",
+    "aliases": [
+      "Финвэ"
+    ],
+    "geneId": "finwe",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Míriel Serindë",
+    "kind": "person",
+    "description": "Spouse: Finwë. Children: Fëanor.",
+    "aliases": [
+      "Мириэль Сериндэ"
+    ],
+    "geneId": "miriel",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Indis",
+    "kind": "person",
+    "description": "Spouse: Finwë. Children: Fingolfin, Finarfin.",
+    "aliases": [
+      "Индис"
+    ],
+    "geneId": "indis",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Fëanor",
+    "kind": "person",
+    "description": "Son of Finwë and maker of the Silmarils. His oath bound the fates of his sons.",
+    "aliases": [
+      "Feanor",
+      "Феанор"
+    ],
+    "geneId": "feanor",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Nerdanel",
+    "kind": "person",
+    "description": "Spouse: Fëanor. Children: Maedhros, Maglor, Celegorm and others.",
+    "aliases": [
+      "Нерданэль"
+    ],
+    "geneId": "nerdanel",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Maedhros",
+    "kind": "person",
+    "description": "Parents: Fëanor, Nerdanel.",
+    "aliases": [
+      "Маэдрос"
+    ],
+    "geneId": "maedhros",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Maglor",
+    "kind": "person",
+    "description": "Parents: Fëanor, Nerdanel.",
+    "aliases": [
+      "Маглор"
+    ],
+    "geneId": "maglor",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Celegorm",
+    "kind": "person",
+    "description": "Parents: Fëanor, Nerdanel.",
+    "aliases": [
+      "Келегорм"
+    ],
+    "geneId": "celegorm",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Caranthir",
+    "kind": "person",
+    "description": "Parents: Fëanor, Nerdanel.",
+    "aliases": [
+      "Карантир"
+    ],
+    "geneId": "caranthir",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Curufin",
+    "kind": "person",
+    "description": "Parents: Fëanor, Nerdanel. Children: Celebrimbor.",
+    "aliases": [
+      "Куруфин"
+    ],
+    "geneId": "curufin",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Amrod",
+    "kind": "person",
+    "description": "Parents: Fëanor, Nerdanel.",
+    "aliases": [
+      "Амрод"
+    ],
+    "geneId": "amrod",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Amras",
+    "kind": "person",
+    "description": "Parents: Fëanor, Nerdanel.",
+    "aliases": [
+      "Амрас"
+    ],
+    "geneId": "amras",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Celebrimbor",
+    "kind": "person",
+    "description": "Grandson of Fëanor and master smith of Eregion. He made the Three Rings of the Elves.",
+    "aliases": [
+      "Келебримбор"
+    ],
+    "geneId": "celebrimbor",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Fingolfin",
+    "kind": "person",
+    "description": "Son of Finwë and High King of the Noldor. He fell in single combat with Morgoth.",
+    "aliases": [
+      "Финголфин"
+    ],
+    "geneId": "fingolfin",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Anairë",
+    "kind": "person",
+    "description": "Spouse: Fingolfin. Children: Fingon, Turgon, Aredhel.",
+    "aliases": [
+      "Анаирэ"
+    ],
+    "geneId": "anaire",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Fingon",
+    "kind": "person",
+    "description": "Parents: Fingolfin, Anairë. Children: Gil-galad.",
+    "aliases": [
+      "Фингон"
+    ],
+    "geneId": "fingon",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Turgon",
+    "kind": "person",
+    "description": "Parents: Fingolfin, Anairë. Spouse: Elenwë.",
+    "aliases": [
+      "Тургон"
+    ],
+    "geneId": "turgon",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Elenwë",
+    "kind": "person",
+    "description": "Spouse: Turgon. Children: Idril.",
+    "aliases": [
+      "Эленвэ"
+    ],
+    "geneId": "elenwe",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Aredhel",
+    "kind": "person",
+    "description": "Parents: Fingolfin, Anairë. Spouse: Eöl.",
+    "aliases": [
+      "Арэдель"
+    ],
+    "geneId": "aredhel",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Eöl",
+    "kind": "person",
+    "description": "Spouse: Aredhel. Children: Maeglin.",
+    "aliases": [
+      "Эол"
+    ],
+    "geneId": "eol",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Maeglin",
+    "kind": "person",
+    "description": "Parents: Aredhel, Eöl.",
+    "aliases": [
+      "Маэглин"
+    ],
+    "geneId": "maeglin",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Idril",
+    "kind": "person",
+    "description": "Daughter of Turgon, wife of Tuor and mother of Eärendil.",
+    "aliases": [
+      "Idril Celebrindal",
+      "Идриль"
+    ],
+    "geneId": "idril",
+    "families": [
+      "The House of Finwë",
+      "The House of Hador and the People of Haleth",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Finarfin",
+    "kind": "person",
+    "description": "Parents: Finwë, Indis. Spouse: Eärwen.",
+    "aliases": [
+      "Финарфин"
+    ],
+    "geneId": "finarfin",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Eärwen",
+    "kind": "person",
+    "description": "Parents: Olwë. Spouse: Finarfin.",
+    "aliases": [
+      "Эарвен"
+    ],
+    "geneId": "earwen",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Finrod Felagund",
+    "kind": "person",
+    "description": "Son of Finarfin and founder of Nargothrond. He died while aiding Beren.",
+    "aliases": [
+      "Felagund",
+      "Finrod",
+      "Финрод Фелагунд"
+    ],
+    "geneId": "finrod",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Orodreth",
+    "kind": "person",
+    "description": "Son of Finarfin in the published Silmarillion; son of Angrod in Tolkien’s later genealogy.",
+    "aliases": [
+      "Ородрет"
+    ],
+    "geneId": "orodreth",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Angrod",
+    "kind": "person",
+    "description": "Parents: Finarfin, Eärwen. Spouse: Eldalótë (Edhellos).",
+    "aliases": [
+      "Ангрод"
+    ],
+    "geneId": "angrod",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Aegnor",
+    "kind": "person",
+    "description": "Parents: Finarfin, Eärwen.",
+    "aliases": [
+      "Аэгнор"
+    ],
+    "geneId": "aegnor",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Galadriel",
+    "kind": "person",
+    "description": "Daughter of Finarfin, a Noldorin Elf and Lady of Lothlórien. She married Celeborn.",
+    "aliases": [
+      "Lady of Lórien",
+      "Галадриэль"
+    ],
+    "geneId": "galadriel",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Finduilas",
+    "kind": "person",
+    "description": "Parents: Orodreth.",
+    "aliases": [
+      "Финдуилас"
+    ],
+    "geneId": "finduilas",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Gil-galad",
+    "kind": "person",
+    "description": "High King of the Noldor in Middle-earth. With Elendil he led the Last Alliance.",
+    "aliases": [
+      "Ereinion",
+      "Гил-галад"
+    ],
+    "geneId": "gil-galad",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy I: The House of Finwë; chapters 5, 6, 16 and 24."
+  },
+  {
+    "name": "Findis",
+    "kind": "person",
+    "description": "Named as a daughter of Finwë and Indis in Tolkien’s later writings.",
+    "aliases": [
+      "Финдис"
+    ],
+    "geneId": "findis",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Peoples of Middle-earth, The Shibboleth of Fëanor."
+  },
+  {
+    "name": "Írimë (Lalwen)",
+    "kind": "person",
+    "description": "Named as a daughter of Finwë and Indis in Tolkien’s later writings.",
+    "aliases": [
+      "Irime",
+      "Lalwen",
+      "Иримэ (Лалвэн)"
+    ],
+    "geneId": "irime",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Peoples of Middle-earth, The Shibboleth of Fëanor."
+  },
+  {
+    "name": "Argon (Arakáno)",
+    "kind": "person",
+    "description": "The youngest son of Fingolfin and Anairë in Tolkien’s later writings; absent from the published family table.",
+    "aliases": [
+      "Arakano",
+      "Argon",
+      "Аргон (Аракано)"
+    ],
+    "geneId": "argon",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Peoples of Middle-earth, The Shibboleth of Fëanor."
+  },
+  {
+    "name": "Eldalótë (Edhellos)",
+    "kind": "person",
+    "description": "Wife of Angrod in Tolkien’s later writings.",
+    "aliases": [
+      "Eldalote",
+      "Edhellos",
+      "Эльдалотэ (Эделлос)"
+    ],
+    "geneId": "eldalote",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Peoples of Middle-earth, The Shibboleth of Fëanor."
+  },
+  {
+    "name": "Faniel",
+    "kind": "person",
+    "description": "Appears as a daughter of Finwë and Indis in some draft tables but not in Tolkien’s later essay.",
+    "aliases": [
+      "Фаниэль"
+    ],
+    "geneId": "faniel",
+    "families": [
+      "The House of Finwë"
+    ],
+    "source": "J. R. R. Tolkien, The Peoples of Middle-earth, The Shibboleth of Fëanor."
+  },
+  {
+    "name": "Olwë",
+    "kind": "person",
+    "description": "Children: Eärwen.",
+    "aliases": [
+      "Олвэ"
+    ],
+    "geneId": "olwe",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Elwë Thingol",
+    "kind": "person",
+    "description": "Spouse: Melian. Children: Lúthien.",
+    "aliases": [
+      "Эльвэ Тингол"
+    ],
+    "geneId": "elwe",
+    "families": [
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Elmo",
+    "kind": "person",
+    "description": "Thingol’s brother in one late text, but not in every version. The link is marked as a variant.",
+    "aliases": [
+      "Элмо"
+    ],
+    "geneId": "elwe-family",
+    "families": [
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Galadhon",
+    "kind": "person",
+    "description": "Celeborn’s father in one genealogy. The link is marked as a variant.",
+    "aliases": [
+      "Галадон"
+    ],
+    "geneId": "galadhon",
+    "families": [
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Galathil",
+    "kind": "person",
+    "description": "Nimloth’s father in one genealogy. The link is marked as a variant.",
+    "aliases": [
+      "Галатиль"
+    ],
+    "geneId": "galathil",
+    "families": [
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Melian",
+    "kind": "person",
+    "description": "A Maia, wife of Thingol and mother of Lúthien. Her Girdle protected Doriath.",
+    "aliases": [
+      "Melian the Maia",
+      "Мелиан"
+    ],
+    "geneId": "melian",
+    "families": [
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Lúthien",
+    "kind": "person",
+    "description": "Daughter of Thingol and Melian. She and Beren won a Silmaril.",
+    "aliases": [
+      "Luthien",
+      "Tinúviel",
+      "Лутиэн"
+    ],
+    "geneId": "luthien",
+    "families": [
+      "Olwë, Thingol and Lúthien",
+      "The House of Bëor",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Dior",
+    "kind": "person",
+    "description": "Parents: Beren, Lúthien. Spouse: Nimloth.",
+    "aliases": [
+      "Диор"
+    ],
+    "geneId": "dior",
+    "families": [
+      "Olwë, Thingol and Lúthien",
+      "The House of Bëor",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Nimloth",
+    "kind": "person",
+    "description": "Spouse: Dior. Children: Eluréd, Elurín, Elwing.",
+    "aliases": [
+      "Нимлот"
+    ],
+    "geneId": "nimloth",
+    "families": [
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Eluréd",
+    "kind": "person",
+    "description": "Parents: Dior, Nimloth.",
+    "aliases": [
+      "Элурэд"
+    ],
+    "geneId": "elured",
+    "families": [
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Elurín",
+    "kind": "person",
+    "description": "Parents: Dior, Nimloth.",
+    "aliases": [
+      "Элурин"
+    ],
+    "geneId": "elurin",
+    "families": [
+      "Olwë, Thingol and Lúthien"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Elwing",
+    "kind": "person",
+    "description": "Daughter of Dior and descendant of Beren and Lúthien. She married Eärendil and was mother to Elrond and Elros.",
+    "aliases": [
+      "Эльвинг"
+    ],
+    "geneId": "elwing",
+    "families": [
+      "Olwë, Thingol and Lúthien",
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Celeborn",
+    "kind": "person",
+    "description": "There are different accounts of his kinship: a Sinda of Thingol’s line, or Teleporno, a kinsman of Olwë.",
+    "aliases": [
+      "Teleporno",
+      "Келеборн"
+    ],
+    "geneId": "celeborn",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Celebrían",
+    "kind": "person",
+    "description": "She sailed West in the Third Age.",
+    "aliases": [
+      "Celebrian",
+      "Келебриан"
+    ],
+    "geneId": "celebrian",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Bëor the Old",
+    "kind": "person",
+    "description": "Children: Baran, Belen.",
+    "aliases": [
+      "Беор Старый"
+    ],
+    "geneId": "beor",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Baran",
+    "kind": "person",
+    "description": "Parents: Bëor the Old. Children: Boron.",
+    "aliases": [
+      "Баран"
+    ],
+    "geneId": "baran",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Belen",
+    "kind": "person",
+    "description": "Parents: Bëor the Old.",
+    "aliases": [
+      "Белен"
+    ],
+    "geneId": "belen",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Boron",
+    "kind": "person",
+    "description": "Parents: Baran. Children: Boromir of the House of Bëor.",
+    "aliases": [
+      "Борон"
+    ],
+    "geneId": "boron",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Boromir of the House of Bëor",
+    "kind": "person",
+    "description": "Parents: Boron. Children: Bregor, Andreth, Beril and others.",
+    "aliases": [
+      "Боромир из дома Беора"
+    ],
+    "geneId": "boromir-beor",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Bregor",
+    "kind": "person",
+    "description": "Parents: Boromir of the House of Bëor. Children: Bregolas, Barahir, Bregil and others.",
+    "aliases": [
+      "Брегор"
+    ],
+    "geneId": "bregor",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Bregolas",
+    "kind": "person",
+    "description": "Parents: Bregor. Children: Baragund, Belegund.",
+    "aliases": [
+      "Бреголас"
+    ],
+    "geneId": "bregolas",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Barahir",
+    "kind": "person",
+    "description": "Parents: Bregor. Spouse: Emeldir.",
+    "aliases": [
+      "Барахир"
+    ],
+    "geneId": "barahir",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Emeldir",
+    "kind": "person",
+    "description": "Spouse: Barahir. Children: Beren.",
+    "aliases": [
+      "Эмельдир"
+    ],
+    "geneId": "emeldir",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Beren",
+    "kind": "person",
+    "description": "A Man of the House of Bëor, husband of Lúthien and ancestor of Elrond and Elros.",
+    "aliases": [
+      "Beren Erchamion",
+      "Берен"
+    ],
+    "geneId": "beren",
+    "families": [
+      "Olwë, Thingol and Lúthien",
+      "The House of Bëor",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Baragund",
+    "kind": "person",
+    "description": "Parents: Bregolas. Children: Morwen.",
+    "aliases": [
+      "Барагунд"
+    ],
+    "geneId": "baragund",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Belegund",
+    "kind": "person",
+    "description": "Parents: Bregolas. Children: Rían.",
+    "aliases": [
+      "Белегунд"
+    ],
+    "geneId": "belegund",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Morwen",
+    "kind": "person",
+    "description": "Parents: Baragund. Spouse: Húrin Thalion.",
+    "aliases": [
+      "Морвен"
+    ],
+    "geneId": "morwen",
+    "families": [
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Rían",
+    "kind": "person",
+    "description": "Parents: Belegund. Spouse: Huor.",
+    "aliases": [
+      "Риан"
+    ],
+    "geneId": "rian",
+    "families": [
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy III: The House of Bëor; chapters 17, 19 and 21."
+  },
+  {
+    "name": "Andreth",
+    "kind": "person",
+    "description": "Parents: Boromir of the House of Bëor.",
+    "aliases": [
+      "Андрэт"
+    ],
+    "geneId": "andreth",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The War of the Jewels: The Later Quenta Silmarillion, The Grey Annals, and The Tale of Years."
+  },
+  {
+    "name": "Bregil",
+    "kind": "person",
+    "description": "Parents: Bregor.",
+    "aliases": [
+      "Брегиль"
+    ],
+    "geneId": "bregil",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The War of the Jewels: The Later Quenta Silmarillion, The Grey Annals, and The Tale of Years."
+  },
+  {
+    "name": "Hirwen",
+    "kind": "person",
+    "description": "Parents: Bregor.",
+    "aliases": [
+      "Хирвэн"
+    ],
+    "geneId": "hiril",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The War of the Jewels: The Later Quenta Silmarillion, The Grey Annals, and The Tale of Years."
+  },
+  {
+    "name": "Marach",
+    "kind": "person",
+    "description": "Children: Malach Aradan.",
+    "aliases": [
+      "Марах"
+    ],
+    "geneId": "marach",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Malach Aradan",
+    "kind": "person",
+    "description": "Parents: Marach. Children: Magor.",
+    "aliases": [
+      "Малах Арадан"
+    ],
+    "geneId": "malach",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Magor",
+    "kind": "person",
+    "description": "Parents: Malach Aradan. Children: Hathol.",
+    "aliases": [
+      "Магор"
+    ],
+    "geneId": "magor",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Hathol",
+    "kind": "person",
+    "description": "Parents: Magor. Children: Hador Goldenhead.",
+    "aliases": [
+      "Хатол"
+    ],
+    "geneId": "hathol",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Hador Goldenhead",
+    "kind": "person",
+    "description": "Parents: Hathol. Spouse: Gildis.",
+    "aliases": [
+      "Хадор Златовласый"
+    ],
+    "geneId": "hador",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Gildis",
+    "kind": "person",
+    "description": "Spouse: Hador Goldenhead. Children: Galdor the Tall, Glóredhel, Gundor.",
+    "aliases": [
+      "Гильдис"
+    ],
+    "geneId": "gildis",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Galdor the Tall",
+    "kind": "person",
+    "description": "Parents: Hador Goldenhead, Gildis. Spouse: Hareth.",
+    "aliases": [
+      "Галдор Высокий"
+    ],
+    "geneId": "galdor",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Glóredhel",
+    "kind": "person",
+    "description": "Parents: Hador Goldenhead, Gildis. Spouse: Haldir of the People of Haleth.",
+    "aliases": [
+      "Глорэдель"
+    ],
+    "geneId": "gloredhel",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Gundor",
+    "kind": "person",
+    "description": "Parents: Hador Goldenhead, Gildis.",
+    "aliases": [
+      "Гундор"
+    ],
+    "geneId": "gundor",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Hareth",
+    "kind": "person",
+    "description": "Parents: Halmir. Spouse: Galdor the Tall.",
+    "aliases": [
+      "Харет"
+    ],
+    "geneId": "hareth",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Halmir",
+    "kind": "person",
+    "description": "Children: Haldir of the People of Haleth, Hareth.",
+    "aliases": [
+      "Хальмир"
+    ],
+    "geneId": "halmir",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Haldir of the People of Haleth",
+    "kind": "person",
+    "description": "Parents: Halmir. Spouse: Glóredhel.",
+    "aliases": [
+      "Хальдир из народа Халет"
+    ],
+    "geneId": "haldir-haleth",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Handir",
+    "kind": "person",
+    "description": "Parents: Haldir of the People of Haleth, Glóredhel. Children: Brandir.",
+    "aliases": [
+      "Хандир"
+    ],
+    "geneId": "handir",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Brandir",
+    "kind": "person",
+    "description": "Parents: Handir.",
+    "aliases": [
+      "Брандир"
+    ],
+    "geneId": "brandir",
+    "families": [
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Húrin Thalion",
+    "kind": "person",
+    "description": "A leader of the House of Hador and father of Túrin and Niënor. Morgoth held him captive.",
+    "aliases": [
+      "Hurin",
+      "Húrin",
+      "Thalion",
+      "Хурин Талион",
+      "хурин",
+      "Хурин"
+    ],
+    "geneId": "hurin",
+    "families": [
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Huor",
+    "kind": "person",
+    "description": "Parents: Galdor the Tall, Hareth. Spouse: Rían.",
+    "aliases": [
+      "Хуор"
+    ],
+    "geneId": "huor",
+    "families": [
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Túrin Turambar",
+    "kind": "person",
+    "description": "Son of Húrin and Morwen and slayer of Glaurung. Morgoth’s curse lay over his life.",
+    "aliases": [
+      "Turin",
+      "Turambar",
+      "Турин Турамбар"
+    ],
+    "geneId": "turin",
+    "families": [
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Lalaith",
+    "kind": "person",
+    "description": "Parents: Húrin Thalion, Morwen.",
+    "aliases": [
+      "Лалайт"
+    ],
+    "geneId": "lalaith",
+    "families": [
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Niënor",
+    "kind": "person",
+    "description": "Parents: Húrin Thalion, Morwen. Spouse: Túrin Turambar.",
+    "aliases": [
+      "Ниэнор"
+    ],
+    "geneId": "nienor",
+    "families": [
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Tuor",
+    "kind": "person",
+    "description": "A Man of the House of Hador, husband of Idril and father of Eärendil.",
+    "aliases": [
+      "Туор"
+    ],
+    "geneId": "tuor",
+    "families": [
+      "The House of Finwë",
+      "The House of Bëor",
+      "The House of Hador and the People of Haleth",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Eärendil",
+    "kind": "person",
+    "description": "Mariner and son of Tuor and Idril. He appealed to the Valar for aid against Morgoth.",
+    "aliases": [
+      "Earendil",
+      "Eärendil the Mariner",
+      "Эарендил"
+    ],
+    "geneId": "earendil",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "The House of Hador and the People of Haleth",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogies IV–V: The House of Hador and the People of Haleth; chapters 17, 18, 20, 21 and 23."
+  },
+  {
+    "name": "Elrond",
+    "kind": "person",
+    "description": "Son of Eärendil and Elwing, brother of Elros, lord of Rivendell and father of Arwen.",
+    "aliases": [
+      "Elrond Half-elven",
+      "Элронд"
+    ],
+    "geneId": "elrond",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "The House of Hador and the People of Haleth",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Elros Tar-Minyatur",
+    "kind": "person",
+    "description": "Elrond's brother. He chose mortality and became the first king of Númenor.",
+    "aliases": [
+      "Elros",
+      "Tar-Minyatur",
+      "Элрос Тар-Миньятур",
+      "элрос",
+      "Элрос"
+    ],
+    "geneId": "elros",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "The House of Hador and the People of Haleth",
+      "Eärendil, Elrond and Elros",
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Elladan",
+    "kind": "person",
+    "description": "Parents: Elrond, Celebrían.",
+    "aliases": [
+      "Элладан"
+    ],
+    "geneId": "elladan",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Elrohir",
+    "kind": "person",
+    "description": "Parents: Elrond, Celebrían.",
+    "aliases": [
+      "Элрохир"
+    ],
+    "geneId": "elrohir",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Arwen Undómiel",
+    "kind": "person",
+    "description": "Daughter of Elrond and Celebrían. She chose mortality and married Aragorn.",
+    "aliases": [
+      "Arwen",
+      "Evenstar",
+      "Арвен Ундомиэль",
+      "арвен",
+      "Арвен"
+    ],
+    "geneId": "arwen",
+    "families": [
+      "The House of Finwë",
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros",
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Eldarion",
+    "kind": "person",
+    "description": "Son of Aragorn and Arwen. The published appendices do not give his year of birth.",
+    "aliases": [
+      "Эльдарион"
+    ],
+    "geneId": "eldarion",
+    "families": [
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros",
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Daughters of Aragorn and Arwen",
+    "kind": "group",
+    "description": "Appendix A mentions daughters but names none of them and does not specify their number.",
+    "aliases": [
+      "Дочери Арагорна и Арвен"
+    ],
+    "geneId": "daughters-aragorn",
+    "families": [
+      "Olwë, Thingol and Lúthien",
+      "Eärendil, Elrond and Elros",
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Silmarillion, genealogy II: The Descendants of Olwë and Elwë; chapters 4, 19, 22 and 24."
+  },
+  {
+    "name": "Vardamir Nólimon",
+    "kind": "person",
+    "description": "Parents: Elros Tar-Minyatur. Children: Tar-Amandil.",
+    "aliases": [
+      "Вардамир Нолимон"
+    ],
+    "geneId": "vardamir",
+    "families": [
+      "Eärendil, Elrond and Elros",
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Tindómiel",
+    "kind": "person",
+    "description": "Parents: Elros Tar-Minyatur.",
+    "aliases": [
+      "Тиндомиэль"
+    ],
+    "geneId": "tindomiel",
+    "families": [
+      "Eärendil, Elrond and Elros",
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Manwendil",
+    "kind": "person",
+    "description": "Parents: Elros Tar-Minyatur.",
+    "aliases": [
+      "Манвендиль"
+    ],
+    "geneId": "manwendil",
+    "families": [
+      "Eärendil, Elrond and Elros",
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Atanalcar",
+    "kind": "person",
+    "description": "Parents: Elros Tar-Minyatur.",
+    "aliases": [
+      "Атаналькар"
+    ],
+    "geneId": "atanalcar",
+    "families": [
+      "Eärendil, Elrond and Elros",
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Tar-Amandil",
+    "kind": "person",
+    "description": "Parents: Vardamir Nólimon. Children: Tar-Elendil.",
+    "aliases": [
+      "Тар-Амандиль"
+    ],
+    "geneId": "tar-amandil",
+    "families": [
+      "Eärendil, Elrond and Elros",
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Tar-Elendil",
+    "kind": "person",
+    "description": "Parents: Tar-Amandil. Children: Silmariën, Isilmë, Tar-Meneldur.",
+    "aliases": [
+      "Тар-Элендиль"
+    ],
+    "geneId": "tar-elendil",
+    "families": [
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Silmariën",
+    "kind": "person",
+    "description": "Parents: Tar-Elendil. Spouse: Elatan of Andúnië.",
+    "aliases": [
+      "Сильмариэн"
+    ],
+    "geneId": "silmarien",
+    "families": [
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Isilmë",
+    "kind": "person",
+    "description": "Parents: Tar-Elendil.",
+    "aliases": [
+      "Исильмэ"
+    ],
+    "geneId": "isilme",
+    "families": [
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Tar-Meneldur",
+    "kind": "person",
+    "description": "Parents: Tar-Elendil.",
+    "aliases": [
+      "Тар-Менельдур"
+    ],
+    "geneId": "tar-meneldur",
+    "families": [
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Elatan of Andúnië",
+    "kind": "person",
+    "description": "Spouse: Silmariën. Children: Valandil of Andúnië.",
+    "aliases": [
+      "Элатан из Андуниэ"
+    ],
+    "geneId": "elatan",
+    "families": [
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Valandil of Andúnië",
+    "kind": "person",
+    "description": "The first Lord of Andúnië, distinct from Valandil son of Isildur.",
+    "aliases": [
+      "Valandil of Andunie",
+      "Валандиль из Андуниэ"
+    ],
+    "geneId": "valandil-andunie",
+    "families": [
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Númendil",
+    "kind": "person",
+    "description": "The intervening generations between the first and later Lords of Andúnië are not reconstructed.",
+    "aliases": [
+      "Numendil",
+      "Нумендиль"
+    ],
+    "geneId": "numendil",
+    "families": [
+      "Elros and the Lords of Andúnië"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Amandil",
+    "kind": "person",
+    "description": "Last Lord of Andúnië, distinct from King Tar-Amandil.",
+    "aliases": [
+      "Амандиль"
+    ],
+    "geneId": "amandil",
+    "families": [
+      "Elros and the Lords of Andúnië",
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, Unfinished Tales, Part Two: The Line of Elros and The History of Galadriel and Celeborn."
+  },
+  {
+    "name": "Elendil",
+    "kind": "person",
+    "description": "Leader of the Faithful Númenóreans and father of Isildur and Anárion. He fell fighting Sauron.",
+    "aliases": [
+      "Elendil the Tall",
+      "Элендиль",
+      "элендил",
+      "Элендил"
+    ],
+    "geneId": "elendil",
+    "families": [
+      "Elros and the Lords of Andúnië",
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Isildur",
+    "kind": "person",
+    "description": "Son of Elendil. He cut the Ring from Sauron’s hand and later died at the Gladden Fields.",
+    "aliases": [
+      "Исилдур"
+    ],
+    "geneId": "isildur",
+    "families": [
+      "Elros and the Lords of Andúnië",
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Anárion",
+    "kind": "person",
+    "description": "Parents: Elendil. Children: Meneldil.",
+    "aliases": [
+      "Анарион"
+    ],
+    "geneId": "anarion",
+    "families": [
+      "Elros and the Lords of Andúnië",
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Meneldil",
+    "kind": "person",
+    "description": "Parents: Anárion.",
+    "aliases": [
+      "Менельдиль"
+    ],
+    "geneId": "meneldil",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Elendur, son of Isildur",
+    "kind": "person",
+    "description": "Parents: Isildur.",
+    "aliases": [
+      "Элендур, сын Исилдура"
+    ],
+    "geneId": "elendur-isildur",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Aratan",
+    "kind": "person",
+    "description": "Parents: Isildur.",
+    "aliases": [
+      "Аратан"
+    ],
+    "geneId": "aratan",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Ciryon",
+    "kind": "person",
+    "description": "Parents: Isildur.",
+    "aliases": [
+      "Кирион"
+    ],
+    "geneId": "ciryon",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Valandil",
+    "kind": "person",
+    "description": "Parents: Isildur. Children: Eldacar of Arnor.",
+    "aliases": [
+      "Валандиль"
+    ],
+    "geneId": "valandil",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Eldacar of Arnor",
+    "kind": "person",
+    "description": "Parents: Valandil. Children: Arantar.",
+    "aliases": [
+      "Эльдакар Арнорский"
+    ],
+    "geneId": "eldacar-arnor",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arantar",
+    "kind": "person",
+    "description": "Parents: Eldacar of Arnor. Children: Tarcil.",
+    "aliases": [
+      "Арантар"
+    ],
+    "geneId": "arantar",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Tarcil",
+    "kind": "person",
+    "description": "Parents: Arantar. Children: Tarondor of Arnor.",
+    "aliases": [
+      "Таркиль"
+    ],
+    "geneId": "tarcil",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Tarondor of Arnor",
+    "kind": "person",
+    "description": "Parents: Tarcil. Children: Valandur.",
+    "aliases": [
+      "Тарондор Арнорский"
+    ],
+    "geneId": "tarondor-arnor",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Valandur",
+    "kind": "person",
+    "description": "Parents: Tarondor of Arnor. Children: Elendur of Arnor.",
+    "aliases": [
+      "Валандур"
+    ],
+    "geneId": "valandur",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Elendur of Arnor",
+    "kind": "person",
+    "description": "Parents: Valandur. Children: Eärendur of Arnor.",
+    "aliases": [
+      "Элендур Арнорский"
+    ],
+    "geneId": "elendur-arnor",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Eärendur of Arnor",
+    "kind": "person",
+    "description": "Parents: Elendur of Arnor. Children: Amlaith of Fornost.",
+    "aliases": [
+      "Эарендур Арнорский"
+    ],
+    "geneId": "earendur-arnor",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Amlaith of Fornost",
+    "kind": "person",
+    "description": "Parents: Eärendur of Arnor. Children: Beleg of Arthedain.",
+    "aliases": [
+      "Амлайт из Форноста"
+    ],
+    "geneId": "amlaith",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Beleg of Arthedain",
+    "kind": "person",
+    "description": "Parents: Amlaith of Fornost. Children: Mallor.",
+    "aliases": [
+      "Белег Артэдайнский"
+    ],
+    "geneId": "beleg-arnor",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Mallor",
+    "kind": "person",
+    "description": "Parents: Beleg of Arthedain. Children: Celepharn.",
+    "aliases": [
+      "Маллор"
+    ],
+    "geneId": "mallor",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Celepharn",
+    "kind": "person",
+    "description": "Parents: Mallor. Children: Celebrindor.",
+    "aliases": [
+      "Келефарн"
+    ],
+    "geneId": "celepharn",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Celebrindor",
+    "kind": "person",
+    "description": "Parents: Celepharn. Children: Malvegil.",
+    "aliases": [
+      "Келебриндор"
+    ],
+    "geneId": "celebrindor",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Malvegil",
+    "kind": "person",
+    "description": "Parents: Celebrindor. Children: Argeleb I.",
+    "aliases": [
+      "Мальвегиль"
+    ],
+    "geneId": "malvegil",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Argeleb I",
+    "kind": "person",
+    "description": "Parents: Malvegil. Children: Arveleg I.",
+    "aliases": [
+      "Аргелеб I"
+    ],
+    "geneId": "argeleb-i",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arveleg I",
+    "kind": "person",
+    "description": "Parents: Argeleb I. Children: Araphor.",
+    "aliases": [
+      "Арвелег I"
+    ],
+    "geneId": "arveleg-i",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Araphor",
+    "kind": "person",
+    "description": "Parents: Arveleg I. Children: Argeleb II.",
+    "aliases": [
+      "Арафор"
+    ],
+    "geneId": "araphor",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Argeleb II",
+    "kind": "person",
+    "description": "Parents: Araphor. Children: Arvegil.",
+    "aliases": [
+      "Аргелеб II"
+    ],
+    "geneId": "argeleb-ii",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arvegil",
+    "kind": "person",
+    "description": "Parents: Argeleb II. Children: Arveleg II.",
+    "aliases": [
+      "Арвегиль"
+    ],
+    "geneId": "arvegil",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arveleg II",
+    "kind": "person",
+    "description": "Parents: Arvegil. Children: Araval.",
+    "aliases": [
+      "Арвелег II"
+    ],
+    "geneId": "arveleg-ii",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Araval",
+    "kind": "person",
+    "description": "Parents: Arveleg II. Children: Araphant.",
+    "aliases": [
+      "Аравал"
+    ],
+    "geneId": "araval",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Araphant",
+    "kind": "person",
+    "description": "Parents: Araval. Children: Arvedui.",
+    "aliases": [
+      "Арафант"
+    ],
+    "geneId": "araphant",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arvedui",
+    "kind": "person",
+    "description": "Parents: Araphant. Spouse: Fíriel.",
+    "aliases": [
+      "Арведуи"
+    ],
+    "geneId": "arvedui",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Fíriel",
+    "kind": "person",
+    "description": "Daughter of Ondoher, King of Gondor. Her marriage to Arvedui joined two royal lines.",
+    "aliases": [
+      "Firiel",
+      "Фириэль"
+    ],
+    "geneId": "firiel",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Ondoher",
+    "kind": "person",
+    "description": "Children: Fíriel.",
+    "aliases": [
+      "Ондогер"
+    ],
+    "geneId": "ondoher",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Aranarth",
+    "kind": "person",
+    "description": "Parents: Arvedui, Fíriel. Children: Arahael.",
+    "aliases": [
+      "Аранарт"
+    ],
+    "geneId": "aranarth",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arahael",
+    "kind": "person",
+    "description": "Parents: Aranarth. Children: Aranuir.",
+    "aliases": [
+      "Арахаэль"
+    ],
+    "geneId": "arahael",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Aranuir",
+    "kind": "person",
+    "description": "Parents: Arahael. Children: Aravir.",
+    "aliases": [
+      "Арануир"
+    ],
+    "geneId": "aranuir",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Aravir",
+    "kind": "person",
+    "description": "Parents: Aranuir. Children: Aragorn I.",
+    "aliases": [
+      "Аравир"
+    ],
+    "geneId": "aravir",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Aragorn I",
+    "kind": "person",
+    "description": "Parents: Aravir. Children: Araglas.",
+    "aliases": [
+      "Арагорн I"
+    ],
+    "geneId": "aragorn-i",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Araglas",
+    "kind": "person",
+    "description": "Parents: Aragorn I. Children: Arahad I.",
+    "aliases": [
+      "Араглас"
+    ],
+    "geneId": "araglas",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arahad I",
+    "kind": "person",
+    "description": "Parents: Araglas. Children: Aragost.",
+    "aliases": [
+      "Арахад I"
+    ],
+    "geneId": "arahad-i",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Aragost",
+    "kind": "person",
+    "description": "Parents: Arahad I. Children: Aravorn.",
+    "aliases": [
+      "Арагост"
+    ],
+    "geneId": "aragost",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Aravorn",
+    "kind": "person",
+    "description": "Parents: Aragost. Children: Arahad II.",
+    "aliases": [
+      "Араворн"
+    ],
+    "geneId": "aravorn",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arahad II",
+    "kind": "person",
+    "description": "Parents: Aravorn. Children: Arassuil.",
+    "aliases": [
+      "Арахад II"
+    ],
+    "geneId": "arahad-ii",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arassuil",
+    "kind": "person",
+    "description": "Parents: Arahad II. Children: Arathorn I.",
+    "aliases": [
+      "Арассуиль"
+    ],
+    "geneId": "arassuil",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arathorn I",
+    "kind": "person",
+    "description": "Parents: Arassuil. Children: Argonui.",
+    "aliases": [
+      "Араторн I"
+    ],
+    "geneId": "arathorn-i",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Argonui",
+    "kind": "person",
+    "description": "Parents: Arathorn I. Children: Arador.",
+    "aliases": [
+      "Аргонуи"
+    ],
+    "geneId": "argonui",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arador",
+    "kind": "person",
+    "description": "Parents: Argonui. Children: Arathorn II.",
+    "aliases": [
+      "Арадор"
+    ],
+    "geneId": "arador",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Arathorn II",
+    "kind": "person",
+    "description": "Parents: Arador. Spouse: Gilraen.",
+    "aliases": [
+      "Араторн II"
+    ],
+    "geneId": "arathorn-ii",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Gilraen",
+    "kind": "person",
+    "description": "Parents: Dírhael, Ivorwen. Spouse: Arathorn II.",
+    "aliases": [
+      "Гильраэнь"
+    ],
+    "geneId": "gilraen",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Dírhael",
+    "kind": "person",
+    "description": "Spouse: Ivorwen. Children: Gilraen.",
+    "aliases": [
+      "Дирхаэль"
+    ],
+    "geneId": "dirhael",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Ivorwen",
+    "kind": "person",
+    "description": "Spouse: Dírhael. Children: Gilraen.",
+    "aliases": [
+      "Иворвэнь"
+    ],
+    "geneId": "ivorwen",
+    "families": [
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Aragorn II Elessar",
+    "kind": "person",
+    "description": "Heir of Isildur, king of the Reunited Kingdom and husband of Arwen.",
+    "aliases": [
+      "Aragorn",
+      "King Elessar",
+      "Strider",
+      "Арагорн II Элессар",
+      "арагорн элессар",
+      "король элессар",
+      "Арагорн Элессар"
+    ],
+    "geneId": "aragorn-ii",
+    "families": [
+      "Eärendil, Elrond and Elros",
+      "Elros and the Lords of Andúnië",
+      "The Northern Line of Isildur"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A: Annals of the Kings and Rulers."
+  },
+  {
+    "name": "Durin the Deathless",
+    "kind": "person",
+    "description": "Forefather of Durin’s Folk. Later kings bearing his name were held to be his returns; the intervening generations down to Durin VI are not reconstructed.",
+    "aliases": [
+      "Durin I",
+      "Дурин Бессмертный"
+    ],
+    "geneId": "durin-i",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Durin VI",
+    "kind": "person",
+    "description": "Children: Náin I.",
+    "aliases": [
+      "Дурин VI"
+    ],
+    "geneId": "durin-vi",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Náin I",
+    "kind": "person",
+    "description": "Parents: Durin VI. Children: Thráin I.",
+    "aliases": [
+      "Наин I"
+    ],
+    "geneId": "nain-i",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Thráin I",
+    "kind": "person",
+    "description": "Parents: Náin I. Children: Thorin I.",
+    "aliases": [
+      "Траин I"
+    ],
+    "geneId": "thrain-i",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Thorin I",
+    "kind": "person",
+    "description": "Parents: Thráin I. Children: Glóin, King of Durin’s Folk.",
+    "aliases": [
+      "Торин I"
+    ],
+    "geneId": "thorin-i",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Glóin, King of Durin’s Folk",
+    "kind": "person",
+    "description": "Parents: Thorin I. Children: Óin, King of Durin’s Folk.",
+    "aliases": [
+      "Глоин, король"
+    ],
+    "geneId": "gloin-king",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Óin, King of Durin’s Folk",
+    "kind": "person",
+    "description": "Parents: Glóin, King of Durin’s Folk. Children: Náin II.",
+    "aliases": [
+      "Оин, король"
+    ],
+    "geneId": "oin-king",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Náin II",
+    "kind": "person",
+    "description": "Parents: Óin, King of Durin’s Folk. Children: Dáin I, Borin.",
+    "aliases": [
+      "Наин II"
+    ],
+    "geneId": "nain-ii",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Dáin I",
+    "kind": "person",
+    "description": "Parents: Náin II. Children: Thrór, Frór, Grór.",
+    "aliases": [
+      "Даин I"
+    ],
+    "geneId": "dain-i",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Borin",
+    "kind": "person",
+    "description": "Parents: Náin II. Children: Farin.",
+    "aliases": [
+      "Борин"
+    ],
+    "geneId": "borin",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Thrór",
+    "kind": "person",
+    "description": "Parents: Dáin I. Children: Thráin II.",
+    "aliases": [
+      "Трор"
+    ],
+    "geneId": "thror",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Frór",
+    "kind": "person",
+    "description": "Parents: Dáin I.",
+    "aliases": [
+      "Фрор"
+    ],
+    "geneId": "fror",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Grór",
+    "kind": "person",
+    "description": "Parents: Dáin I. Children: Náin, son of Grór.",
+    "aliases": [
+      "Грор"
+    ],
+    "geneId": "gror",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Farin",
+    "kind": "person",
+    "description": "Parents: Borin. Children: Fundin, Gróin.",
+    "aliases": [
+      "Фарин"
+    ],
+    "geneId": "farin",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Thráin II",
+    "kind": "person",
+    "description": "Parents: Thrór. Children: Thorin II Oakenshield, Frerin, Dís.",
+    "aliases": [
+      "Траин II"
+    ],
+    "geneId": "thrain-ii",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Náin, son of Grór",
+    "kind": "person",
+    "description": "Parents: Grór. Children: Dáin II Ironfoot.",
+    "aliases": [
+      "Наин, сын Грора"
+    ],
+    "geneId": "nain-gror",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Fundin",
+    "kind": "person",
+    "description": "Parents: Farin. Children: Balin, Dwalin.",
+    "aliases": [
+      "Фундин"
+    ],
+    "geneId": "fundin",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Gróin",
+    "kind": "person",
+    "description": "Parents: Farin. Children: Óin, companion of Thorin, Glóin, father of Gimli.",
+    "aliases": [
+      "Гроин"
+    ],
+    "geneId": "groin",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Thorin II Oakenshield",
+    "kind": "person",
+    "description": "Parents: Thráin II.",
+    "aliases": [
+      "Торин II Дубощит",
+      "торин дубощит"
+    ],
+    "geneId": "thorin-ii",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Frerin",
+    "kind": "person",
+    "description": "Parents: Thráin II.",
+    "aliases": [
+      "Фрерин"
+    ],
+    "geneId": "frerin",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Dís",
+    "kind": "person",
+    "description": "Mother of Fíli and Kíli. The family tree does not name their father.",
+    "aliases": [
+      "Dis",
+      "Дис"
+    ],
+    "geneId": "dis",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Dáin II Ironfoot",
+    "kind": "person",
+    "description": "Parents: Náin, son of Grór. Children: Thorin III Stonehelm.",
+    "aliases": [
+      "Даин II Железностоп"
+    ],
+    "geneId": "dain-ii",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Balin",
+    "kind": "person",
+    "description": "Parents: Fundin.",
+    "aliases": [
+      "Балин"
+    ],
+    "geneId": "balin",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Dwalin",
+    "kind": "person",
+    "description": "Parents: Fundin.",
+    "aliases": [
+      "Двалин"
+    ],
+    "geneId": "dwalin",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Óin, companion of Thorin",
+    "kind": "person",
+    "description": "Parents: Gróin.",
+    "aliases": [
+      "Оин, спутник Торина"
+    ],
+    "geneId": "oin-companion",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Glóin, father of Gimli",
+    "kind": "person",
+    "description": "Parents: Gróin. Children: Gimli.",
+    "aliases": [
+      "Глоин, отец Гимли"
+    ],
+    "geneId": "gloin-companion",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Fíli",
+    "kind": "person",
+    "description": "Parents: Dís.",
+    "aliases": [
+      "Фили"
+    ],
+    "geneId": "fili",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Kíli",
+    "kind": "person",
+    "description": "Parents: Dís.",
+    "aliases": [
+      "Кили"
+    ],
+    "geneId": "kili",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Thorin III Stonehelm",
+    "kind": "person",
+    "description": "Parents: Dáin II Ironfoot.",
+    "aliases": [
+      "Торин III Камнешлем"
+    ],
+    "geneId": "thorin-iii",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Durin VII and Last",
+    "kind": "person",
+    "description": "The table does not name his immediate father. The dotted line leaves the gap open.",
+    "aliases": [
+      "Durin VII",
+      "Дурин VII Последний"
+    ],
+    "geneId": "durin-vii",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Gimli",
+    "kind": "person",
+    "description": "Son of Glóin and one of the Fellowship. He became a close friend of Legolas.",
+    "aliases": [
+      "Gimli son of Glóin",
+      "Гимли"
+    ],
+    "geneId": "gimli",
+    "families": [
+      "The Dwarves of Erebor"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix A.III: Durin’s Folk."
+  },
+  {
+    "name": "Balbo Baggins",
+    "kind": "person",
+    "description": "Spouse: Berylla Boffin. Children: Mungo Baggins, Pansy Baggins, Ponto Baggins I and others.",
+    "aliases": [
+      "Бальбо Бэггинс"
+    ],
+    "geneId": "balbo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Berylla Boffin",
+    "kind": "person",
+    "description": "Spouse: Balbo Baggins. Children: Mungo Baggins, Pansy Baggins, Ponto Baggins I and others.",
+    "aliases": [
+      "Берилла Боффин"
+    ],
+    "geneId": "berylla",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Mungo Baggins",
+    "kind": "person",
+    "description": "Parents: Balbo Baggins, Berylla Boffin. Spouse: Laura Grubb.",
+    "aliases": [
+      "Манго Бэггинс"
+    ],
+    "geneId": "mungo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Pansy Baggins",
+    "kind": "person",
+    "description": "Parents: Balbo Baggins, Berylla Boffin. Spouse: Fastolph Bolger.",
+    "aliases": [
+      "Пэнси Бэггинс"
+    ],
+    "geneId": "pansy",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Ponto Baggins I",
+    "kind": "person",
+    "description": "Parents: Balbo Baggins, Berylla Boffin. Spouse: Mimosa Bunce.",
+    "aliases": [
+      "Понто Бэггинс"
+    ],
+    "geneId": "ponto-i",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Largo Baggins",
+    "kind": "person",
+    "description": "Parents: Balbo Baggins, Berylla Boffin. Spouse: Tanta Hornblower.",
+    "aliases": [
+      "Ларго Бэггинс"
+    ],
+    "geneId": "largo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Lily Baggins",
+    "kind": "person",
+    "description": "Parents: Balbo Baggins, Berylla Boffin.",
+    "aliases": [
+      "Лили Бэггинс"
+    ],
+    "geneId": "lily-baggins",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Laura Grubb",
+    "kind": "person",
+    "description": "Spouse: Mungo Baggins. Children: Bungo Baggins, Beba Baggins, Longo Baggins and others.",
+    "aliases": [
+      "Лаура Грабб"
+    ],
+    "geneId": "laura-grubb",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Bungo Baggins",
+    "kind": "person",
+    "description": "Parents: Mungo Baggins, Laura Grubb. Spouse: Belladonna Took.",
+    "aliases": [
+      "Банго Бэггинс"
+    ],
+    "geneId": "bungo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Beba Baggins",
+    "kind": "person",
+    "description": "Parents: Mungo Baggins, Laura Grubb. Spouse: Rudigar Bolger.",
+    "aliases": [
+      "Беба Бэггинс"
+    ],
+    "geneId": "beba",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Longo Baggins",
+    "kind": "person",
+    "description": "Parents: Mungo Baggins, Laura Grubb. Spouse: Camellia Sackville.",
+    "aliases": [
+      "Лонго Бэггинс"
+    ],
+    "geneId": "longo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Linda Baggins",
+    "kind": "person",
+    "description": "Parents: Mungo Baggins, Laura Grubb. Spouse: Bodo Proudfoot.",
+    "aliases": [
+      "Линда Бэггинс"
+    ],
+    "geneId": "linda",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Bingo Baggins",
+    "kind": "person",
+    "description": "Parents: Mungo Baggins, Laura Grubb. Spouse: Chica Chubb.",
+    "aliases": [
+      "Бинго Бэггинс"
+    ],
+    "geneId": "bingo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Camellia Sackville",
+    "kind": "person",
+    "description": "Spouse: Longo Baggins. Children: Otho Sackville-Baggins.",
+    "aliases": [
+      "Камелия Саквиль"
+    ],
+    "geneId": "camellia",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Otho Sackville-Baggins",
+    "kind": "person",
+    "description": "Parents: Longo Baggins, Camellia Sackville. Spouse: Lobelia Bracegirdle.",
+    "aliases": [
+      "Ото Саквиль-Бэггинс"
+    ],
+    "geneId": "otho",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Lobelia Bracegirdle",
+    "kind": "person",
+    "description": "Spouse: Otho Sackville-Baggins. Children: Lotho Sackville-Baggins.",
+    "aliases": [
+      "Лобелия Брейсгердл"
+    ],
+    "geneId": "lobelia",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Lotho Sackville-Baggins",
+    "kind": "person",
+    "description": "Parents: Otho Sackville-Baggins, Lobelia Bracegirdle.",
+    "aliases": [
+      "Лото Саквиль-Бэггинс"
+    ],
+    "geneId": "lotho",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Rosa Baggins",
+    "kind": "person",
+    "description": "Parents: Ponto Baggins I, Mimosa Bunce. Spouse: Hildigrim Took.",
+    "aliases": [
+      "Роза Бэггинс"
+    ],
+    "geneId": "rosa-baggins",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Tanta Hornblower",
+    "kind": "person",
+    "description": "Spouse: Largo Baggins. Children: Fosco Baggins.",
+    "aliases": [
+      "Танта Хорнблауэр"
+    ],
+    "geneId": "tanta",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Fosco Baggins",
+    "kind": "person",
+    "description": "Parents: Largo Baggins, Tanta Hornblower. Spouse: Ruby Bolger.",
+    "aliases": [
+      "Фоско Бэггинс"
+    ],
+    "geneId": "fosco",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Ruby Bolger",
+    "kind": "person",
+    "description": "Spouse: Fosco Baggins. Children: Dora Baggins, Drogo Baggins, Dudo Baggins.",
+    "aliases": [
+      "Руби Болджер"
+    ],
+    "geneId": "ruby-bolger",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Dora Baggins",
+    "kind": "person",
+    "description": "Parents: Fosco Baggins, Ruby Bolger.",
+    "aliases": [
+      "Дора Бэггинс"
+    ],
+    "geneId": "dora",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Drogo Baggins",
+    "kind": "person",
+    "description": "Parents: Fosco Baggins, Ruby Bolger. Spouse: Primula Brandybuck.",
+    "aliases": [
+      "Дрого Бэггинс"
+    ],
+    "geneId": "drogo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Dudo Baggins",
+    "kind": "person",
+    "description": "Parents: Fosco Baggins, Ruby Bolger. Children: Daisy Baggins.",
+    "aliases": [
+      "Дудо Бэггинс"
+    ],
+    "geneId": "dudo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Bilbo Baggins",
+    "kind": "person",
+    "description": "He sailed West; the year of his death is not recorded.",
+    "aliases": [
+      "Bilbo",
+      "Бильбо Бэггинс",
+      "бильбо"
+    ],
+    "geneId": "bilbo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Frodo Baggins",
+    "kind": "person",
+    "description": "The Hobbit who undertook to carry the One Ring to Orodruin.",
+    "aliases": [
+      "Frodo",
+      "Фродо Бэггинс",
+      "фродо"
+    ],
+    "geneId": "frodo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Isengrim II Took",
+    "kind": "person",
+    "description": "Children: Isumbras III Took.",
+    "aliases": [
+      "Изенгрим II Тук"
+    ],
+    "geneId": "isengrim-ii",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Isumbras III Took",
+    "kind": "person",
+    "description": "Parents: Isengrim II Took. Children: Ferumbras II Took, Bandobras Took (Bullroarer).",
+    "aliases": [
+      "Изумбрас III Тук"
+    ],
+    "geneId": "isumbras-iii",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Ferumbras II Took",
+    "kind": "person",
+    "description": "Parents: Isumbras III Took. Children: Fortinbras I Took.",
+    "aliases": [
+      "Ферумбрас II Тук"
+    ],
+    "geneId": "ferumbras-ii",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Fortinbras I Took",
+    "kind": "person",
+    "description": "Parents: Ferumbras II Took. Children: Gerontius, the Old Took.",
+    "aliases": [
+      "Фортинбрас I Тук"
+    ],
+    "geneId": "fortinbras-i",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Gerontius, the Old Took",
+    "kind": "person",
+    "description": "Parents: Fortinbras I Took. Spouse: Adamanta Chubb.",
+    "aliases": [
+      "Геронтиус, Старый Тук"
+    ],
+    "geneId": "gerontius",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Adamanta Chubb",
+    "kind": "person",
+    "description": "Spouse: Gerontius, the Old Took. Children: Isengrim III Took, Isumbras IV Took, Hildigrim Took and others.",
+    "aliases": [
+      "Адаманта Чабб"
+    ],
+    "geneId": "adamanta",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Isengrim III Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb.",
+    "aliases": [
+      "Изенгрим III Тук"
+    ],
+    "geneId": "isengrim-iii",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Isumbras IV Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb. Children: Fortinbras II Took.",
+    "aliases": [
+      "Изумбрас IV Тук"
+    ],
+    "geneId": "isumbras-iv",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hildigrim Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb. Spouse: Rosa Baggins.",
+    "aliases": [
+      "Хильдигрим Тук"
+    ],
+    "geneId": "hildigrim",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Isembold Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb.",
+    "aliases": [
+      "Изембольд Тук"
+    ],
+    "geneId": "isembold",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hildifons Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb.",
+    "aliases": [
+      "Хильдифонс Тук"
+    ],
+    "geneId": "hildifons",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hildibrand Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb.",
+    "aliases": [
+      "Хильдибранд Тук"
+    ],
+    "geneId": "hildibrand",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Belladonna Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb. Spouse: Bungo Baggins.",
+    "aliases": [
+      "Белладонна Тук"
+    ],
+    "geneId": "belladonna",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Donnamira Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb.",
+    "aliases": [
+      "Доннамира Тук"
+    ],
+    "geneId": "donnamira",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Mirabella Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb. Spouse: Gorbadoc Brandybuck.",
+    "aliases": [
+      "Мирабелла Тук"
+    ],
+    "geneId": "mirabella",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Isengar Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb.",
+    "aliases": [
+      "Изенгар Тук"
+    ],
+    "geneId": "isengar",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Fortinbras II Took",
+    "kind": "person",
+    "description": "Parents: Isumbras IV Took. Children: Ferumbras III Took.",
+    "aliases": [
+      "Фортинбрас II Тук"
+    ],
+    "geneId": "fortinbras-ii",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Ferumbras III Took",
+    "kind": "person",
+    "description": "Parents: Fortinbras II Took.",
+    "aliases": [
+      "Ферумбрас III Тук"
+    ],
+    "geneId": "ferumbras-iii",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Adalgrim Took",
+    "kind": "person",
+    "description": "Parents: Hildigrim Took, Rosa Baggins. Children: Paladin II Took, Esmeralda Took.",
+    "aliases": [
+      "Адалгрим Тук"
+    ],
+    "geneId": "adalgrim",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Paladin II Took",
+    "kind": "person",
+    "description": "Parents: Adalgrim Took. Spouse: Eglantine Banks.",
+    "aliases": [
+      "Паладин II Тук"
+    ],
+    "geneId": "paladin-ii",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Eglantine Banks",
+    "kind": "person",
+    "description": "Spouse: Paladin II Took. Children: Pearl Took, Pimpernel Took, Pervinca Took and others.",
+    "aliases": [
+      "Эглантина Бэнкс"
+    ],
+    "geneId": "eglantine",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Esmeralda Took",
+    "kind": "person",
+    "description": "Parents: Adalgrim Took. Spouse: Saradoc Brandybuck.",
+    "aliases": [
+      "Эсмеральда Тук"
+    ],
+    "geneId": "esmeralda",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Pearl Took",
+    "kind": "person",
+    "description": "Parents: Paladin II Took, Eglantine Banks.",
+    "aliases": [
+      "Перл Тук"
+    ],
+    "geneId": "pearl",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Pimpernel Took",
+    "kind": "person",
+    "description": "Parents: Paladin II Took, Eglantine Banks.",
+    "aliases": [
+      "Пимпернель Тук"
+    ],
+    "geneId": "pimpernel",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Pervinca Took",
+    "kind": "person",
+    "description": "Parents: Paladin II Took, Eglantine Banks.",
+    "aliases": [
+      "Первинка Тук"
+    ],
+    "geneId": "pervinca",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Peregrin Took (Pippin)",
+    "kind": "person",
+    "description": "Parents: Paladin II Took, Eglantine Banks. Spouse: Diamond of Long Cleeve.",
+    "aliases": [
+      "Перегрин Тук (Пиппин)"
+    ],
+    "geneId": "pippin",
+    "families": [
+      "The Tooks and Brandybucks",
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Diamond of Long Cleeve",
+    "kind": "person",
+    "description": "Spouse: Peregrin Took (Pippin). Children: Faramir Took.",
+    "aliases": [
+      "Диаманта из Долгой Лощины"
+    ],
+    "geneId": "diamond",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Faramir Took",
+    "kind": "person",
+    "description": "Parents: Peregrin Took (Pippin), Diamond of Long Cleeve. Spouse: Goldilocks Gardner.",
+    "aliases": [
+      "Фарамир Тук"
+    ],
+    "geneId": "faramir-took",
+    "families": [
+      "The Tooks and Brandybucks",
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Gormadoc Brandybuck",
+    "kind": "person",
+    "description": "Spouse: Malva Hornblower. Children: Madoc Brandybuck, Marmadoc Brandybuck.",
+    "aliases": [
+      "Гормадок Брендибак"
+    ],
+    "geneId": "gormadoc",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Malva Hornblower",
+    "kind": "person",
+    "description": "Spouse: Gormadoc Brandybuck. Children: Madoc Brandybuck, Marmadoc Brandybuck.",
+    "aliases": [
+      "Мальва Хорнблауэр"
+    ],
+    "geneId": "malva",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Madoc Brandybuck",
+    "kind": "person",
+    "description": "Parents: Gormadoc Brandybuck, Malva Hornblower.",
+    "aliases": [
+      "Маддок Брендибак"
+    ],
+    "geneId": "maddoc",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Marmadoc Brandybuck",
+    "kind": "person",
+    "description": "Parents: Gormadoc Brandybuck, Malva Hornblower. Spouse: Adaldrida Bolger.",
+    "aliases": [
+      "Мармадок Брендибак"
+    ],
+    "geneId": "marmadoc",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Adaldrida Bolger",
+    "kind": "person",
+    "description": "Spouse: Marmadoc Brandybuck. Children: Gorbadoc Brandybuck.",
+    "aliases": [
+      "Адальдрида Болджер"
+    ],
+    "geneId": "adaldrida",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Gorbadoc Brandybuck",
+    "kind": "person",
+    "description": "Parents: Marmadoc Brandybuck, Adaldrida Bolger. Spouse: Mirabella Took.",
+    "aliases": [
+      "Горбадок Брендибак"
+    ],
+    "geneId": "gorbadoc",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Rorimac Brandybuck",
+    "kind": "person",
+    "description": "Parents: Gorbadoc Brandybuck, Mirabella Took. Children: Saradoc Brandybuck, Merimac Brandybuck.",
+    "aliases": [
+      "Роримак Брендибак"
+    ],
+    "geneId": "rorymac",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Primula Brandybuck",
+    "kind": "person",
+    "description": "Parents: Gorbadoc Brandybuck, Mirabella Took. Spouse: Drogo Baggins.",
+    "aliases": [
+      "Примула Брендибак"
+    ],
+    "geneId": "primula",
+    "families": [
+      "The Bagginses and Sackville-Bagginses",
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Saradoc Brandybuck",
+    "kind": "person",
+    "description": "Parents: Rorimac Brandybuck. Spouse: Esmeralda Took.",
+    "aliases": [
+      "Сарадок Брендибак"
+    ],
+    "geneId": "saradoc",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Merimac Brandybuck",
+    "kind": "person",
+    "description": "Parents: Rorimac Brandybuck.",
+    "aliases": [
+      "Меримак Брендибак"
+    ],
+    "geneId": "merimac",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Meriadoc Brandybuck (Merry)",
+    "kind": "person",
+    "description": "Parents: Saradoc Brandybuck, Esmeralda Took. Spouse: Estella Bolger.",
+    "aliases": [
+      "Мериадок Брендибак (Мерри)"
+    ],
+    "geneId": "merry",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Estella Bolger",
+    "kind": "person",
+    "description": "Spouse: Meriadoc Brandybuck (Merry).",
+    "aliases": [
+      "Эстелла Болджер"
+    ],
+    "geneId": "estella",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hamfast of Gamwich",
+    "kind": "person",
+    "description": "Children: Wiseman Gamwich.",
+    "aliases": [
+      "Хэмфаст из Гэмвича"
+    ],
+    "geneId": "hamfast-gamwich",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Wiseman Gamwich",
+    "kind": "person",
+    "description": "Parents: Hamfast of Gamwich. Children: Hob Gammidge.",
+    "aliases": [
+      "Уайзмен Гэмвич"
+    ],
+    "geneId": "wiseman",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hob Gammidge",
+    "kind": "person",
+    "description": "Parents: Wiseman Gamwich. Children: Hobson Gamgee (Roper).",
+    "aliases": [
+      "Хоб Гэммидж"
+    ],
+    "geneId": "hob-gammidge",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hobson Gamgee (Roper)",
+    "kind": "person",
+    "description": "Parents: Hob Gammidge. Children: Andwise Roper, Hamfast Gamgee (the Gaffer).",
+    "aliases": [
+      "Хобсон Гэмджи (Ропер)"
+    ],
+    "geneId": "hobson",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Andwise Roper",
+    "kind": "person",
+    "description": "Parents: Hobson Gamgee (Roper).",
+    "aliases": [
+      "Эндуайз Ропер"
+    ],
+    "geneId": "andwise",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hamfast Gamgee (the Gaffer)",
+    "kind": "person",
+    "description": "Parents: Hobson Gamgee (Roper). Spouse: Bell Goodchild.",
+    "aliases": [
+      "Хэмфаст Гэмджи (Старик)"
+    ],
+    "geneId": "hamfast",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Bell Goodchild",
+    "kind": "person",
+    "description": "Spouse: Hamfast Gamgee (the Gaffer). Children: Hamson Gamgee, Halfred Gamgee, Daisy Gamgee and others.",
+    "aliases": [
+      "Белл Гудчайлд"
+    ],
+    "geneId": "bell",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hamson Gamgee",
+    "kind": "person",
+    "description": "Parents: Hamfast Gamgee (the Gaffer), Bell Goodchild.",
+    "aliases": [
+      "Хэмсон Гэмджи"
+    ],
+    "geneId": "hamson",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Halfred Gamgee",
+    "kind": "person",
+    "description": "Parents: Hamfast Gamgee (the Gaffer), Bell Goodchild.",
+    "aliases": [
+      "Халфред Гэмджи"
+    ],
+    "geneId": "halfred",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Daisy Gamgee",
+    "kind": "person",
+    "description": "Parents: Hamfast Gamgee (the Gaffer), Bell Goodchild.",
+    "aliases": [
+      "Дейзи Гэмджи"
+    ],
+    "geneId": "daisy-gamgee",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "May Gamgee",
+    "kind": "person",
+    "description": "Parents: Hamfast Gamgee (the Gaffer), Bell Goodchild.",
+    "aliases": [
+      "Мэй Гэмджи"
+    ],
+    "geneId": "may-gamgee",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Samwise Gamgee",
+    "kind": "person",
+    "description": "Frodo's friend and companion. He helped him reach Mount Doom.",
+    "aliases": [
+      "Sam",
+      "Sam Gamgee",
+      "Сэмуайз Гэмджи",
+      "сэм гэмджи",
+      "Сэм Гэмджи"
+    ],
+    "geneId": "samwise",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Marigold Gamgee",
+    "kind": "person",
+    "description": "Parents: Hamfast Gamgee (the Gaffer), Bell Goodchild.",
+    "aliases": [
+      "Мэриголд Гэмджи"
+    ],
+    "geneId": "marigold",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Rose Cotton",
+    "kind": "person",
+    "description": "Parents: Tolman Cotton, Lily Brown. Spouse: Samwise Gamgee.",
+    "aliases": [
+      "Роза Коттон",
+      "розa коттон"
+    ],
+    "geneId": "rose-cotton",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Tolman Cotton",
+    "kind": "person",
+    "description": "Spouse: Lily Brown. Children: Rose Cotton.",
+    "aliases": [
+      "Толман Коттон"
+    ],
+    "geneId": "tolman-cotton",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Lily Brown",
+    "kind": "person",
+    "description": "Spouse: Tolman Cotton. Children: Rose Cotton.",
+    "aliases": [
+      "Лили Браун"
+    ],
+    "geneId": "lily-brown",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Elanor the Fair",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton. Spouse: Fastred of Greenholm.",
+    "aliases": [
+      "Эланор Прекрасная"
+    ],
+    "geneId": "elanor",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Frodo Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton. Children: Holfast Gardner.",
+    "aliases": [
+      "Фродо Садовник"
+    ],
+    "geneId": "frodo-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Rose Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Роза Садовник"
+    ],
+    "geneId": "rose-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Merry Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Мерри Садовник"
+    ],
+    "geneId": "merry-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Pippin Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Пиппин Садовник"
+    ],
+    "geneId": "pippin-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Goldilocks Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton. Spouse: Faramir Took.",
+    "aliases": [
+      "Златовласка Садовник"
+    ],
+    "geneId": "goldilocks",
+    "families": [
+      "The Tooks and Brandybucks",
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Hamfast Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Хэмфаст Садовник"
+    ],
+    "geneId": "hamfast-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Daisy Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Дейзи Садовник"
+    ],
+    "geneId": "daisy-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Primrose Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Примроза Садовник"
+    ],
+    "geneId": "primrose-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Bilbo Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Бильбо Садовник"
+    ],
+    "geneId": "bilbo-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Ruby Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Руби Садовник"
+    ],
+    "geneId": "ruby-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Robin Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Робин Садовник"
+    ],
+    "geneId": "robin-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Tolman Gardner",
+    "kind": "person",
+    "description": "Parents: Samwise Gamgee, Rose Cotton.",
+    "aliases": [
+      "Толман Садовник"
+    ],
+    "geneId": "tolman-gardner",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Fastred of Greenholm",
+    "kind": "person",
+    "description": "Spouse: Elanor the Fair. Children: Elfstan Fairbairn.",
+    "aliases": [
+      "Фастред из Гринхолма"
+    ],
+    "geneId": "fastred",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Elfstan Fairbairn",
+    "kind": "person",
+    "description": "Parents: Elanor the Fair, Fastred of Greenholm.",
+    "aliases": [
+      "Эльфстан Фэйрбэрн"
+    ],
+    "geneId": "elfstan",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Holfast Gardner",
+    "kind": "person",
+    "description": "Parents: Frodo Gardner. Children: Harding of the Hill.",
+    "aliases": [
+      "Холфаст Садовник"
+    ],
+    "geneId": "holfast",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Harding of the Hill",
+    "kind": "person",
+    "description": "Parents: Holfast Gardner.",
+    "aliases": [
+      "Хардинг с Холма"
+    ],
+    "geneId": "harding",
+    "families": [
+      "The Gamgees, Gardners and Fairbairns"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Beril",
+    "kind": "person",
+    "description": "Parents: Boromir of the House of Bëor.",
+    "aliases": [
+      "Бериль"
+    ],
+    "geneId": "beril-beor",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The War of the Jewels: The Later Quenta Silmarillion, The Grey Annals, and The Tale of Years."
+  },
+  {
+    "name": "Beren, son of Boromir",
+    "kind": "person",
+    "description": "Parents: Boromir of the House of Bëor.",
+    "aliases": [
+      "Берен, сын Боромира"
+    ],
+    "geneId": "beren-beor-older",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The War of the Jewels: The Later Quenta Silmarillion, The Grey Annals, and The Tale of Years."
+  },
+  {
+    "name": "Gilwen",
+    "kind": "person",
+    "description": "Parents: Bregor.",
+    "aliases": [
+      "Гильвэн"
+    ],
+    "geneId": "gilwen",
+    "families": [
+      "The House of Bëor"
+    ],
+    "source": "J. R. R. Tolkien, The War of the Jewels: The Later Quenta Silmarillion, The Grey Annals, and The Tale of Years."
+  },
+  {
+    "name": "Hildigard Took",
+    "kind": "person",
+    "description": "The published Took table gives no exact dates and notes that he died young.",
+    "aliases": [
+      "Хильдигард Тук"
+    ],
+    "geneId": "hildigard",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Isembard Took",
+    "kind": "person",
+    "description": "Parents: Gerontius, the Old Took, Adamanta Chubb.",
+    "aliases": [
+      "Изембард Тук"
+    ],
+    "geneId": "isembard",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Bandobras Took (Bullroarer)",
+    "kind": "person",
+    "description": "The Took family tree makes him the son of Isumbras III; the Prologue names Isengrim II as his father.",
+    "aliases": [
+      "Bullroarer",
+      "Bandobras Took",
+      "Бандобрас Тук (Бычий Рев)"
+    ],
+    "geneId": "bandobras",
+    "families": [
+      "The Tooks and Brandybucks"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Polo Baggins",
+    "kind": "person",
+    "description": "Parents: Ponto Baggins I, Mimosa Bunce. Children: Posco Baggins, Prisca Baggins.",
+    "aliases": [
+      "Поло Бэггинс"
+    ],
+    "geneId": "polo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Posco Baggins",
+    "kind": "person",
+    "description": "Parents: Polo Baggins. Spouse: Gilly Brownlock.",
+    "aliases": [
+      "Поско Бэггинс"
+    ],
+    "geneId": "posco",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Prisca Baggins",
+    "kind": "person",
+    "description": "Parents: Polo Baggins. Spouse: Wilibald Bolger.",
+    "aliases": [
+      "Приска Бэггинс"
+    ],
+    "geneId": "prisca",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Ponto Baggins II",
+    "kind": "person",
+    "description": "Parents: Posco Baggins, Gilly Brownlock. Children: Angelica Baggins.",
+    "aliases": [
+      "Понто II Бэггинс"
+    ],
+    "geneId": "ponto-ii",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Porto Baggins",
+    "kind": "person",
+    "description": "Parents: Posco Baggins, Gilly Brownlock.",
+    "aliases": [
+      "Порто Бэггинс"
+    ],
+    "geneId": "porto",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Peony Baggins",
+    "kind": "person",
+    "description": "Parents: Posco Baggins, Gilly Brownlock. Spouse: Milo Burrows.",
+    "aliases": [
+      "Пиони Бэггинс"
+    ],
+    "geneId": "peony",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Angelica Baggins",
+    "kind": "person",
+    "description": "Parents: Ponto Baggins II.",
+    "aliases": [
+      "Анджелика Бэггинс"
+    ],
+    "geneId": "angelica",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Daisy Baggins",
+    "kind": "person",
+    "description": "Parents: Dudo Baggins. Spouse: Griffo Boffin.",
+    "aliases": [
+      "Дейзи Бэггинс"
+    ],
+    "geneId": "daisy-baggins",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Falco Chubb-Baggins",
+    "kind": "person",
+    "description": "Parents: Bingo Baggins, Chica Chubb. Children: Poppy Chubb-Baggins.",
+    "aliases": [
+      "Фалько Чабб-Бэггинс"
+    ],
+    "geneId": "falco",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Poppy Chubb-Baggins",
+    "kind": "person",
+    "description": "Parents: Falco Chubb-Baggins. Spouse: Filibert Bolger.",
+    "aliases": [
+      "Поппи Чабб-Бэггинс"
+    ],
+    "geneId": "poppy",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Odo Proudfoot",
+    "kind": "person",
+    "description": "Parents: Linda Baggins, Bodo Proudfoot. Children: Olo Proudfoot.",
+    "aliases": [
+      "Одо Праудфут"
+    ],
+    "geneId": "odo-proudfoot",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Olo Proudfoot",
+    "kind": "person",
+    "description": "Parents: Odo Proudfoot. Children: Sancho Proudfoot.",
+    "aliases": [
+      "Оло Праудфут"
+    ],
+    "geneId": "olo-proudfoot",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Sancho Proudfoot",
+    "kind": "person",
+    "description": "Parents: Olo Proudfoot.",
+    "aliases": [
+      "Санчо Праудфут"
+    ],
+    "geneId": "sancho-proudfoot",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Gilly Brownlock",
+    "kind": "person",
+    "description": "Spouse: Posco Baggins. Children: Ponto Baggins II, Porto Baggins, Peony Baggins.",
+    "aliases": [
+      "Джилли Браунлок"
+    ],
+    "geneId": "gilly-brownlock",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Mimosa Bunce",
+    "kind": "person",
+    "description": "Spouse: Ponto Baggins I. Children: Polo Baggins, Rosa Baggins.",
+    "aliases": [
+      "Мимоза Банс"
+    ],
+    "geneId": "mimosa-bunce",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Wilibald Bolger",
+    "kind": "person",
+    "description": "Spouse: Prisca Baggins.",
+    "aliases": [
+      "Вилибальд Болджер"
+    ],
+    "geneId": "wilbald",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Bodo Proudfoot",
+    "kind": "person",
+    "description": "Spouse: Linda Baggins. Children: Odo Proudfoot.",
+    "aliases": [
+      "Бодо Праудфут"
+    ],
+    "geneId": "bodo-proudfoot",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Chica Chubb",
+    "kind": "person",
+    "description": "Spouse: Bingo Baggins. Children: Falco Chubb-Baggins.",
+    "aliases": [
+      "Чика Чабб"
+    ],
+    "geneId": "chica-chubb",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Milo Burrows",
+    "kind": "person",
+    "description": "Spouse: Peony Baggins.",
+    "aliases": [
+      "Майло Барроуз"
+    ],
+    "geneId": "milo-burrows",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Griffo Boffin",
+    "kind": "person",
+    "description": "Spouse: Daisy Baggins.",
+    "aliases": [
+      "Гриффо Боффин"
+    ],
+    "geneId": "griffo",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Filibert Bolger",
+    "kind": "person",
+    "description": "Spouse: Poppy Chubb-Baggins.",
+    "aliases": [
+      "Филберт Болджер"
+    ],
+    "geneId": "filbert-bolger",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Fastolph Bolger",
+    "kind": "person",
+    "description": "Spouse: Pansy Baggins.",
+    "aliases": [
+      "Фастольф Болджер"
+    ],
+    "geneId": "fastolph-bolger",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Rudigar Bolger",
+    "kind": "person",
+    "description": "Spouse: Beba Baggins.",
+    "aliases": [
+      "Рудигар Болджер"
+    ],
+    "geneId": "rudigar-bolger",
+    "families": [
+      "The Bagginses and Sackville-Bagginses"
+    ],
+    "source": "J. R. R. Tolkien, The Lord of the Rings, Appendix C: Family Trees."
+  },
+  {
+    "name": "Eru Ilúvatar",
+    "description": "Creator of the Ainur. He brought into being the world they had seen in the Music and gave independent life to the Dwarves fashioned by Aulë.",
+    "kind": "person",
+    "aliases": [
+      "Eru",
+      "Ilúvatar",
+      "Эру Илуватар"
+    ],
+    "source": "The Silmarillion, “Ainulindalë”"
+  },
+  {
+    "name": "Manwë",
+    "description": "Chief of the Valar, lord of the winds and husband of Varda. His halls stand high on Taniquetil.",
+    "kind": "person",
+    "aliases": [
+      "Manwë Súlimo",
+      "Манвэ"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Varda",
+    "description": "Lady of the Stars and wife of Manwë. The Elves call on her name in darkness.",
+    "kind": "person",
+    "aliases": [
+      "Elbereth",
+      "Gilthoniel",
+      "Варда"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Ulmo",
+    "description": "Lord of Waters. He did not dwell at Manwë’s court, and aided the peoples of Middle-earth through its seas and rivers.",
+    "kind": "person",
+    "aliases": [
+      "Ульмо"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Aulë",
+    "description": "The Vala of smithcraft. While waiting for the Children of Ilúvatar, he fashioned the seven fathers of the Dwarves.",
+    "kind": "person",
+    "aliases": [
+      "Aule",
+      "Аулэ"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Yavanna",
+    "description": "Guardian of growing things and wife of Aulë. Her song brought forth the Two Trees of Valinor.",
+    "kind": "person",
+    "aliases": [
+      "Kementári",
+      "Йаванна"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Mandos",
+    "description": "Judge of the Valar and keeper of the halls of the dead. Mandos, the name by which he is often called, comes from his dwelling place.",
+    "kind": "person",
+    "aliases": [
+      "Námo",
+      "Мандос"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Nienna",
+    "description": "Vala of grief and compassion. From her, Olórin learned pity for those who suffer loss.",
+    "kind": "person",
+    "aliases": [
+      "Ниэнна"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Oromë",
+    "description": "The huntsman of the Valar. He found the first Elves at Cuiviénen and called them to Aman.",
+    "kind": "person",
+    "aliases": [
+      "Aldaron",
+      "Оромэ"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Melkor (Morgoth)",
+    "description": "A mighty Ainu who broke with his kindred. After he slew Finwë and stole the Silmarils, Fëanor named him Morgoth.",
+    "kind": "person",
+    "aliases": [
+      "Melkor",
+      "Morgoth",
+      "Morgoth Bauglir",
+      "Мелькор Моргот"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Sauron",
+    "description": "A Maia who once served Aulë and later followed Morgoth. In the Second Age he came to the smiths of Eregion as Annatar and forged the One Ring.",
+    "kind": "person",
+    "aliases": [
+      "Annatar",
+      "Gorthaur",
+      "Саурон"
+    ],
+    "source": "The Silmarillion, “Of the Rings of Power and the Third Age”"
+  },
+  {
+    "name": "Gandalf (Olórin)",
+    "description": "A Maia sent from the West. He aided the Free Peoples against Sauron and became the guide of the Fellowship.",
+    "kind": "person",
+    "aliases": [
+      "Gandalf",
+      "Olórin",
+      "Mithrandir",
+      "the Grey Pilgrim",
+      "Гэндальф Олорин"
+    ],
+    "source": "Unfinished Tales, Part IV, “The Istari”"
+  },
+  {
+    "name": "Saruman (Curunír)",
+    "description": "Chief of the Istari, called Curunír by the Elves. From his stronghold in Isengard he sought the power of the Ring for himself.",
+    "kind": "person",
+    "aliases": [
+      "Saruman",
+      "Curunír",
+      "Curumo",
+      "Саруман Курунир"
+    ],
+    "source": "Unfinished Tales, Part IV, “The Istari”"
+  },
+  {
+    "name": "Thingol",
+    "description": "King of Doriath, husband of Melian and father of Lúthien.",
+    "kind": "person",
+    "aliases": [
+      "Elwë",
+      "Elu Thingol",
+      "Тингол"
+    ],
+    "source": "The Silmarillion, “Of Thingol and Melian” and “Of Beren and Lúthien”"
+  },
+  {
+    "name": "Gollum (Sméagol)",
+    "description": "Once called Sméagol, he kept the Ring beneath the Misty Mountains until he lost it, then became the guide of Frodo and Sam.",
+    "kind": "person",
+    "aliases": [
+      "Sméagol",
+      "Gollum",
+      "Голлум Смеагол"
+    ],
+    "source": "The Fellowship of the Ring, “The Shadow of the Past”; The Two Towers, “The Taming of Sméagol”"
+  },
+  {
+    "name": "Legolas",
+    "description": "Son of Thranduil and an archer of Mirkwood. He befriended Gimli in the Fellowship and later built a ship and sailed West.",
+    "kind": "person",
+    "aliases": [
+      "Legolas Greenleaf",
+      "Леголас"
+    ],
+    "source": "The Lord of the Rings, Appendix B, “The Tale of Years”"
+  },
+  {
+    "name": "Boromir of Gondor",
+    "description": "Elder son of Denethor II and a member of the Fellowship. He died defending Merry and Pippin, and is distinct from Boromir of the House of Bëor.",
+    "kind": "person",
+    "aliases": [
+      "Boromir",
+      "Boromir son of Denethor",
+      "Боромир"
+    ],
+    "source": "The Fellowship of the Ring, “The Breaking of the Fellowship”; The Two Towers, “The Departure of Boromir”"
+  },
+  {
+    "name": "Éowyn",
+    "description": "Théoden's niece, who rode to the Pelennor as Dernhelm. With Merry's help she defeated the leader of the Nazgûl.",
+    "kind": "person",
+    "aliases": [
+      "Dernhelm",
+      "Éowyn of Rohan",
+      "Эовин"
+    ],
+    "source": "The Return of the King, “The Battle of the Pelennor Fields”"
+  },
+  {
+    "name": "Dwarves",
+    "description": "The people of the seven fathers fashioned by Aulë. The Longbeards, or Durin’s Folk, were one of their seven houses.",
+    "kind": "people",
+    "aliases": [
+      "Khazâd",
+      "Naugrim",
+      "Гномы"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Hobbits",
+    "description": "A small people akin to Men. Before settling the Shire, their ancestors lived on both sides of the Misty Mountains.",
+    "kind": "people",
+    "aliases": [
+      "Halflings",
+      "Periannath",
+      "Хоббиты"
+    ],
+    "source": "The Lord of the Rings, Prologue, “Concerning Hobbits”"
+  },
+  {
+    "name": "Ents",
+    "description": "The tree-herds of Fangorn. They long kept apart from the wars of Men, until Isengard's axes reached their forest.",
+    "kind": "people",
+    "aliases": [
+      "Onodrim",
+      "Tree-herds",
+      "Энты"
+    ],
+    "source": "The Two Towers, “Treebeard”"
+  },
+  {
+    "name": "Nazgûl",
+    "description": "Nine Men brought under Sauron’s power by the Rings. At the outset of the War of the Ring they rode from Mordor in search of Frodo.",
+    "kind": "group",
+    "aliases": [
+      "The Nine",
+      "Ringwraiths",
+      "Black Riders",
+      "Назгулы"
+    ],
+    "source": "The Silmarillion, “Of the Rings of Power and the Third Age”"
+  },
+  {
+    "name": "Vairë",
+    "kind": "person",
+    "description": "Wife of Námo. Into her tapestries she weaves all that has come to pass in the world.",
+    "aliases": [
+      "Vairë the Weaver",
+      "Вайрэ"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Irmo",
+    "kind": "person",
+    "description": "Vala of dreams and visions. His other name, Lórien, comes from his gardens in Valinor, not Galadriel's woodland realm in Middle-earth.",
+    "aliases": [
+      "Lórien",
+      "Ирмо"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Estë",
+    "kind": "person",
+    "description": "The healer and wife of Irmo. Her name is associated with the rest found in his gardens.",
+    "aliases": [
+      "Este",
+      "Эстэ"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Vána",
+    "kind": "person",
+    "description": "Wife of Oromë and younger sister of Yavanna. In the tales, flowers open and birds sing as she passes.",
+    "aliases": [
+      "The Ever-young",
+      "Вана"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Tulkas",
+    "kind": "person",
+    "description": "The last of the Valar to enter Arda. His strength helped drive off Melkor while the world was still being shaped.",
+    "aliases": [
+      "Astaldo",
+      "Тулкас"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Nessa",
+    "kind": "person",
+    "description": "Sister of Oromë and wife of Tulkas, renowned for her swift running and dancing on green lawns.",
+    "source": "The Silmarillion, “Valaquenta”",
+    "aliases": [
+      "Несса"
+    ]
+  },
+  {
+    "name": "Ungoliant",
+    "kind": "person",
+    "description": "The spider who drank the light of the Two Trees. The tales leave her origins uncertain.",
+    "source": "The Silmarillion, “Quenta Silmarillion”",
+    "aliases": [
+      "Унголиант"
+    ]
+  },
+  {
+    "name": "Ossë",
+    "kind": "person",
+    "description": "A Maia in the service of Ulmo, whose domain is the sea close to shore, where waves break and storms gather.",
+    "aliases": [
+      "Osse",
+      "Оссэ"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Uinen",
+    "kind": "person",
+    "description": "A Maia of the sea and wife of Ossë. Sailors knew her as one who could quiet the waves.",
+    "source": "The Silmarillion, “Valaquenta”",
+    "aliases": [
+      "Уинен"
+    ]
+  },
+  {
+    "name": "Eönwë",
+    "kind": "person",
+    "description": "Herald of Manwë. In the War of Wrath he led the host of the West against Morgoth.",
+    "aliases": [
+      "Eonwe",
+      "Эонвэ"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Ilmarë",
+    "kind": "person",
+    "description": "A Maia in Varda's service. She and Eönwë are named among the mightiest of the Maiar.",
+    "aliases": [
+      "Ilmare",
+      "Ильмарэ"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Radagast",
+    "kind": "person",
+    "description": "One of the Istari, more at home among birds and beasts than at courts or councils.",
+    "aliases": [
+      "Radagast the Brown",
+      "Aiwendil",
+      "Радагаст"
+    ],
+    "source": "Unfinished Tales, Part IV, “The Istari”"
+  },
+  {
+    "name": "Alatar",
+    "kind": "person",
+    "description": "One of the Blue Wizards in the account published in Unfinished Tales. He travelled east with Pallando. Tolkien gave the pair different names in a later account.",
+    "aliases": [
+      "Blue Wizard",
+      "Алатар"
+    ],
+    "source": "Unfinished Tales, Part IV, “The Istari”"
+  },
+  {
+    "name": "Ingwë",
+    "kind": "person",
+    "description": "Leader of the Vanyar and one of the first three Elves to see Aman. His people settled close to the Valar.",
+    "aliases": [
+      "Ingwe",
+      "Ингвэ"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Círdan",
+    "kind": "person",
+    "description": "The Elven shipwright and later keeper of the Grey Havens. He gave his Ring, Narya, to Gandalf.",
+    "aliases": [
+      "Círdan the Shipwright",
+      "Cirdan",
+      "Кирдан"
+    ],
+    "source": "The Silmarillion, “Of the Rings of Power and the Third Age”"
+  },
+  {
+    "name": "Glaurung",
+    "kind": "person",
+    "description": "First of Morgoth's dragons. Túrin struck him down, but the dragon's final words brought ruin to the children of Húrin.",
+    "aliases": [
+      "Glaurung the Golden",
+      "Глаурунг"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Ancalagon",
+    "kind": "person",
+    "description": "A winged dragon of Morgoth, brought down by Eärendil in the War of Wrath.",
+    "aliases": [
+      "Ancalagon the Black",
+      "Анкалагон"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Thorondor",
+    "kind": "person",
+    "description": "Lord of the Eagles of Beleriand. After the duel at Angband he bore Fingolfin's body away from Morgoth.",
+    "aliases": [
+      "King of the Eagles",
+      "Торондор"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Ar-Pharazôn",
+    "kind": "person",
+    "description": "Last king of Númenor. Persuaded by Sauron, he led his fleet against Aman in the hope of wresting immortality from the West.",
+    "aliases": [
+      "Ar-Pharazôn the Golden",
+      "Tar-Calion",
+      "Ар-Фаразон"
+    ],
+    "source": "The Silmarillion, “Akallabêth”"
+  },
+  {
+    "name": "Tar-Míriel",
+    "kind": "person",
+    "description": "Daughter of Tar-Palantir and heir to Númenor. Ar-Pharazôn married her against her will and seized the sceptre.",
+    "aliases": [
+      "Míriel of Númenor",
+      "Ar-Zimraphel",
+      "Тар-Мириэль"
+    ],
+    "source": "The Silmarillion, “Akallabêth”"
+  },
+  {
+    "name": "Bard the Bowman",
+    "kind": "person",
+    "description": "Archer of Lake-town who slew Smaug. He later rebuilt Dale and became its king.",
+    "aliases": [
+      "Bard",
+      "Бард"
+    ],
+    "source": "The Hobbit"
+  },
+  {
+    "name": "Smaug",
+    "kind": "person",
+    "description": "The dragon who seized the treasure of Erebor. A gap in his armour left him vulnerable to Bard's arrow.",
+    "aliases": [
+      "Smaug the Golden",
+      "Смауг"
+    ],
+    "source": "The Hobbit"
+  },
+  {
+    "name": "Beorn",
+    "kind": "person",
+    "description": "A skin-changer who could take the form of a huge bear. He sheltered Thorin's company and joined the Battle of Five Armies.",
+    "aliases": [
+      "Беорн"
+    ],
+    "source": "The Hobbit"
+  },
+  {
+    "name": "Déagol",
+    "kind": "person",
+    "description": "A kinsman of Sméagol. He found the Ring in the Anduin, where it had lain since Isildur's death.",
+    "source": "The Fellowship of the Ring, “The Shadow of the Past”",
+    "aliases": [
+      "Deagol",
+      "Деагол"
+    ]
+  },
+  {
+    "name": "Treebeard",
+    "kind": "person",
+    "description": "An old Ent of Fangorn. With the other tree-herds he marched against Isengard.",
+    "aliases": [
+      "Fangorn",
+      "Древобород"
+    ],
+    "source": "The Two Towers, “Treebeard”"
+  },
+  {
+    "name": "Quickbeam",
+    "kind": "person",
+    "description": "The Ent Bregalad, considered hasty by his people's standards. He kept Merry and Pippin company while the others were still in council.",
+    "aliases": [
+      "Bregalad",
+      "Скороствол"
+    ],
+    "source": "The Two Towers, “Treebeard”"
+  },
+  {
+    "name": "Théoden",
+    "kind": "person",
+    "description": "King of Rohan. Restored to the rule of his kingdom, he rode to Gondor's aid and died on the Pelennor Fields.",
+    "aliases": [
+      "Théoden Ednew",
+      "Теоден"
+    ],
+    "source": "The Two Towers, “The King of the Golden Hall”; The Return of the King, “The Battle of the Pelennor Fields”"
+  },
+  {
+    "name": "Éomer",
+    "kind": "person",
+    "description": "A Rider of Rohan, nephew of Théoden and brother of Éowyn. He became king in the midst of the battle of the Pelennor.",
+    "aliases": [
+      "Éomer Éadig",
+      "Эомер"
+    ],
+    "source": "The Lord of the Rings, Appendix A"
+  },
+  {
+    "name": "Denethor II",
+    "kind": "person",
+    "description": "Steward of Gondor and father of Boromir and Faramir. His resolve broke during the siege of Minas Tirith when he became convinced there was no hope.",
+    "aliases": [
+      "Denethor",
+      "Steward of Gondor",
+      "Денетор II"
+    ],
+    "source": "The Return of the King, “The Pyre of Denethor”"
+  },
+  {
+    "name": "Faramir of Gondor",
+    "kind": "person",
+    "description": "Younger son of Denethor II. In Ithilien he let Frodo go, though he could have taken him and the Ring to Minas Tirith.",
+    "aliases": [
+      "Faramir",
+      "Prince of Ithilien",
+      "Фарамир из Гондора"
+    ],
+    "source": "The Two Towers, “The Window on the West”; The Return of the King, “The Steward and the King”"
+  },
+  {
+    "name": "Thranduil",
+    "kind": "person",
+    "description": "King of the Woodland Elves in northern Mirkwood and father of Legolas. His court lived in caverns beneath the forest.",
+    "aliases": [
+      "Elvenking",
+      "Трандуил"
+    ],
+    "source": "The Hobbit, Chapters 8–9; The Fellowship of the Ring, “The Council of Elrond”"
+  },
+  {
+    "name": "Gwaihir",
+    "kind": "person",
+    "description": "The Windlord, one of the Great Eagles. He carried Gandalf from the summit of Orthanc.",
+    "aliases": [
+      "The Windlord",
+      "Гваихир"
+    ],
+    "source": "The Fellowship of the Ring, “The Council of Elrond”"
+  },
+  {
+    "name": "Witch-king of Angmar",
+    "kind": "person",
+    "description": "Leader of the Nazgûl and former ruler of Angmar. He fell on the Pelennor Fields when Éowyn and Merry stood against him.",
+    "aliases": [
+      "Witch-king",
+      "Lord of the Nazgûl",
+      "Король-чародей"
+    ],
+    "source": "The Lord of the Rings, Appendix A"
+  },
+  {
+    "name": "Khamûl",
+    "kind": "person",
+    "description": "One of the Nine. The drafts published in Unfinished Tales name him Khamûl and associate him with Dol Guldur.",
+    "aliases": [
+      "Khamûl the Easterling",
+      "Shadow of the East",
+      "Кхамул"
+    ],
+    "source": "Unfinished Tales, Part III, “The Hunt for the Ring”"
+  },
+  {
+    "name": "Ainur",
+    "kind": "people",
+    "description": "Spirits created by Eru’s thought before the world began. Among those who entered Arda were the Valar and Maiar.",
+    "aliases": [
+      "Holy Ones",
+      "Ainu",
+      "Айнур"
+    ],
+    "source": "The Silmarillion, “Ainulindalë”"
+  },
+  {
+    "name": "Valar",
+    "kind": "group",
+    "description": "The mighty Ainur who undertook to order Arda. Valinor became their dwelling in the West.",
+    "aliases": [
+      "Powers of Arda",
+      "Vala",
+      "Валар"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Maiar",
+    "kind": "group",
+    "description": "Spirits of the same kind as the Valar, but generally lesser in power. Melian, Gandalf and Sauron were among them.",
+    "aliases": [
+      "Maia",
+      "Майар"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Istari",
+    "kind": "group",
+    "description": "Emissaries from the West who came to aid the peoples of Middle-earth. They were permitted to stir resistance, not to rule in others' stead.",
+    "aliases": [
+      "Wizards",
+      "Istar",
+      "Истари"
+    ],
+    "source": "Unfinished Tales, Part IV, “The Istari”"
+  },
+  {
+    "name": "Blue Wizards",
+    "kind": "group",
+    "description": "Two of the Istari who travelled East. Tolkien left several accounts of their names and roles, so there is no single biography for either.",
+    "aliases": [
+      "Ithryn Luin",
+      "Alatar and Pallando",
+      "Синие маги"
+    ],
+    "source": "Unfinished Tales, “The Istari”; The Peoples of Middle-earth, “Last Writings”"
+  },
+  {
+    "name": "Balrogs",
+    "kind": "group",
+    "description": "Spirits of fire who took Melkor's side. The Dwarves awakened one in Moria and called it Durin’s Bane.",
+    "aliases": [
+      "Balrog",
+      "Valaraukar",
+      "Балроги"
+    ],
+    "source": "The Silmarillion, “Valaquenta”"
+  },
+  {
+    "name": "Elves",
+    "kind": "people",
+    "description": "The Firstborn Children of Ilúvatar. After awakening, some heeded the summons of the Valar and journeyed west, while others remained in Middle-earth.",
+    "aliases": [
+      "Quendi",
+      "Firstborn",
+      "Эльфы"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Avari",
+    "kind": "branch",
+    "description": "Elves who refused to undertake the Great Journey west after their awakening.",
+    "aliases": [
+      "The Unwilling",
+      "Авари"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Eldar",
+    "kind": "group",
+    "description": "In the tales, the Elves who accepted the summons to travel west. The Vanyar, Noldor and Teleri took different paths on the journey.",
+    "aliases": [
+      "Эльдары"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Vanyar",
+    "kind": "branch",
+    "description": "First of the three kindreds of the Eldar. Led by Ingwë, they reached Aman and dwelt near the Valar.",
+    "aliases": [
+      "Fair Elves",
+      "Ваниар"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Noldor",
+    "kind": "branch",
+    "description": "An Elven kindred known for knowledge and craftsmanship. Some of them left Aman under Fëanor and Fingolfin.",
+    "aliases": [
+      "Noldo",
+      "Нолдор"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Teleri",
+    "kind": "branch",
+    "description": "Third and most numerous kindred of the Eldar. Some crossed the Sea; others stayed in Beleriand or turned aside earlier.",
+    "aliases": [
+      "Lindar",
+      "Телери"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Sindar",
+    "kind": "branch",
+    "description": "The Grey Elves of Beleriand. Many lived under the rule of Thingol, who remained in Middle-earth.",
+    "aliases": [
+      "Grey Elves",
+      "Синдар"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Nandor",
+    "kind": "branch",
+    "description": "Teleri who left the Great Journey before crossing the Misty Mountains. Some later reached Ossiriand.",
+    "aliases": [
+      "Нандор"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Laiquendi",
+    "kind": "branch",
+    "description": "The Green-elves of Ossiriand, descended from Nandor who came to Beleriand.",
+    "aliases": [
+      "Green-elves",
+      "Green Elves",
+      "Лайквенди"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "Longbeards",
+    "kind": "branch",
+    "description": "Durin’s Folk. Their history connects Moria, Erebor and the Iron Hills, but theirs was only one of the Dwarven houses.",
+    "aliases": [
+      "Durin's Folk",
+      "House of Durin",
+      "Долгобороды"
+    ],
+    "source": "The Lord of the Rings, Appendix A"
+  },
+  {
+    "name": "Petty-dwarves",
+    "kind": "branch",
+    "description": "Dwarves driven into exile by their kin who lived in Beleriand. Mîm and his sons belonged to them.",
+    "aliases": [
+      "Noegyth Nibin",
+      "Малые гномы"
+    ],
+    "source": "The Silmarillion, “Of Túrin Turambar”"
+  },
+  {
+    "name": "Mîm",
+    "kind": "person",
+    "description": "One of the Petty-dwarves. His home on Amon Rûdh became a refuge for Túrin and his band, then the scene of an Orc ambush.",
+    "aliases": [
+      "Mim",
+      "Мим"
+    ],
+    "source": "The Silmarillion, “Of Túrin Turambar”"
+  },
+  {
+    "name": "Harfoots",
+    "kind": "branch",
+    "description": "One of the three old branches of Hobbits. They were the first to move west across the Misty Mountains.",
+    "aliases": [
+      "Harfoot",
+      "Мохноноги"
+    ],
+    "source": "The Lord of the Rings, Prologue, “Concerning Hobbits”"
+  },
+  {
+    "name": "Stoors",
+    "kind": "branch",
+    "description": "A branch of Hobbits accustomed to riverside life. Sméagol's people were akin to the Stoors.",
+    "aliases": [
+      "Stoor",
+      "Стуры"
+    ],
+    "source": "The Lord of the Rings, Prologue, “Concerning Hobbits”"
+  },
+  {
+    "name": "Fallohides",
+    "kind": "branch",
+    "description": "The smallest of the three old branches of Hobbits. Many favoured woodland and became friendlier with Elves than other Hobbits did.",
+    "aliases": [
+      "Fallohide",
+      "Белоскуры"
+    ],
+    "source": "The Lord of the Rings, Prologue, “Concerning Hobbits”"
+  },
+  {
+    "name": "Edain",
+    "kind": "people",
+    "description": "In the histories of Beleriand, the Men of the Three Houses who stood with the Elves against Morgoth.",
+    "aliases": [
+      "Atani",
+      "Three Houses of the Edain",
+      "Эдайн"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”"
+  },
+  {
+    "name": "People of Haleth",
+    "kind": "branch",
+    "description": "One of the Three Houses of the Edain. Under Haleth, their ancestors made their home in the forest of Brethil.",
+    "aliases": [
+      "Haladin",
+      "House of Haleth",
+      "Народ Халет"
+    ],
+    "source": "The Silmarillion, “Of the Coming of Men into the West”"
+  },
+  {
+    "name": "Haleth",
+    "kind": "person",
+    "description": "Leader of the Haladin. After losing her father and brother, she led her people out of a siege and later guided them to Brethil.",
+    "aliases": [
+      "Халет"
+    ],
+    "source": "The Silmarillion, “Of the Coming of Men into the West”"
+  },
+  {
+    "name": "Númenóreans",
+    "kind": "group",
+    "description": "The people of Númenor and the ancestors of the Dúnedain of the North. In later ages the northern Rangers preserved the memory of Arnor under the heirs of Isildur.",
+    "aliases": [
+      "Dúnedain",
+      "Men of the West",
+      "Dunedain",
+      "Нуменорцы"
+    ],
+    "source": "The Lord of the Rings, Appendix A, “Eriador, Arnor, and the Heirs of Isildur”"
+  },
+  {
+    "name": "The Faithful",
+    "kind": "group",
+    "description": "Númenóreans who kept their friendship with the Elves and their remembrance of the West. Some escaped the Downfall under Elendil.",
+    "aliases": [
+      "Elf-friends",
+      "Elendili",
+      "Верные"
+    ],
+    "source": "The Silmarillion, “Akallabêth”"
+  },
+  {
+    "name": "Black Númenóreans",
+    "kind": "group",
+    "description": "Descendants and successors of Númenórean settlers who bound their fortunes to Sauron. His envoy at the Black Gate came from their people.",
+    "aliases": [
+      "Black Dúnedain",
+      "Черные нуменорцы"
+    ],
+    "source": "The Lord of the Rings, Appendix A"
+  },
+  {
+    "name": "Rohirrim",
+    "kind": "people",
+    "description": "The horse-people of the White Mountains. Eorl came to Gondor's aid, and his descendants founded Rohan's royal dynasty.",
+    "aliases": [
+      "Eorlingas",
+      "Riders of Rohan",
+      "Рохиррим"
+    ],
+    "source": "The Lord of the Rings, Appendix A"
+  },
+  {
+    "name": "Drúedain",
+    "kind": "people",
+    "description": "A woodland people whose ancestors dwelt among the People of Haleth. In the Third Age they helped the Rohirrim slip past the enemy on the road to Minas Tirith.",
+    "aliases": [
+      "Woses",
+      "Wild Men of the Woods",
+      "Druedain",
+      "Друэдайн"
+    ],
+    "source": "Unfinished Tales, Part IV, “The Drúedain”"
+  },
+  {
+    "name": "Ghân-buri-Ghân",
+    "kind": "person",
+    "description": "The Drúedain leader who showed Théoden a route by which his army reached the Pelennor Fields unseen.",
+    "aliases": [
+      "Ghan-buri-Ghan",
+      "Гхан-бури-Гхан"
+    ],
+    "source": "The Return of the King, “The Ride of the Rohirrim”"
+  },
+  {
+    "name": "Haradrim",
+    "kind": "people",
+    "description": "A general name for the peoples of Harad, not a single realm. Some of their forces fought for Mordor in the War of the Ring.",
+    "aliases": [
+      "Southrons",
+      "Men of Harad",
+      "Харадрим"
+    ],
+    "source": "The Two Towers, “Of Herbs and Stewed Rabbit”; The Lord of the Rings, Appendix F"
+  },
+  {
+    "name": "Easterlings",
+    "kind": "people",
+    "description": "A name for various peoples of the East. The Men who entered Beleriand in the First Age should not be treated as one people with all the eastern forces of later Mordor.",
+    "aliases": [
+      "Men of the East",
+      "Истерлинги"
+    ],
+    "source": "The Silmarillion, “Of the Ruin of Beleriand and the Fall of Fingolfin”; The Lord of the Rings, Appendix A"
+  },
+  {
+    "name": "Men of Dale",
+    "kind": "people",
+    "description": "The people of the city beneath the Lonely Mountain. Bard rebuilt Dale after Smaug's death, restoring the city's ties to the Dwarf-kingdom.",
+    "aliases": [
+      "Dale",
+      "Dale-men",
+      "Люди Дейла"
+    ],
+    "source": "The Hobbit; The Lord of the Rings, Appendix B"
+  },
+  {
+    "name": "Orcs",
+    "kind": "people",
+    "description": "Among the principal forces of Morgoth and Sauron. The 'goblins' of The Hobbit are not a separate people; Tolkien revised his ideas about the origins of Orcs.",
+    "aliases": [
+      "Goblins",
+      "Orch",
+      "Yrch",
+      "Орки"
+    ],
+    "source": "The Lord of the Rings, Appendix F, “The Languages and Peoples of the Third Age”"
+  },
+  {
+    "name": "Uruks",
+    "kind": "branch",
+    "description": "Large fighting Orcs, distinguished from smaller Orcs. Uruk-hai served Saruman; Sauron also had large Uruks.",
+    "aliases": [
+      "Uruk-hai",
+      "Black Uruks",
+      "Уруки"
+    ],
+    "source": "The Lord of the Rings, Appendix F, “The Languages and Peoples of the Third Age”"
+  },
+  {
+    "name": "Snaga",
+    "kind": "group",
+    "description": "A contemptuous Orcish word meaning 'slave,' used of smaller Orcs rather than a separate people.",
+    "aliases": [
+      "Smaller Orcs",
+      "Снага"
+    ],
+    "source": "The Lord of the Rings, Appendix F, “The Languages and Peoples of the Third Age”"
+  },
+  {
+    "name": "Orcs of the Misty Mountains",
+    "kind": "group",
+    "description": "Orcs who preyed on travellers crossing the roads and passes of the Misty Mountains. In The Hobbit, their hosts came south to the Lonely Mountain.",
+    "aliases": [
+      "Mountain Goblins",
+      "Orcs of Moria",
+      "Горные орки"
+    ],
+    "source": "The Hobbit"
+  },
+  {
+    "name": "Half-orcs",
+    "kind": "group",
+    "description": "Beings with both Mannish and Orcish traits, associated with Isengard. In the book they are not identical with all Uruk-hai.",
+    "aliases": [
+      "Goblin-men",
+      "Полуорки"
+    ],
+    "source": "The Two Towers, “Treebeard”; The Return of the King, “The Scouring of the Shire”"
+  },
+  {
+    "name": "Azog",
+    "kind": "person",
+    "description": "The Orc chieftain of Moria who slew Thrór. Unlike his film counterpart, he died at Azanulbizar long before Thorin's quest for Erebor.",
+    "aliases": [
+      "Azog the Defiler",
+      "Азог"
+    ],
+    "source": "The Lord of the Rings, Appendix A"
+  },
+  {
+    "name": "Bolg",
+    "kind": "person",
+    "description": "Son of Azog and leader of the Orcs at the Battle of Five Armies. He came to Erebor from the northern mountains.",
+    "aliases": [
+      "Bolg son of Azog",
+      "Больг"
+    ],
+    "source": "The Hobbit"
+  },
+  {
+    "name": "Uglúk",
+    "kind": "person",
+    "description": "Leader of the Isengard Uruk-hai who seized Merry and Pippin. He quarrelled with the Orcs of Mordor over where to take their captives.",
+    "aliases": [
+      "Ugluk",
+      "Углук"
+    ],
+    "source": "The Two Towers, “The Uruk-hai”"
+  },
+  {
+    "name": "Shagrat",
+    "kind": "person",
+    "description": "Captain of the Orc guard in the Tower of Cirith Ungol. He left with Frodo's belongings after the garrison turned on itself.",
+    "source": "The Return of the King, “The Tower of Cirith Ungol”",
+    "aliases": [
+      "Шаграт"
+    ]
+  },
+  {
+    "name": "Gorbag",
+    "kind": "person",
+    "description": "An Orc captain from Minas Morgul. At Cirith Ungol his troop clashed with Shagrat's garrison.",
+    "source": "The Two Towers, “The Choices of Master Samwise”; The Return of the King, “The Tower of Cirith Ungol”",
+    "aliases": [
+      "Горбаг"
+    ]
+  },
+  {
+    "name": "Great Eagles",
+    "kind": "group",
+    "description": "Speaking Eagles who came to the aid of the Free Peoples in several ages. Thorondor led them in the First Age; Gwaihir is known in the Third.",
+    "aliases": [
+      "Eagles of Manwë",
+      "Eagles of the Misty Mountains",
+      "Великие орлы"
+    ],
+    "source": "The Silmarillion, “Quenta Silmarillion”; The Lord of the Rings, Appendix B"
+  },
+  {
+    "name": "Dead Men of Dunharrow",
+    "kind": "group",
+    "description": "Men who broke their oath to Isildur. Aragorn claimed the aid they had promised and released them once their oath was fulfilled.",
+    "aliases": [
+      "Oathbreakers",
+      "Army of the Dead",
+      "Мертвецы из Дунхарроу"
+    ],
+    "source": "The Return of the King, “The Passing of the Grey Company”"
+  },
+  {
+    "name": "Fellowship of the Ring",
+    "kind": "group",
+    "description": "Frodo and his eight companions, who set out from Rivendell to carry the Ring to the fires of Orodruin.",
+    "aliases": [
+      "The Fellowship",
+      "Company of the Ring",
+      "Братство Кольца"
+    ],
+    "source": "The Fellowship of the Ring, “The Ring Goes South”"
+  },
+  {
+    "name": "Keepers of the Three Rings",
+    "kind": "group",
+    "description": "At the end of the Third Age, Gandalf bore Narya, Galadriel bore Nenya, and Elrond bore Vilya. All three sailed West at the close of the age.",
+    "aliases": [
+      "Three Rings",
+      "Gandalf, Galadriel and Elrond",
+      "Хранители Трех колец"
+    ],
+    "source": "The Lord of the Rings, Appendix B, “The Tale of Years”"
+  },
+  {
+    "name": "Beornings",
+    "kind": "people",
+    "description": "Beorn's people and descendants. They guarded the roads and crossings between the Misty Mountains and Mirkwood.",
+    "source": "The Fellowship of the Ring, “Many Meetings”; The Hobbit, Chapter 18",
+    "aliases": [
+      "Беорнинги"
+    ]
+  },
+  {
+    "name": "Corsairs of Umbar",
+    "kind": "group",
+    "description": "Sea forces of Umbar, long at war with Gondor. Aragorn seized their ships during the War of the Ring.",
+    "aliases": [
+      "Corsairs",
+      "Умбарские корсары"
+    ],
+    "source": "The Lord of the Rings, Appendix A; The Return of the King, “The Last Debate”"
+  },
+  {
+    "name": "Shelob",
+    "kind": "person",
+    "description": "A giant spider descended from Ungoliant. She dwelt by the pass into Mordor where Gollum led Frodo and Sam.",
+    "aliases": [
+      "Shelob of Cirith Ungol",
+      "Шелоб"
+    ],
+    "source": "The Two Towers, “Shelob's Lair”"
+  },
+  {
+    "name": "Mouth of Sauron",
+    "kind": "person",
+    "description": "Sauron's envoy at the Black Gate. In the book he comes from the Black Númenóreans; his former name is not recorded.",
+    "aliases": [
+      "Voice of Sauron",
+      "Глашатай Саурона"
+    ],
+    "source": "The Return of the King, “The Black Gate Opens”"
+  }
+]
