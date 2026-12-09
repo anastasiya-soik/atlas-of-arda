@@ -25,19 +25,19 @@
 #atlasJourney path,#atlasJourney circle{
  fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;
 }
-#atlasJourney .journey-main{stroke:var(--terrain-ember);stroke-width:1.55;opacity:.72}
-#atlasJourney .journey-halo{stroke:var(--terrain-ember);stroke-width:5.5;opacity:.15}
-#atlasJourney .journey-pulse{stroke:var(--terrain-ember-core);stroke-width:1.85;filter:drop-shadow(0 0 4px var(--terrain-ember))}
-#atlasJourney .journey-contour{stroke:var(--terrain-quiet);stroke-width:.7;opacity:.25}
+#atlasJourney .journey-main{stroke:var(--terrain-ember);stroke-width:1.25;opacity:.65}
+#atlasJourney .journey-halo{stroke:var(--terrain-ember);stroke-width:4.5;opacity:.13}
+#atlasJourney .journey-pulse{stroke:var(--terrain-ember-core);stroke-width:1.6;filter:drop-shadow(0 0 3px var(--terrain-ember))}
+#atlasJourney .journey-contour{stroke:var(--terrain-quiet);stroke-width:.7;opacity:.18}
 #atlasJourney .journey-bridge{stroke:var(--terrain-ember);stroke-width:.75;opacity:.38}
 #atlasJourney .journey-lace{stroke:var(--terrain-quiet);stroke-width:.8;opacity:.34;stroke-dasharray:1 5}
 #atlasJourney .journey-fork{stroke:var(--terrain-ember);stroke-width:1.1;opacity:.64}
 #atlasJourney .journey-thread{stroke:var(--terrain-quiet);stroke-width:.85;opacity:.6}
-#atlasJourney .journey-star{stroke:var(--terrain-ember-core);stroke-width:.75;opacity:.87;filter:drop-shadow(0 0 2px var(--terrain-ember))}
+#atlasJourney .journey-star{stroke:var(--terrain-ember-core);stroke-width:.75;opacity:.77;filter:drop-shadow(0 0 2px var(--terrain-ember))}
 #atlasJourney .journey-star .star-core{fill:var(--terrain-ember)}
 #atlasJourney .journey-star circle,#atlasJourney .journey-star .star-needle{opacity:.52}
 @media(max-width:699px){
- #atlasJourney .journey-main{stroke-width:1.25;opacity:.65}
+ #atlasJourney .journey-main{stroke-width:1.15;opacity:.59}
  #atlasJourney .journey-contour{opacity:.16}
  #atlasJourney .journey-fork{opacity:.5}
 }
