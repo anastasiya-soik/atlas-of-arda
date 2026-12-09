@@ -27,7 +27,7 @@
  user-select:none;
  opacity:var(--terrain-visibility,0);
 }
-.terrain-rail.is-echo{left:0;right:auto;transform:scaleX(-1);opacity:calc(var(--terrain-visibility,0)*.62)}
+.terrain-rail.is-echo{left:0;right:auto;opacity:calc(var(--terrain-visibility,0)*.72)}
 .terrain-rail svg{
  position:absolute;top:0;left:0;display:block;width:100%;height:var(--terrain-height,1800px);
  transform:translate3d(0,var(--terrain-shift,0px),0);
@@ -36,8 +36,8 @@
 .terrain-rail :is(.terrain-line,.terrain-route,.terrain-tool){fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .terrain-rail .terrain-line{stroke:var(--terrain-quiet);stroke-width:1;opacity:.19}
 .terrain-rail .terrain-route{
- stroke:var(--terrain-ember);stroke-width:1.75;opacity:.69;
- filter:drop-shadow(0 0 3px var(--terrain-ember)) drop-shadow(0 0 8px #f7854966);
+ stroke:var(--terrain-ember);stroke-width:1.4;opacity:calc(.58 + var(--terrain-scroll,0));transition:opacity .22s ease;
+ filter:drop-shadow(0 0 3px var(--terrain-ember)) drop-shadow(0 0 6px #f7854966);
 }
 .terrain-rail .terrain-echo{stroke-width:.8;opacity:.38;filter:none}
 .terrain-rail .terrain-tool{stroke:var(--terrain-ember-core);stroke-width:1.15;opacity:.75;filter:drop-shadow(0 0 4px var(--terrain-ember))}
@@ -53,15 +53,15 @@
  vector-effect:non-scaling-stroke;
 }
 .map-wrap #regions .region:is(:hover,:focus-visible,.is-preview,[aria-pressed="true"]){
- stroke:var(--terrain-ember-core);stroke-width:2.6;stroke-opacity:1;
- fill:#ffbe87;fill-opacity:.20;
- filter:drop-shadow(0 0 1px #251208) drop-shadow(0 0 4px var(--terrain-ember)) drop-shadow(0 0 11px #ff8b4b96);
+ stroke:#f5cf9f;stroke-width:2.4;stroke-opacity:1;
+ fill:#ffd9ac;fill-opacity:.20;
+ filter:drop-shadow(0 0 4px #f4a96b90);
 }
-.map-wrap #regions .region[aria-pressed="true"]{stroke-width:3.2;fill-opacity:.27}
-.map-wrap #regions .region:focus-visible{outline:none;stroke-width:3.55}
+.map-wrap #regions .region[aria-pressed="true"]{stroke-width:2.65;fill-opacity:.23}
+.map-wrap #regions .region:focus-visible{outline:none;stroke-width:3}
 .map-wrap .pin:is(:hover,:focus-visible,[aria-pressed="true"]){
- border-color:var(--terrain-ember-core);
- box-shadow:0 0 0 1px #261308,0 0 13px #fa89479c;
+ border-color:#f5cf9f;
+ box-shadow:0 0 0 1px #261308,0 0 6px #edaa6c75;
 }
 body :where(a,button,input,summary,[tabindex]):focus-visible{outline-color:var(--terrain-focus)}
 /* On the light engraved sheet, a darker copper has higher contrast than pale gold. */
@@ -77,12 +77,4 @@ body :where(a,button,input,summary,[tabindex]):focus-visible{outline-color:var(-
 }
 .atlas-timeline .event-persons button:is(:hover,:focus-visible){
  background:var(--night-control-hover);color:var(--night-metal);border-color:var(--night-metal);
-}
-@keyframes terrain-edge-reveal{
- 0%{stroke-opacity:.44;fill-opacity:.11}
- 55%{stroke-opacity:1;fill-opacity:.31}
- 100%{stroke-opacity:1;fill-opacity:.27}
-}
-@media (prefers-reduced-motion:no-preference){
- .map-wrap #regions .region[aria-pressed="true"]{animation:terrain-edge-reveal .68s ease-out}
 }

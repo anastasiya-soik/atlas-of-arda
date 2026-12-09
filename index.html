@@ -629,6 +629,7 @@ function shownPlaces(){
 }
 
 const mapSrc=()=>isSouth()?'assets/third-age-south.webp':mapImages[era];
+const mapAvif=src=>src==='assets/third-age-south.webp'||mapImages.includes(src)?src.replace(/\.webp$/,'.avif'):null;
 let selectedRegion=-1, zoom=1, mapLabels=true;
 function renderRegions(){
  const a=shownAreas();
@@ -735,7 +736,7 @@ function writeFieldNote({source,title,body,plate}){
  if(!plate){img.closest('figure').hidden=true;return;}
  img.closest('figure').hidden=false;
  const src=asset(plate.src), avif=byId('fieldNoteAvif');
- const preview=plate.src.startsWith('assets/engraving/')?asset(plate.src.replace('assets/engraving/','assets/engraving/preview/').replace(/\.webp$/i,'.avif')):null;
+ const preview=plate.src.startsWith('assets/engraving/')?asset(plate.src.replace('assets/engraving/','assets/engraving/preview/').replace(/\.webp$/i,'.avif')):(mapAvif(plate.src)&&asset(mapAvif(plate.src)));
  if(preview){if(avif.getAttribute('srcset')!==preview)avif.setAttribute('srcset',preview);}
  else avif.removeAttribute('srcset');
  if(img.getAttribute('src')!==src)img.setAttribute('src',src);
@@ -778,7 +779,7 @@ function updateSelection(){
 function selectRegion(i){if(!shownAreas()[i])return;selectedRegion=i;placeIndex=-1;updateSelection()}
 function renderEra(){
  const e=eras[era], p=shownPlaces();
- byId('mapDrawing').innerHTML=`<img class="cartography drawn-map" loading="lazy" decoding="async" width="1000" height="563" src="${asset(mapSrc())}" alt="${isSouth()?'Рисованная карта юга Средиземья':'Художественная карта выбранной эпохи'}">`;
+ byId('mapDrawing').innerHTML=`<picture><source type="image/avif" srcset="${asset(mapAvif(mapSrc()))}"><img class="cartography drawn-map" loading="lazy" decoding="async" width="1000" height="563" src="${asset(mapSrc())}" alt="${isSouth()?'Рисованная карта юга Средиземья':'Художественная карта выбранной эпохи'}"></picture>`;
  renderRegions();
  byId('eras').innerHTML=eras.map((x,i)=>`<button type="button" data-era="${i}" aria-pressed="${era===i}">${x.name}</button>`).join('');
  byId('eraTitle').textContent=e.name;byId('mapEra').textContent=isSouth()?'ЛИСТ I / ЮГ СРЕДИЗЕМЬЯ':e.name.toUpperCase();byId('eraText').textContent=e.desc;
