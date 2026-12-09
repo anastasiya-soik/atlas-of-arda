@@ -23,7 +23,7 @@ jobs:
               address = {'index.html':'', 'en.html':'en'}.get(path,path)
               for attempt in range(3):
                   try:
-                      with urllib.request.urlopen(source+address+'?atlas=woodcut-polished', timeout=30) as reply:
+                      with urllib.request.urlopen(source+address, timeout=30) as reply:
                           raw=reply.read()
                       if path in ('index.html','en.html') and hashlib.sha256(raw).hexdigest()!=checksum:
                           start=raw.rfind(b'<script>(function(){function c(){var b=a.contentDocument')
